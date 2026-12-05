@@ -13,7 +13,7 @@ argument, or uses less than the paper says, or uses something the paper does not
 that the paper's argument is wrong. But where the routes differ, Lean has checked its own route,
 not the paper's: the written argument at that place is not verified by the formalization.
 
-Compiled from the project records (`README.md`, `blueprint.json`, `docs/proof_map.md`) and the
+Compiled from the project records (`docs/development_notes.md`, `blueprint.json`, `docs/proof_map.md`) and the
 Lean statements they cite, and compared with the text of the paper. Version of 4 December 2026:
 every row and the entry argument have been compared step by step at the level of the paper's
 lemmas and propositions; the individual computations inside a census have not been compared.
