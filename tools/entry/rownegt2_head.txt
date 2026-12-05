@@ -1,0 +1,91 @@
+import NahmDR.RowNegT
+
+/-!
+# Rows `E1b.neg->n.tpole` without the sign of `y` at the real place
+
+"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 19.2 and
+19.4. On the route of the locus `E₁` (word `T₁, I, S`) the canonical point is
+`(x_c, y_c) = (1 - y, -x/(1 - x))`: `0 < x_c < 1`, but `y_c < 0`. The rows
+`RowNeg.finrank_le_four_neg_tpole` assume `0 < y < 1`, used only to exclude the exact curve
+`(1 - x)(1 - y) = 1`. Here this curve is excluded from the two real signed equations
+(`real_dual_false`): it gives `y = -X`, the first equation gives `X^{2(M - N)} = 1`, so `X = 1`,
+and the second one gives `2^{2(N - M)d} = 1`, a contradiction with `M ≠ N` (`7 ∣ N`, `7 ∤ M`).
+
+`finrank_le_four_neg_tpole'` is `RowNeg.finrank_le_four_neg_tpole` with the hypothesis
+`0 < ρ(x) < 1` only (the text of the proof is generated from it by `tools/entry/mk_rownegt2.py`).
+-/
+
+noncomputable section
+
+set_option linter.unusedSectionVars false
+set_option linter.unusedVariables false
+set_option maxHeartbeats 1000000
+
+open NahmDR.Recip NahmDR.Strassmann NahmDR.Branch7 NahmDR.Gauss7
+
+namespace NahmDR.RowNeg
+
+/-! ## The real point on `(1 - x)(1 - y) = 1` -/
+
+/-- At a real point with `0 < u < 1` and `(1 - w)(1 - u) = 1`, the two squared Nahm equations of
+the canonical matrix `(1, -M/N; -M/N, n/d)` are contradictory when `N ≠ M`. -/
+theorem real_dual_false {N M d : ℕ} {n : ℤ} (hd : 0 < d) (hNM : N ≠ M) {u w : ℝ}
+    (hu0 : 0 < u) (hu1 : u < 1) (hr : (1 - w) * (1 - u) = 1)
+    (E1 : (1 - u) ^ (2 * N) * w ^ (2 * M) = u ^ (2 * N))
+    (E2 : (1 - w) ^ (2 * N * d) * u ^ (2 * M * d) = w ^ (2 * n * N)) : False := by
+  have hv : 0 < 1 - u := by linarith
+  have hw : w * (1 - u) = -u := by linear_combination -hr
+  have hw0 : w ≠ 0 := by
+    intro h
+    rw [h, zero_mul] at hw
+    linarith
+  have hNM' : (N : ℝ) - M ≠ 0 := sub_ne_zero.mpr (by exact_mod_cast hNM)
+  -- `log |w| = log u - log (1 - u)`
+  have hlw : Real.log w = Real.log u - Real.log (1 - u) := by
+    have e : w = -u / (1 - u) := by
+      rw [← hw, mul_div_assoc, div_self hv.ne', mul_one]
+    rw [e, Real.log_div (neg_ne_zero.mpr hu0.ne') hv.ne', Real.log_neg_eq_log]
+  -- the first equation: `log (1 - u) = log u`
+  have h1 : (2 * (N : ℝ)) * Real.log (1 - u) + (2 * (M : ℝ)) * Real.log w =
+      (2 * (N : ℝ)) * Real.log u := by
+    have e := congrArg Real.log E1
+    rw [Real.log_mul (pow_ne_zero _ hv.ne') (pow_ne_zero _ hw0), Real.log_pow, Real.log_pow,
+      Real.log_pow] at e
+    push_cast at e
+    linarith
+  have key : ((N : ℝ) - M) * (Real.log (1 - u) - Real.log u) = 0 := by
+    rw [hlw] at h1
+    linear_combination (1 / 2 : ℝ) * h1
+  have hl : Real.log (1 - u) = Real.log u := by
+    rcases mul_eq_zero.mp key with h | h
+    · exact absurd h hNM'
+    · linarith
+  have huv : 1 - u = u := by
+    rw [← Real.exp_log hv, hl, Real.exp_log hu0]
+  have hu2 : u = 1 / 2 := by linarith
+  have hw1 : w = -1 := by linear_combination 2 * hw + (2 * w - 2) * hu2
+  -- the second equation: `2^{2Nd} (1/2)^{2Md} = 1`
+  have E2' := E2
+  rw [hw1, hu2] at E2'
+  have e := congrArg Real.log E2'
+  have l2 : Real.log (1 - (-1 : ℝ)) = Real.log 2 := by norm_num
+  have lh : Real.log (1 / 2 : ℝ) = -Real.log 2 := by rw [one_div, Real.log_inv]
+  have lm : Real.log (-1 : ℝ) = 0 := by rw [Real.log_neg_eq_log, Real.log_one]
+  have t2 : (1 - (-1 : ℝ)) ≠ 0 := by norm_num
+  have th : (1 / 2 : ℝ) ≠ 0 := by norm_num
+  rw [Real.log_mul (pow_ne_zero _ t2) (pow_ne_zero _ th), Real.log_pow, Real.log_pow,
+    Real.log_zpow, l2, lh, lm] at e
+  push_cast at e
+  have hlog2 : 0 < Real.log 2 := Real.log_pos (by norm_num)
+  have key2 : ((N : ℝ) - M) * ((d : ℝ) * Real.log 2) = 0 := by linear_combination (1 / 2 : ℝ) * e
+  have hd' : (0 : ℝ) < (d : ℝ) := by exact_mod_cast hd
+  rcases mul_eq_zero.mp key2 with h | h
+  · exact hNM' h
+  · exact (mul_pos hd' hlog2).ne' h
+
+/-! ## The rows -/
+
+variable {K : Type*} [Field K] [CharZero K] [FiniteDimensional ℚ K]
+
+/-- **Rows `E1b.neg->n.tpole`: `[K : ℚ] ≤ 4`**, as `finrank_le_four_neg_tpole`, with
+`0 < x < 1` at a real embedding and no hypothesis on the sign of `y`. -/

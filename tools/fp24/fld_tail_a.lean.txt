@@ -1,0 +1,36 @@
+/-! ## The number field -/
+
+section Field
+
+variable {K : Type*} [Field K] [CharZero K] [FiniteDimensional ℚ K]
+
+set_option maxHeartbeats 4000000 in
+/-- **At most one embedding outside the deep row** (Theorem 24.5 and Section 24.20). Let
+`K = ℚ(x, y)`, where `(x, y)` is a solution of the Nahm equations of the matrix
+`(tp, 1 + tq; 1 + tq, tg)` with `x + y ≠ 1`, `X, 1 + X, Y, 1 + Y` global units, `λ₁ = r ∈ ℚ`
+and `λ₂ = λ₃ = λ₄ = 0`; `t, p, q, g, B, C` are rational with `‖t‖ = 7^{-(k+1)}`,
+`(p, q, g) ≡ (α, β, γ)` a rank-one direction, a pole of `C`, and `B/C ≡ c ≡ q/g` with
+`c ∈ {1, …, 5}` (the flat pair, whose outcome in the entry table is `1`). Then at most one
+embedding `K → ℚ̄₇` has `‖t‖ ≤ ‖D‖`. -/
+theorem flat_card_le_one {α β γ c : ℕ} (hd : (α, β, γ) ∈ Ent24.dirs57)
+    (hr : (α, β, γ) ∈ Ent24.rk5) (hc : c ∈ [1, 2, 3, 4, 5])
+    (hflat : (Ent24.pairOut α β γ c).1 = 1) {m : ℕ} {ea eb ed : ℤ} (hm : Nat.Coprime 7 m)
+    (tq pq qq gq Bq Cq rq : ℚ) {k : ℕ} (hea : tq * pq * m = ea) (heb : (1 + tq * qq) * m = eb)
+    (hed : tq * gq * m = ed) (hC0 : Cq ≠ 0) {x y : K} (hgen : Algebra.adjoin ℚ {x, y} = ⊤)
+    (hx1 : x ≠ 1) (hy1 : y ≠ 1) (hxy : x + y - 1 ≠ 0)
+    (E1 : (1 - x) ^ m = x ^ ea * y ^ eb) (E2 : (1 - y) ^ m = x ^ eb * y ^ ed)
+    (gX : Thm221.IsGlobalUnit (x / (1 - x))) (gX1 : Thm221.IsGlobalUnit (1 + x / (1 - x)))
+    (gY : Thm221.IsGlobalUnit (y / (1 - y))) (gY1 : Thm221.IsGlobalUnit (1 + y / (1 - y)))
+    (hl1 : lam ((tq : K) * (pq : K)) (1 + (tq : K) * (qq : K)) ((tq : K) * (gq : K)) (Bq : K)
+      (Cq : K) (x / (1 - x)) (y / (1 - y)) 1 = (rq : K))
+    (hl : ∀ j ∈ [2, 3, 4],
+      lam ((tq : K) * (pq : K)) (1 + (tq : K) * (qq : K)) ((tq : K) * (gq : K)) (Bq : K) (Cq : K)
+        (x / (1 - x)) (y / (1 - y)) j = 0)
+    (ht : ‖(tq : C7)‖ = (7⁻¹ : ℝ) ^ (k + 1)) (hα : ‖(pq : C7) - (α : C7)‖ < 1)
+    (hβ : ‖(qq : C7) - (β : C7)‖ < 1) (hγ : ‖(gq : C7) - (γ : C7)‖ < 1)
+    (hcz : ‖(qq : C7) - (c : C7) * (gq : C7)‖ < 1) (hτ : ‖(Cq : C7)⁻¹‖ < 1)
+    (hB : ‖(Cq : C7)⁻¹ * (Bq : C7) - (c : C7)‖ < 1) :
+    (Finset.univ.filter fun σ : K →ₐ[ℚ] PadicAlgCl 7 =>
+      ‖(tq : C7)‖ ≤ ‖emb σ (hessDet ((tq : K) * (pq : K)) (1 + (tq : K) * (qq : K))
+        ((tq : K) * (gq : K)) (x / (1 - x)) (y / (1 - y)))‖).card ≤ 1 := by
+  obtain ⟨ug, uq, us, nε⟩ := Ent24.rank_norms hr hα hβ hγ

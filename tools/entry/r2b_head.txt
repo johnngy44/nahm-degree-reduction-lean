@@ -1,0 +1,46 @@
+import NahmDR.Thm231
+import NahmDR.BP24Fld
+
+/-!
+# Row R2 at a real embedding (Theorem 23.1 without the hypotheses of the positive point)
+
+"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 23.8 and
+19.3. `Thm231.finrank_le_four23` assumes `xy ≠ 1`, `(1 - x)(1 - y) ≠ 1` and `ad - b² ≠ -1`, which
+hold at the positive point of a positive definite matrix. After the normalization of
+Section 19.3 by `T₁` the point is `(1/(1 - x), y)` and these facts can fail: `xy = 1` there
+means `x + y = 1` at the original point. As in the paper, the exact curves are excluded only
+for the exact finite families, where the real signed Nahm equations and the global units give
+a contradiction.
+
+The first part of this file repeats, with a sharper conclusion, the proofs of
+`Pair23.S1_core`, `Pair23.sum_pair23`, `Lemma238.curve_pair`, `Lemma238.place_pair23`,
+`Lemma238.exact_pair`, `Lemma238.det_unit_embeddings_le_one23`, `Thm231.embeddings_core23` and
+`Thm231.finrank_le_four23` (the texts are generated from those proofs by
+`tools/entry/mk_r2b.py`): on the sum curve `Y + 1 + X = 0` the exact case records the matrix
+relation `b = a` (family `S₁`) or `b = a - 1` (family `S₂ = J(S₁)`), and `b = d`, `b = d - 1`
+after the exchange `S`.
+
+* `ExactCurve'`: the exact curves with the matrix relations of the sum families.
+* `finrank_le_four23'`: Theorem 23.1 with the hypotheses `xy = 1 → ¬(b ∈ {a, a - 1, d, d - 1})`,
+  `(1 - x)(1 - y) ≠ 1`, and `ad - b² ≠ -1` only when `x + y = 1`.
+* `sum_excl`: on `xy = 1` the families `b = a`, `b = a - 1` give `x = 2`, `x = 1/2` at a real
+  embedding, contradicting the global units.
+* `r2_finrank`: **row R2** for a field with a real embedding; the remaining hypotheses on the
+  point are `(1 - x)(1 - y) ≠ 1` and `x + y = 1 → ad - b² ≠ -1`.
+-/
+
+noncomputable section
+
+set_option linter.unusedSectionVars false
+set_option linter.unusedVariables false
+
+namespace NahmDR.R2b
+
+section PairPart
+
+open NahmDR.Strassmann NahmDR.Branch7 NahmDR.Gauss7 NahmDR.Ncap NahmDR.Calc NahmDR.QPoly
+  NahmDR.Univ NahmDR.Univ5 NahmDR.Top5 NahmDR.Deriv7 NahmDR.Chart1 NahmDR.Cen22 NahmDR.Trunc22
+  NahmDR.FlatExtra NahmDR.Norm22 NahmDR.Lemma223 NahmDR.Mix23 NahmDR.Pair23
+
+/-! ## The sum family, with the matrix relation of the exact case -/
+

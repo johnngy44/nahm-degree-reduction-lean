@@ -1,0 +1,230 @@
+import NahmDR.FP24Asm
+import NahmDR.FP24Log
+import NahmDR.Ent24Rank
+import NahmDR.Ent24Unit
+import NahmDR.BP24Fin
+
+/-!
+# The five flat pairs: at most one place outside the deep row
+
+"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 24.5 and
+Section 24.20, for a number field. The matrix is `(tp, 1 + tq; 1 + tq, tg)` with
+`‖t‖ = 7^{-(k+1)}` and `(p, q, g) ≡ (α, β, γ)` one of the five rank-one directions; the shift has
+a pole (`τ = 1/C` small) and `B/C ≡ c ≡ q/g` modulo `7` (the flat pair `z̄ = c`). Put
+
+  `t′ = tg`,  `z = q/g`,  `ε = p/g − z²`,  `ℓ = B/C`,  `u = ℓ − c`,
+  `εa = z² + ε − ℓ²`,  `εb = z − ℓ`,  `εR = t′τ²r − 1/2`,  `Q = (XY − 1)/t′`.
+
+* `eqn_of_lam`: in these coordinates `λ₁ = r`, `λ₂ = λ₃ = λ₄ = 0` are the four normalized
+  equations `Eᵢ = 0` of `FP24Loc`.
+* `chart_of`, `chart_pt`: a point with `‖D‖ = ‖t′‖` and `‖XY − 1‖ < ‖t′‖` is in the controlled
+  chart; in particular `X̄ ≠ c`, because `D/t′ ≡ (X − ℓ)²/X`.
+* `flat_card_le_one`: **at most one embedding `K → ℚ̄₇` has `‖t‖ ≤ ‖D‖`**, for `K = ℚ(x, y)`,
+  `x + y ≠ 1`, with the Nahm equations, the four global units, `λ₁ = r ∈ ℚ` and
+  `λ₂ = λ₃ = λ₄ = 0`. At such an embedding:
+  - the rows `v(D) = 0` and `0 < v(D) ≤ v(t)` of the entry table (`Ent24.unit_row`,
+    `Ent24.mid_row`, the pair is flat) give `‖D‖ = ‖t‖` and `‖XY − 1‖ < ‖t‖`: the chart;
+  - the residue of `X` is in `𝔽₇` (`Frame.residue`), so a second embedding with the same norms
+    (`Conj24.two_conj_isom`) is the same place (`Frame.unique`): `x ∈ ℚ₇` ("every such completion
+    is `ℚ₇`");
+  - Fermat and the second Nahm identity give the extra order `‖Q‖ < s` (`End24.log_step`);
+  - only the two kernels remain, and the place is unique (`Frame.kernel_unique`).
+  With the deep count (`Ent24.deep_card_le_three`) this bounds the degree by four.
+-/
+
+noncomputable section
+
+set_option linter.unusedSectionVars false
+set_option linter.unusedVariables false
+
+open NahmDR.Strassmann NahmDR.Branch7 NahmDR.Gauss7 NahmDR.Calc NahmDR.QPoly NahmDR.Univ
+  NahmDR.Univ5 NahmDR.Deriv7 NahmDR.Soft24 NahmDR.Res22 NahmDR.Ncap NahmDR.BP
+
+namespace NahmDR.FP
+
+/-! ## The coordinates -/
+
+theorem eq_one_of_sq {a : ℝ} (h0 : 0 ≤ a) (h : a ^ 2 = 1) : a = 1 := by
+  have h1 : (a - 1) * (a + 1) = 0 := by linear_combination h
+  rcases mul_eq_zero.mp h1 with h2 | h2
+  · linarith
+  · linarith
+
+theorem aP_eq (c : ℕ) (t pe ℓ : C7) : aP c t (ℓ - (c : C7)) (pe - ℓ ^ 2) = t * pe := by
+  unfold aP ell
+  ring
+
+theorem bP_eq (c : ℕ) (t zm ℓ : C7) : bP c t (ℓ - (c : C7)) (zm - ℓ) = 1 + t * zm := by
+  unfold bP ell
+  ring
+
+theorem yP_eq {t X : C7} (ht0 : t ≠ 0) (hX0 : X ≠ 0) (Y : C7) :
+    yP t X ((X * Y - 1) / t) = Y := by
+  unfold yP
+  have e : t * ((X * Y - 1) / t) = X * Y - 1 := by rw [mul_comm, div_mul_cancel₀ _ ht0]
+  rw [e]
+  have h := inv_mul_cancel₀ hX0
+  linear_combination Y * h
+
+theorem hP_eq_hess (c : ℕ) {t X : C7} (ht0 : t ≠ 0) (hX0 : X ≠ 0) (pe zm ℓ Y : C7) :
+    hP c t (ℓ - (c : C7)) X ((X * Y - 1) / t) (pe - ℓ ^ 2) (zm - ℓ) =
+      hessDet (t * pe) (1 + t * zm) t X Y := by
+  unfold hP
+  rw [aP_eq, bP_eq, yP_eq ht0 hX0]
+
+/-- **The four normalized equations** are `λ₁ = r`, `λ₂ = λ₃ = λ₄ = 0`. -/
+theorem eqn_of_lam {c : ℕ} {t pe zm B C r X Y u τ ea eb eR : C7}
+    (hu : u = B * C⁻¹ - (c : C7)) (hτd : τ = C⁻¹) (head : ea = pe - (B * C⁻¹) ^ 2)
+    (hebd : eb = zm - B * C⁻¹) (hRd : eR = t * C⁻¹ ^ 2 * r - 1 / 2) (ht0 : t ≠ 0)
+    (hC0 : C ≠ 0) (hX0 : X ≠ 0) (h1 : lam (t * pe) (1 + t * zm) t B C X Y 1 = r)
+    (hl : ∀ j ∈ [2, 3, 4], lam (t * pe) (1 + t * zm) t B C X Y j = 0) {i : ℕ} (hi : i ≤ 3) :
+    Eqn c i t u τ X ((X * Y - 1) / t) ea eb eR = 0 := by
+  subst hu hτd head hebd hRd
+  have hi' : C⁻¹ ≠ 0 := inv_ne_zero hC0
+  have eB : tauB c (B * C⁻¹ - (c : C7)) C⁻¹ / C⁻¹ = B := by
+    unfold tauB
+    have e : B * C⁻¹ - (c : C7) + (c : C7) = B * C⁻¹ := by ring
+    rw [e, mul_div_assoc, div_self hi', mul_one]
+  have eC : (C⁻¹)⁻¹ = C := inv_inv C
+  unfold Eqn
+  rw [aP_eq, bP_eq, eB, eC, yP_eq ht0 hX0, hP_eq_hess c ht0 hX0]
+  by_cases h0 : i = 0
+  · subst h0
+    have hP1 : Psi (t * pe) (1 + t * zm) t B C X Y (0 + 1) =
+        hessDet (t * pe) (1 + t * zm) t X Y ^ 3 * r := Asm22.Psi_one h1
+    have ht1 : t * t⁻¹ = 1 := mul_inv_cancel₀ ht0
+    rw [if_pos rfl, hP1]
+    generalize hessDet (t * pe) (1 + t * zm) t X Y = D
+    linear_combination (-(C⁻¹ ^ 2 * X ^ 3 * D ^ 3 * r * t⁻¹ ^ 2)) * ht1
+  · have hmem : i + 1 ∈ [2, 3, 4] := by
+      simp
+      omega
+    rw [if_neg h0, Asm22.Psi_zero (hl (i + 1) hmem), mul_zero, zero_div, sub_zero]
+
+/-! ## The chart at a point -/
+
+/-- A point with `‖𝔇‖ = ‖t‖` and small first-order variables is in the controlled chart:
+`𝔇/t ≡ (X − ℓ)²/X`, so `X − ℓ` is a unit. -/
+theorem chart_of {c : ℕ} {t u τ X Q ea eb : C7} (ht0 : t ≠ 0) (ht : ‖t‖ < 1) (hτ0 : τ ≠ 0)
+    (hτ : ‖τ‖ < 1) (hu : ‖u‖ < 1) (hea : ‖ea‖ < 1) (heb : ‖eb‖ < 1) (hQ : ‖Q‖ < 1)
+    (hX : ‖X‖ = 1) (h1X : ‖1 + X‖ = 1) (hD : ‖hP c t u X Q ea eb‖ = ‖t‖) :
+    Chart c t u τ X Q ea eb := by
+  have htp : 0 < ‖t‖ := norm_pos_iff.mpr ht0
+  have hX0 : X ≠ 0 := fun h => by
+    rw [h, norm_zero] at hX
+    exact zero_ne_one hX
+  have hXi : ‖X⁻¹‖ = 1 := by rw [norm_inv, hX, inv_one]
+  have hXi1 : ‖X⁻¹‖ ≤ 1 := le_of_eq hXi
+  -- `δ = 𝔇/t` is a unit
+  have hdl : ‖dl c t u X Q ea eb‖ = 1 := by
+    rw [hP_eq hX0, norm_mul] at hD
+    have h2 : ‖t‖ * ‖dl c t u X Q ea eb‖ = ‖t‖ * 1 := by
+      rw [mul_one]
+      exact hD
+    exact mul_left_cancel₀ htp.ne' h2
+  -- `δ − δ_base` is small
+  have hl1 : ‖ell c u‖ ≤ 1 := by
+    unfold ell
+    exact nle_add' hu.le (FlatExtra.norm_nat_le c)
+  have hl2 : ‖ell c u ^ 2‖ ≤ 1 := by
+    rw [norm_pow]
+    exact pow_le_one₀ (norm_nonneg _) hl1
+  have ha1 : ‖ell c u ^ 2 + ea‖ ≤ 1 := nle_add' hl2 hea.le
+  have hc : ‖(ell c u ^ 2 + ea) * X⁻¹‖ ≤ 1 := by
+    rw [norm_mul]
+    exact mul_le_one₀ ha1 (norm_nonneg _) hXi1
+  have h2l : ‖-2 * ell c u‖ ≤ 1 := by
+    rw [norm_mul]
+    exact mul_le_one₀ norm_neg_two_le (norm_nonneg _) hl1
+  have hneb : ‖-eb‖ ≤ 1 := by
+    rw [norm_neg]
+    exact heb.le
+  have i1 : ‖ea + (ell c u ^ 2 + ea) * X⁻¹ * Q + (-2 * ell c u) * eb + (-eb) * eb‖ ≤ 1 :=
+    nle_add' (nle_add' (nle_add' hea.le (nle_mul1 hc hQ.le)) (nle_mul1 h2l heb.le))
+      (nle_mul1 hneb heb.le)
+  have hΔ : ‖dl c t u X Q ea eb - dl c t u X 0 0 0‖ < 1 := by
+    rw [dl_sub]
+    refine slt_add (slt_add (slt_add ?_ hQ) ?_) (slt_mul_right ht i1)
+    · rw [mul_comm]
+      exact slt_mul_right hea hXi1
+    · rw [mul_comm]
+      exact slt_mul_right heb norm_neg_two_le
+  have hbase : ‖dl c t u X 0 0 0‖ = 1 := by
+    have e : dl c t u X 0 0 0 = dl c t u X Q ea eb +
+        -(dl c t u X Q ea eb - dl c t u X 0 0 0) := by ring
+    have hlt : ‖-(dl c t u X Q ea eb - dl c t u X 0 0 0)‖ < ‖dl c t u X Q ea eb‖ := by
+      rw [norm_neg, hdl]
+      exact hΔ
+    rw [e, FlatExtra.nadd_of_lt hlt, hdl]
+  rw [dl_base hX0, norm_mul, norm_pow, hXi, mul_one] at hbase
+  exact ⟨hX, h1X, eq_one_of_sq (norm_nonneg _) hbase, ht0, hτ0, ht, hu, hτ, hQ, hea, heb⟩
+
+/-- **The chart at a point** in the coordinates of a flat pair. -/
+theorem chart_pt {c : ℕ} {t pe zm B C X Y u τ ea eb : C7} (hu : u = B * C⁻¹ - (c : C7))
+    (hτd : τ = C⁻¹) (head : ea = pe - (B * C⁻¹) ^ 2) (hebd : eb = zm - B * C⁻¹) (ht0 : t ≠ 0)
+    (ht : ‖t‖ < 1) (hC0 : C ≠ 0) (hτ : ‖C⁻¹‖ < 1) (hℓ : ‖B * C⁻¹ - (c : C7)‖ < 1)
+    (hz : ‖zm - (c : C7)‖ < 1) (hε : ‖pe - zm ^ 2‖ < 1) (hX : ‖X‖ = 1) (h1X : ‖1 + X‖ = 1)
+    (hD : ‖hessDet (t * pe) (1 + t * zm) t X Y‖ = ‖t‖) (hS : ‖X * Y - 1‖ < ‖t‖) :
+    Chart c t u τ X ((X * Y - 1) / t) ea eb := by
+  subst hu hτd head hebd
+  have htp : 0 < ‖t‖ := norm_pos_iff.mpr ht0
+  have hX0 : X ≠ 0 := fun h => by
+    rw [h, norm_zero] at hX
+    exact zero_ne_one hX
+  have hQ : ‖(X * Y - 1) / t‖ < 1 := by
+    rw [norm_div]
+    exact (div_lt_one htp).mpr hS
+  have heb : ‖zm - B * C⁻¹‖ < 1 := by
+    have e : zm - B * C⁻¹ = (zm - (c : C7)) - (B * C⁻¹ - (c : C7)) := by ring
+    rw [e]
+    exact slt_sub hz hℓ
+  have ic : ‖(c : C7)‖ ≤ 1 := FlatExtra.norm_nat_le c
+  have izm : ‖zm‖ ≤ 1 := by
+    have e : zm = (zm - (c : C7)) + (c : C7) := by ring
+    rw [e]
+    exact nle_add' hz.le ic
+  have il : ‖B * C⁻¹‖ ≤ 1 := by
+    have e : B * C⁻¹ = (B * C⁻¹ - (c : C7)) + (c : C7) := by ring
+    rw [e]
+    exact nle_add' hℓ.le ic
+  have hea : ‖pe - (B * C⁻¹) ^ 2‖ < 1 := by
+    have e : pe - (B * C⁻¹) ^ 2 = (pe - zm ^ 2) + (zm - B * C⁻¹) * (zm + B * C⁻¹) := by ring
+    rw [e]
+    exact slt_add hε (slt_mul_right heb (nle_add' izm il))
+  refine chart_of ht0 ht (inv_ne_zero hC0) hτ hℓ hea heb hQ hX h1X ?_
+  rw [hP_eq_hess c ht0 hX0]
+  exact hD
+
+/-! ## Two identities at a point -/
+
+/-- `XY − 1 = (x + y − 1)/((1 − x)(1 − y))`. -/
+theorem xy_sigma {x y : C7} (h1x : ‖1 - x‖ = 1) (h1y : ‖1 - y‖ = 1) :
+    ‖x / (1 - x) * (y / (1 - y)) - 1‖ = ‖x + y - 1‖ := by
+  have hx0 : 1 - x ≠ 0 := Val7.ne_zero_of_unit h1x
+  have hy0 : 1 - y ≠ 0 := Val7.ne_zero_of_unit h1y
+  have hx' : x / (1 - x) * (1 - x) = x := div_mul_cancel₀ x hx0
+  have hy' : y / (1 - y) * (1 - y) = y := div_mul_cancel₀ y hy0
+  have e : (x / (1 - x) * (y / (1 - y)) - 1) * ((1 - x) * (1 - y)) = x + y - 1 := by
+    linear_combination (y / (1 - y) * (1 - y)) * hx' + x * hy'
+  have h := congrArg norm e
+  rw [norm_mul, norm_mul, h1x, h1y, mul_one, mul_one] at h
+  exact h
+
+/-- The extra order in the coordinate `Q`. -/
+theorem Q_lt_of_log {t zm ε ℓ X Y x y ea eb : C7} {s : ℝ} (hs : 0 < s) (ht0 : t ≠ 0)
+    (hea : ea = zm ^ 2 + ε - ℓ ^ 2) (heb : eb = zm - ℓ) (la : ‖ea‖ ≤ s) (lb : ‖eb‖ ≤ s)
+    (izl : ‖zm + ℓ‖ ≤ 1) (hXY : ‖X * Y - 1‖ = ‖x + y - 1‖)
+    (hlog : ‖x + y - 1‖ ≤ 7⁻¹ * (‖t‖ * ‖ε‖)) : ‖(X * Y - 1) / t‖ < s := by
+  have htp : 0 < ‖t‖ := norm_pos_iff.mpr ht0
+  have hε : ‖ε‖ ≤ s := by
+    have e : ε = ea - eb * (zm + ℓ) := by
+      rw [hea, heb]
+      ring
+    rw [e]
+    exact nle_sub' la (nle_mul_r lb izl)
+  rw [norm_div, hXY, div_lt_iff₀ htp]
+  have h2 : (7⁻¹ : ℝ) * (‖t‖ * ‖ε‖) ≤ 7⁻¹ * (‖t‖ * s) :=
+    mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_left hε htp.le) (by norm_num)
+  have h3 : (0 : ℝ) < s * ‖t‖ := mul_pos hs htp
+  nlinarith [hlog, h2, h3]
+

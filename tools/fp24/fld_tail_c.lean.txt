@@ -1,0 +1,186 @@
+    have eX1 : emb σ (1 + x / (1 - x)) = 1 + emb σ (x / (1 - x)) := by
+      rw [map_add (emb σ), map_one (emb σ)]
+    have eY1 : emb σ (1 + y / (1 - y)) = 1 + emb σ (y / (1 - y)) := by
+      rw [map_add (emb σ), map_one (emb σ)]
+    rw [eX1] at aX1
+    rw [eY1] at aY1
+    have hX0c : emb σ (x / (1 - x)) ≠ 0 := Val7.ne_zero_of_unit aX
+    -- the determinant and the coefficients in `ℂ₇`
+    have eDet : emb σ (hessDet ((tq : K) * (pq : K)) (1 + (tq : K) * (qq : K))
+        ((tq : K) * (gq : K)) (x / (1 - x)) (y / (1 - y))) =
+        hessDet ((tq : C7) * (pq : C7)) (1 + (tq : C7) * (qq : C7)) ((tq : C7) * (gq : C7))
+          (emb σ (x / (1 - x))) (emb σ (y / (1 - y))) := by
+      rw [map_hessDet (emb σ)]
+      simp only [map_mul, map_add, map_one, map_ratCast]
+    have hl1c : lam ((tq : C7) * (pq : C7)) (1 + (tq : C7) * (qq : C7)) ((tq : C7) * (gq : C7))
+        (Bq : C7) (Cq : C7) (emb σ (x / (1 - x))) (emb σ (y / (1 - y))) 1 = (rq : C7) := by
+      have h := congrArg (emb σ) hl1
+      rw [map_lam (emb σ)] at h
+      simp only [map_mul, map_add, map_one, map_ratCast] at h
+      exact h
+    have hlc : ∀ j ∈ [2, 3, 4], lam ((tq : C7) * (pq : C7)) (1 + (tq : C7) * (qq : C7))
+        ((tq : C7) * (gq : C7)) (Bq : C7) (Cq : C7) (emb σ (x / (1 - x)))
+        (emb σ (y / (1 - y))) j = 0 := by
+      intro j hj
+      have h := congrArg (emb σ) (hl j hj)
+      rw [map_lam (emb σ), RingHom.map_zero (emb σ)] at h
+      simp only [map_mul, map_add, map_one, map_ratCast] at h
+      exact h
+    -- the rows `v(D) = 0` and `0 < v(D) ≤ v(t)` of the entry table
+    have ip : ‖(pq : C7)‖ ≤ 1 := Cen22.int_of_cong hα
+    have iq : ‖(qq : C7)‖ ≤ 1 := Cen22.int_of_cong hβ
+    have na : ‖(tq : C7) * (pq : C7)‖ < 1 := slt_mul_right htq1 ip
+    have nb : ‖1 + (tq : C7) * (qq : C7) - 1‖ < 1 := by
+      have e : 1 + (tq : C7) * (qq : C7) - 1 = (tq : C7) * (qq : C7) := by ring
+      rw [e]
+      exact slt_mul_right htq1 iq
+    have nd : ‖(tq : C7) * (gq : C7)‖ < 1 := slt_mul_right htq1 ug.le
+    have hup : ‖hessDet ((tq : C7) * (pq : C7)) (1 + (tq : C7) * (qq : C7))
+        ((tq : C7) * (gq : C7)) (emb σ (x / (1 - x))) (emb σ (y / (1 - y)))‖ < 1 :=
+      Ent24.unit_row na nb nd (Lemma223.isRat_rat Bq) (Lemma223.isRat_rat Cq)
+        (Lemma223.isRat_rat rq) hpole7 aX aX1 aY aY1 hl1c (hlc 2 (by simp)) (hlc 3 (by simp))
+    have hlow : ‖(tq : C7)‖ ≤ ‖hessDet ((tq : C7) * (pq : C7)) (1 + (tq : C7) * (qq : C7))
+        ((tq : C7) * (gq : C7)) (emb σ (x / (1 - x))) (emb σ (y / (1 - y)))‖ := by
+      rw [← eDet]
+      exact hP
+    obtain ⟨T, S, hTD, hSD, uT, iS, hneed⟩ := Ent24.mid_row hd hc7 htqC0 htq1 hα hβ hγ hC hτ hB
+      aX aX1 aY (fun j hj => Asm22.Psi_zero (hlc j hj)) hlow hup
+    have hS0 := Ent24.need_flat hflat hneed
+    have hS1 : ‖S‖ < 1 := hS0
+    have nD : ‖hessDet ((tq : C7) * (pq : C7)) (1 + (tq : C7) * (qq : C7))
+        ((tq : C7) * (gq : C7)) (emb σ (x / (1 - x))) (emb σ (y / (1 - y)))‖ = ‖(tq : C7)‖ := by
+      have h := congrArg norm hTD
+      rw [norm_mul, uT, one_mul] at h
+      exact h
+    have nS : ‖emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1‖ < ‖(tq : C7)‖ := by
+      have h := congrArg norm hSD
+      rw [norm_mul, nD] at h
+      rw [← h]
+      have htp : 0 < ‖(tq : C7)‖ := norm_pos_iff.mpr htqC0
+      calc ‖S‖ * ‖(tq : C7)‖ < 1 * ‖(tq : C7)‖ := mul_lt_mul_of_pos_right hS1 htp
+        _ = ‖(tq : C7)‖ := one_mul _
+    -- in the coordinates `t′ = tg`, `z = q/g`, `ε = p/g − z²`
+    rw [← c1, ← c2, ← c3, ← nt] at nD
+    rw [← nt] at nS
+    rw [← c1, ← c2, ← c3] at hl1c
+    have hlc' : ∀ j ∈ [2, 3, 4], lam ((sq : C7) * ((zq : C7) ^ 2 + (εq : C7)))
+        (1 + (sq : C7) * (zq : C7)) (sq : C7) (Bq : C7) (Cq : C7) (emb σ (x / (1 - x)))
+        (emb σ (y / (1 - y))) j = 0 := by
+      intro j hj
+      have h := hlc j hj
+      rw [← c1, ← c2, ← c3] at h
+      exact h
+    have C0 : Chart c (sq : C7) uu τc (emb σ (x / (1 - x)))
+        ((emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1) / (sq : C7)) pa pb :=
+      chart_pt huu hτc hpa hpb hsC0 hslt hCC hτ hℓ hzc hεC aX aX1 nD nS
+    have hEq : ∀ i, i ≤ 3 → Eqn c i (sq : C7) uu τc (emb σ (x / (1 - x)))
+        ((emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1) / (sq : C7)) pa pb pR = 0 :=
+      fun i hi => eqn_of_lam huu hτc hpa hpb hpR hsC0 hCC hX0c hl1c hlc' hi
+    -- the Nahm point
+    have hXYn : ‖emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1‖ = ‖emb σ x + emb σ y - 1‖ := by
+      rw [sX, sY]
+      exact xy_sigma n1x n1y
+    have hσ0 : emb σ x + emb σ y - 1 ≠ 0 := by
+      have e : emb σ (x + y - 1) = emb σ x + emb σ y - 1 := by
+        rw [map_sub (emb σ), map_add (emb σ), map_one (emb σ)]
+      rw [← e]
+      exact (map_ne_zero (emb σ)).mpr hxy
+    have hσ' : ‖emb σ x + emb σ y - 1‖ < ‖(sq : C7)‖ := by
+      rw [← hXYn]
+      exact nS
+    have DD : End24.Deep sq zq εq m ea eb ed (emb σ x) (emb σ y) :=
+      ⟨hm, dα, dβ, dδ, hslt, hs0, uz, uz1, nx, n1x, ny, n1y, E1c, E2c, hσ0, hσ'⟩
+    -- `X − z` is a unit
+    have hw : ‖emb σ x / (1 - emb σ x) - (zq : C7)‖ = 1 := by
+      rw [← sX]
+      have e : emb σ (x / (1 - x)) - (zq : C7) = (emb σ (x / (1 - x)) - ell c uu) + -pb := by
+        rw [hpb, huu]
+        unfold ell
+        ring
+      have hlt : ‖-pb‖ < ‖emb σ (x / (1 - x)) - ell c uu‖ := by
+        rw [norm_neg, C0.hXl]
+        exact C0.heb
+      rw [e, FlatExtra.nadd_of_lt hlt, C0.hXl]
+    -- `x` from `X`, `y` from `Y`
+    have ex : emb σ x = emb σ (x / (1 - x)) / (1 + emb σ (x / (1 - x))) := by
+      have h := congrArg (emb σ) hxK
+      rw [map_div₀ (emb σ), eX1] at h
+      exact h
+    have ey : emb σ y = emb σ (y / (1 - y)) / (1 + emb σ (y / (1 - y))) := by
+      have h := congrArg (emb σ) hyK
+      rw [map_div₀ (emb σ), eY1] at h
+      exact h
+    exact ⟨C0, hEq, DD, hXYn, hw, ex, ey⟩
+  -- **the count**
+  classical
+  refine Finset.card_le_one.mpr fun σ hσ σ' hσ' => ?_
+  have hP := (Finset.mem_filter.mp hσ).2
+  have hP' := (Finset.mem_filter.mp hσ').2
+  obtain ⟨C1, hE1, D1, hXY1, hw1, ex1, ey1⟩ := fact σ hP
+  obtain ⟨C2, hE2, D2, hXY2, hw2, ex2, ey2⟩ := fact σ' hP'
+  -- the frame of the transverse vector
+  have nR : ‖pR‖ < 1 := C1.eR_lt hc (hE1 0 (by norm_num))
+  obtain ⟨s, c0, η0, η1, η2, η3, F⟩ := exists_frame ra rb rR rρ hτc0 C1.hea C1.heb nR C1.hτ
+  -- the extra order at every embedding outside the deep row
+  have extra : ∀ ρ : K →ₐ[ℚ] PadicAlgCl 7,
+      ‖(tq : C7)‖ ≤ ‖emb ρ (hessDet ((tq : K) * (pq : K)) (1 + (tq : K) * (qq : K))
+        ((tq : K) * (gq : K)) (x / (1 - x)) (y / (1 - y)))‖ →
+      ‖(emb ρ (x / (1 - x)) * emb ρ (y / (1 - y)) - 1) / (sq : C7)‖ < s := by
+    intro ρ hPρ
+    obtain ⟨Cρ, hEρ, Dρ, hXYρ, hwρ, exρ, eyρ⟩ := fact ρ hPρ
+    -- the completion is `ℚ₇`
+    have hrat : ρ x ∈ (algebraMap ℚ_[7] (PadicAlgCl 7)).range := by
+      by_contra hnot
+      obtain ⟨ρ₁, hne, hnorm⟩ := Conj24.two_conj_isom ρ x hnot
+      have nρ₁ : ∀ w : K, ‖emb ρ₁ w‖ = ‖emb ρ w‖ := fun w => by
+        rw [emb_apply, emb_apply, norm_ιA, norm_ιA]
+        exact hnorm w
+      have hP₁ : ‖(tq : C7)‖ ≤ ‖emb ρ₁ (hessDet ((tq : K) * (pq : K))
+          (1 + (tq : K) * (qq : K)) ((tq : K) * (gq : K)) (x / (1 - x)) (y / (1 - y)))‖ := by
+        rw [nρ₁]
+        exact hPρ
+      obtain ⟨C₁, hE₁, D₁, hXY₁, hw₁, ex₁, ey₁⟩ := fact ρ₁ hP₁
+      obtain ⟨n, hn, hXn⟩ := F.residue hc Cρ hEρ
+      have hXn₁ : ‖emb ρ₁ (x / (1 - x)) - (n : C7)‖ < 1 := by
+        have e1 : emb ρ₁ (x / (1 - x)) - (n : C7) = emb ρ₁ (x / (1 - x) - (n : K)) := by
+          rw [map_sub (emb ρ₁), map_natCast (emb ρ₁)]
+        have e2 : emb ρ (x / (1 - x)) - (n : C7) = emb ρ (x / (1 - x) - (n : K)) := by
+          rw [map_sub (emb ρ), map_natCast (emb ρ)]
+        rw [e1, nρ₁, ← e2]
+        exact hXn
+      have hXX : ‖emb ρ₁ (x / (1 - x)) - emb ρ (x / (1 - x))‖ < 1 := by
+        have e : emb ρ₁ (x / (1 - x)) - emb ρ (x / (1 - x)) =
+            (emb ρ₁ (x / (1 - x)) - (n : C7)) - (emb ρ (x / (1 - x)) - (n : C7)) := by ring
+        rw [e]
+        exact slt_sub hXn₁ hXn
+      obtain ⟨eX, -⟩ := F.unique hc Cρ C₁ hEρ hE₁ hXX
+      have hx : emb ρ₁ x = emb ρ x := by rw [ex₁, exρ, eX]
+      rw [emb_apply, emb_apply] at hx
+      exact hne (ιA_injective hx)
+    -- Fermat, and the second Nahm identity
+    have hux : ‖ιA (ρ x)‖ = 1 := by
+      rw [← emb_apply]
+      exact Dρ.ux
+    have hx6 : ‖emb ρ x ^ 6 - 1‖ ≤ 7⁻¹ := by
+      rw [emb_apply]
+      exact End24.norm_pow_six_of_padic hrat hux
+    have hlog := End24.log_step Dρ hwρ hx6
+    exact Q_lt_of_log F.hs0 hsC0 hpa hpb F.la F.lb izl hXYρ hlog
+  -- the two places coincide
+  obtain ⟨eX, eQ⟩ := F.kernel_unique hc C1 C2 hE1 hE2 (extra σ hP) (extra σ' hP')
+  have e1 := eq_of_div_eq hsC0 eQ
+  have hX0 : emb σ (x / (1 - x)) ≠ 0 := Val7.ne_zero_of_unit C1.hX
+  have eY : emb σ' (y / (1 - y)) = emb σ (y / (1 - y)) := by
+    rw [eX] at e1
+    have e2 : emb σ (x / (1 - x)) * (emb σ' (y / (1 - y)) - emb σ (y / (1 - y))) = 0 := by
+      linear_combination e1
+    rcases mul_eq_zero.mp e2 with h | h
+    · exact absurd h hX0
+    · exact sub_eq_zero.mp h
+  have hx : emb σ x = emb σ' x := by rw [ex1, ex2, eX]
+  have hy : emb σ y = emb σ' y := by rw [ey1, ey2, eY]
+  exact embedding_ext hgen hx hy
+
+end Field
+
+end NahmDR.FP

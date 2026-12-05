@@ -1,0 +1,7 @@
+# Build outputs and downloaded packages (lake exe cache get, lake build)
+/.lake/
+# Build logs
+*.log
+# Python caches from the scripts in tools/
+__pycache__/
+*.pyc

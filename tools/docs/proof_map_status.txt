@@ -1,0 +1,12 @@
+Lean accepts `degree_reduction_holds` only if every hypothesis and the conclusion of
+`degree_reduction`, elaborated after the files of the proof, agree with those of
+`DegreeReductionStatement`, elaborated without them (`check1.log`, 4 December 2026).
+
+History. The statement was frozen on 15 November 2026 with `sorry` as its proof. On 4 December
+2026 `degree_reduction_proved` was built and `NahmDR/FreezeCheck.lean`
+(`@degree_reduction = @degree_reduction_proved := rfl`) was built against the frozen file
+(`final2.log`). The same day, with the author's approval, the two definitions moved without change
+to `StatementDefs.lean` and `Statement.lean` was changed to import the proof
+(`final3.log`: `Build completed successfully (7986 jobs)`); `StatementProp.lean` was added so that
+the statement can still be read in a file that imports no proof. `docs/freeze_review.md` records
+both steps.

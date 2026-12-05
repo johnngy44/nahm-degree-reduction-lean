@@ -1,0 +1,7 @@
+# Keep every checkout byte-identical to the published files (LF line endings on every
+# system, including Windows). The SHA-256 fingerprints in docs/freeze_review.md and the
+# multi-line data strings in NahmDR/Top5Defs.lean depend on the exact bytes.
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+*.png binary

@@ -1,0 +1,41 @@
+end PairPart
+
+section LemmaPart
+
+open NahmDR.Strassmann NahmDR.Branch7 NahmDR.Gauss7 NahmDR.Ncap NahmDR.Calc NahmDR.QPoly
+  NahmDR.Univ NahmDR.Univ5 NahmDR.Top5 NahmDR.Deriv7 NahmDR.Chart1 NahmDR.Cen22 NahmDR.Trunc22
+  NahmDR.FlatExtra NahmDR.Norm22 NahmDR.Lemma223 NahmDR.Pair23 NahmDR.Lemma238
+
+/-! ## Exact curves -/
+
+/-- The place lies on the curve of an exact finite family: the sum curve with the matrix on an
+exact sum family (`b = a`, `b = a - 1`, or after the exchange `b = d`, `b = d - 1`), the
+dual-sum curve, or the product curve with `ad - b² = -1` or `(b, d) = (1 - a, a)`. -/
+def ExactCurve' (a b d X Y : C7) : Prop :=
+  (Y + 1 + X = 0 ∧ (b = a ∨ b = a - 1 ∨ b = d ∨ b = d - 1)) ∨ (1 + X) * (1 + Y) = 1 ∨
+    (X * Y = 1 ∧ (a * d - b ^ 2 = -1 ∨ (b = 1 - a ∧ d = a)))
+
+theorem exact_swap' {a b d X Y : C7} (h : ExactCurve' d b a Y X) : ExactCurve' a b d X Y := by
+  unfold ExactCurve' at h ⊢
+  rcases h with ⟨h, hmat⟩ | h | ⟨h1, h2⟩
+  · left
+    refine ⟨by linear_combination h, ?_⟩
+    rcases hmat with hmat | hmat | hmat | hmat
+    · exact Or.inr (Or.inr (Or.inl hmat))
+    · exact Or.inr (Or.inr (Or.inr hmat))
+    · exact Or.inl hmat
+    · exact Or.inr (Or.inl hmat)
+  · right
+    left
+    linear_combination h
+  · right
+    right
+    refine ⟨by linear_combination h1, ?_⟩
+    rcases h2 with h2 | ⟨hb, hd⟩
+    · left
+      linear_combination h2
+    · right
+      exact ⟨by rw [hb, hd], hd.symm⟩
+
+/-! ## Two places -/
+

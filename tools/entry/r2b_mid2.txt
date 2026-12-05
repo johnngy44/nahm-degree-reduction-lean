@@ -1,0 +1,11 @@
+end LemmaPart
+
+section ThmPart
+
+open NahmDR.Strassmann NahmDR.Branch7 NahmDR.Ncap NahmDR.Chart1 NahmDR.Cen22 NahmDR.FlatExtra
+  NahmDR.Lemma223 NahmDR.Asm22 NahmDR.Thm221 NahmDR.Thm231
+
+variable {K : Type*} [Field K] [CharZero K] [FiniteDimensional ℚ K]
+
+/-! ## Theorem 23.1 -/
+

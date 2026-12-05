@@ -1,0 +1,1403 @@
+{
+ "paper": "arXiv:2611.12868, version of 8 November 2026",
+ "target": "Theorem 2.2 (24 -> 4)",
+ "nodes": [
+  {
+   "id": "def.lam",
+   "kind": "definition",
+   "paper": "Section 3, pp. 11-12",
+   "depends_on": [],
+   "status": "frozen",
+   "separately_checked_by": [
+    "tools/test_mirror.py (exact agreement with the reference for Psi_1..Psi_5)"
+   ],
+   "lean": "NahmDR.lam",
+   "notes": "Largest misformalization risk: review U_n, the covariance and the log step by hand. Frozen 15 Nov 2026 (docs/freeze_review.md)."
+  },
+  {
+   "id": "def.jointField",
+   "kind": "definition",
+   "paper": "Section 3",
+   "depends_on": [],
+   "status": "frozen",
+   "separately_checked_by": [],
+   "lean": "NahmDR.jointField",
+   "notes": "Frozen 15 Nov 2026 (docs/freeze_review.md). Moved without change to NahmDR/StatementDefs.lean on 4 Dec 2026 (addendum B)."
+  },
+  {
+   "id": "def.rows",
+   "kind": "definition",
+   "paper": "Table 6, pp. 156-157",
+   "depends_on": [],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR.Row",
+    "NahmDR/Rows.lean"
+   ],
+   "notes": "Caps, orders and D24 flags; counts checked by decide in Rows.lean. Table 6 as data. Not used by the final proof, which calls the row theorems directly."
+  },
+  {
+   "id": "thm.2.2",
+   "kind": "statement",
+   "paper": "Theorem 2.2, pp. 10-11",
+   "depends_on": [
+    "def.lam",
+    "def.jointField"
+   ],
+   "status": "frozen",
+   "separately_checked_by": [],
+   "lean": "NahmDR.degree_reduction",
+   "notes": "Proof = assembly instantiated with the entry map and 29 row bounds. Frozen 15 Nov 2026 (docs/freeze_review.md). Proved 4 Dec 2026: Statement.lean imports the proof (addendum B). The statement to read is NahmDR.DegreeReductionStatement (StatementProp.lean, no proof imported); StatementCheck.degree_reduction_holds proves it from degree_reduction."
+  },
+  {
+   "id": "asm.abstract",
+   "kind": "lemma",
+   "paper": "Section 25",
+   "depends_on": [
+    "def.rows"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR.assembly",
+    "NahmDR/Assembly.lean"
+   ],
+   "notes": "Proved. Not used by the final proof: Entry.main_abs is the entry map and the assembly in one case distinction."
+  },
+  {
+   "id": "entry.transport",
+   "kind": "lemma",
+   "paper": "Prop. 19.1, (19.2), Sec. 19.1",
+   "depends_on": [],
+   "status": "done",
+   "separately_checked_by": [
+    "transport_S.py",
+    "transport.py",
+    "transport_spec.py",
+    "word_I.py",
+    "transport_aux.py"
+   ],
+   "lean": [
+    "NahmDR/Transport.lean, NahmDR/ReflectJ.lean, NahmDR/T1Defs.lean, NahmDR/T1Lit5.lean, NahmDR/T1Lit5Data.lean, NahmDR/T1Data4.lean, NahmDR/T1Data5a.lean ... NahmDR/T1Data5e.lean, NahmDR/T1.lean, NahmDR/InvI.lean",
+    "NahmDR/EntryData.lean"
+   ],
+   "notes": "Legal moves preserve K, D != 0, the signed equations and lambda_1..lambda_5 (up to sign). Lean (16 Nov 2026): lambda_j under S and J proved for all j (lam_swap, lam_reflect; Psi_reflect). Lean (29 Nov 2026): lambda_j under T1 for j <= 5 (T1.lam_T1, T1.lam_T1_one; exact check of Psi_j' = (-1)^j (aX)^(-3j) Psi_j on the universal Psi_j, Psi_5 in five parts), and under I = J T2 T1 (InvI.lam_I, InvI.lam_I_one for a != 0; lam_I_swap, lam_I_one_swap for d != 0). Lean (4 Dec 2026): Entry.EData and its transport under S, J, T1, I (EData.swap, EData.refl, EData.t1, EData.inv): the generators of K, D != 0, the signed equations in logarithmic form at a real embedding, lambda_1..lambda_5; the four global units (Entry.U4). The inversion at a = d = 0 is not needed: the covered residues reach the regular ones by S, J, T1 alone (Graph7b)."
+  },
+  {
+   "id": "entry.canonical",
+   "kind": "lemma",
+   "paper": "Sec. 19.2, (19.5)",
+   "depends_on": [
+    "entry.transport"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "canonical_words.py"
+   ],
+   "lean": [
+    "NahmDR/EntryVal.lean",
+    "NahmDR/EntryExc.lean",
+    "NahmDR/EntryCanA.lean",
+    "NahmDR/EntryCanB.lean",
+    "NahmDR/EntryCanU.lean",
+    "NahmDR/EntryCanN.lean",
+    "NahmDR/EntryCanNeg.lean",
+    "NahmDR/EntryCan.lean"
+   ],
+   "notes": "Lean (4 Dec 2026): the valuation table (Entry.four_units, Entry.canon_units, (19.4)); the five loci and their words to the canonical matrix (Entry.exc_route); the canonical route by the valuation of h at 7 (Entry.can_route)."
+  },
+  {
+   "id": "entry.graph7",
+   "kind": "computation",
+   "paper": "Sec. 19.3",
+   "depends_on": [
+    "entry.transport"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "graph7.py",
+    "strata7.py"
+   ],
+   "lean": [
+    "NahmDR/Graph7.lean",
+    "NahmDR/Graph7b.lean"
+   ],
+   "notes": "343 residues: 100 regular, 194 reach them, 147-domain, 2 zero-cubic classes. Lean (15 Nov 2026): all B.2 counts and reversibility, certificate of 194, decide +kernel. Lean (4 Dec 2026): Graph7b: the 194 covered residues reach a regular residue by words in S, J, T1 alone (reaches3_of_covered); an uncovered residue is zero-cubic or one of the 147 residues of Section 23."
+  },
+  {
+   "id": "entry.casetree",
+   "kind": "computation",
+   "paper": "Secs. 19.2-19.4",
+   "depends_on": [
+    "entry.graph7",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "case_tree.py"
+   ],
+   "lean": [
+    "NahmDR/EntryGen.lean",
+    "NahmDR/EntryNorm.lean",
+    "NahmDR/EntryMain.lean"
+   ],
+   "notes": "The decision tree has exactly the 29 rows of Table 6 as leaves. Valuation facts justifying branches (e.g. (19.4)) are written arguments. Lean (4 Dec 2026): Entry.gen_route (residue graph), Entry.gen_all (normalization at 7 in one step), Entry.main_abs: every datum of degree at most 24 enters a row and has degree at most 4. The leaves of the case distinction are the 29 rows (docs/proof_map.md)."
+  },
+  {
+   "id": "deg.count",
+   "kind": "lemma",
+   "paper": "Section 9, (9.1)",
+   "depends_on": [],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Branch7.lean"
+   ],
+   "notes": "[K:Q] = sum over places above 7 of e_p f_p. Mathlib: Ideal.sum_ramification_inertia (check at the pinned commit). Lean: the degree is counted by embeddings into the algebraic closure of Q_7 (Branch7.card_embeddings, Branch7.finrank_le_card), not by the sum of e_p f_p."
+  },
+  {
+   "id": "deg.norms",
+   "kind": "lemma",
+   "paper": "Section 9",
+   "depends_on": [
+    "deg.count"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Thm221.lean"
+   ],
+   "notes": "Residue-field norm conditions; the four {0,3,6} fibres are a written argument. Lean: norms as products over the embeddings (Thm221.prod_emb_eq_norm, Thm221.unit_prod_emb); the norm conditions are proved inside the rows that use them."
+  },
+  {
+   "id": "lib.hensel2",
+   "kind": "library",
+   "paper": "Sections 10-14",
+   "depends_on": [],
+   "status": "not needed",
+   "separately_checked_by": [],
+   "lean": null,
+   "notes": "Two-variable Hensel / implicit-function argument over a complete DVR. The Lean proof bounds the number of places and never constructs one, so only uniqueness of a lift is used (Unit22.unit_unique and its variants), proved directly."
+  },
+  {
+   "id": "lib.weierstrass",
+   "kind": "library",
+   "paper": "Sections 14, 20",
+   "depends_on": [],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Strassmann.lean, NahmDR/StrassmannC.lean, NahmDR/Branch7.lean",
+    "NahmDR/Disc7.lean",
+    "NahmDR/Geom7.lean",
+    "NahmDR/NewtonC.lean"
+   ],
+   "notes": "Weierstrass preparation in the form used (check what Mathlib has). Lean (17 Nov 2026): Strassmann on the open disc over Z7 via Mathlib's preparation (card_roots_O7_le); classical Strassmann on closed discs of any radius over C7 (card_zeros_C7_le); principal branch (1+xi)^h with uniqueness (eq_br); embedding count [K:Q] = #(K -> Qbar7) (card_embeddings, finrank_le_card). Disc7/Geom7 (17-18 Nov): Strassmann with principal terms, rescaled discs, geometric-decay series. The row-specific series are in the rows (Lemma11, TPoleSer*, TPoleCount, BP24*, FP24*)."
+  },
+  {
+   "id": "lib.newton",
+   "kind": "library",
+   "paper": "Sections 7, 11, 14",
+   "depends_on": [],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/NewtonC.lean",
+    "NahmDR/Val7.lean"
+   ],
+   "notes": "Newton polygons / polytopes and local intersection length of plane curves. No general theory of Newton polygons is formalized. The cases used are proved directly: zeros on the unit circle between the first and the last largest coefficient (StrassmannC.circle_zeros_le in NewtonC.lean), valuations of powers and roots (Val7), and the polygons of single charts inside the rows."
+  },
+  {
+   "id": "lib.interval",
+   "kind": "library",
+   "paper": "Section 18",
+   "depends_on": [],
+   "status": "not needed",
+   "separately_checked_by": [],
+   "lean": null,
+   "notes": "Verified interval or Taylor-model arithmetic for the box search. No interval arithmetic is used. The box search of Theorem 14.20 is replaced by exact censuses over F_7 and Z/49 (see loc.box1420)."
+  },
+  {
+   "id": "loc.canonical",
+   "kind": "lemma",
+   "paper": "Sections 10-11 (Lemma 11.2, Thm 11.3, Secs. 11.4-11.28)",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "lib.hensel2",
+    "lib.newton"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "canon_census.py",
+    "sixfibres.py",
+    "canon_shiftpole.py",
+    "flat_locus.py",
+    "canon_nonunit.py",
+    "canon_identities.py",
+    "weighted_cj.py",
+    "canon_charts.py"
+   ],
+   "lean": null,
+   "notes": "Written parts not machine-checked: a_{n,k} table (Prop 11.20), first-normal census (11.6), 400 transverse directions (11.38), flat census (11.42). Lean: the rows E1b.* (see the rows)."
+  },
+  {
+   "id": "loc.r3",
+   "kind": "lemma",
+   "paper": "Secs. 11.29-11.47, Section 21",
+   "depends_on": [
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "r3_census.py",
+    "r3_more.py"
+   ],
+   "lean": null,
+   "notes": "Lean: rows R3.int and R3.pole (Asm24.r3_finrank)."
+  },
+  {
+   "id": "loc.census13",
+   "kind": "lemma",
+   "paper": "Section 13",
+   "depends_on": [
+    "deg.count"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "cusp_census.py",
+    "branch1.py",
+    "cusp_invariance.py"
+   ],
+   "lean": null,
+   "notes": "Lean: the censuses of the rows U0.int, U1.simple.int, U1.repeated.int (see the rows)."
+  },
+  {
+   "id": "loc.cusp14",
+   "kind": "lemma",
+   "paper": "Section 14 (Lemmas 14.17-14.19, Props 14.15-14.16)",
+   "depends_on": [
+    "loc.census13",
+    "lib.weierstrass",
+    "lib.newton"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "mixed18.py",
+    "centres146.py"
+   ],
+   "lean": null,
+   "notes": "Lemmas 14.17-14.19 are written arguments. Simple centres at the 100 regular residues done in Lean (Val14, Ent14, Cen14J, Cen14N, Eis14N, Pole14) and at the 76 uncovered simple residues (Mats76, Int14S, Pole14S, Mats76Cov); repeated centres (Props 14.11, 14.12, 14.15, 14.16) at the 22 uncovered repeated residues done in Lean (2 Dec 2026: Rep14Sem.cen_res, cen_card, Mix14.mix_false, Rep14.finrank_le_four_rep_pole). Lean: complete for the rows U0.int, U1.simple.int, U1.repeated.int."
+  },
+  {
+   "id": "loc.taylor18",
+   "kind": "lemma",
+   "paper": "Section 18 (Thm 18.5)",
+   "depends_on": [
+    "lib.interval"
+   ],
+   "status": "not needed",
+   "separately_checked_by": [],
+   "lean": null,
+   "notes": "Taylor estimates: written argument, not machine-checked. Not used by the Lean proof: the rows that cite Theorem 14.20 are proved by censuses (see loc.box1420)."
+  },
+  {
+   "id": "loc.box1420",
+   "kind": "computation",
+   "paper": "Thm 14.20, Table 5",
+   "depends_on": [
+    "loc.taylor18",
+    "loc.cusp14"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "boxsearch.py",
+    "qbox.py",
+    "endpoints.py"
+   ],
+   "lean": null,
+   "notes": "82 pairs die at depth 2; 32 keep exactly their 64 endpoint boxes. For the 100 regular residues the box search is replaced by the census (T2/Tr kills, covOK: at most one open centre per configuration, rational) and Ctr14.tau_cases. In Lean the box search is replaced by censuses for all rows that use it (U0.int, U1.simple.int, U1.repeated.int)."
+  },
+  {
+   "id": "loc.zerocoupling",
+   "kind": "lemma",
+   "paper": "Section 12 (Lemmas 12.1, 12.2, 12.4)",
+   "depends_on": [
+    "deg.norms"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "zero_coupling.py"
+   ],
+   "lean": [
+    "NahmDR/BZHalf.lean",
+    "NahmDR/Lag3.lean",
+    "NahmDR/Mod9.lean"
+   ],
+   "notes": "Parity and mod-nine arguments for the finite exceptions; lemmas are written arguments. Lean: Lemma 12.2 (BZ.half_norm, BZ.even_centre), Lemma 12.4 (Mod9.mod9_obstruction with Lag3.lag3); row U1.bzero.int (BZ.finrank_le_four_bzero)."
+  },
+  {
+   "id": "loc.curves",
+   "kind": "lemma",
+   "paper": "Sections 16, 21 (P3 argument)",
+   "depends_on": [
+    "deg.count"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "dunit_all.py",
+    "dunit_summary.py"
+   ],
+   "lean": [
+    "NahmDR/Thm163.lean",
+    "NahmDR/Thm163Chk.lean",
+    "NahmDR/Thm163Move.lean",
+    "NahmDR/Thm163Res.lean",
+    "NahmDR/Sec161L1.lean",
+    "NahmDR/Sec161L2.lean",
+    "NahmDR/Sec161L3.lean",
+    "NahmDR/Sec161L4.lean",
+    "NahmDR/Sec161ZC.lean",
+    "NahmDR/Sec161HS.lean",
+    "NahmDR/Sec165.lean",
+    "NahmDR/Lem162.lean",
+    "NahmDR/Sec16Defs.lean",
+    "NahmDR/Sec16Sem.lean",
+    "NahmDR/Sec16L3.lean",
+    "NahmDR/Sec16W.lean",
+    "NahmDR/Sec16WSem.lean",
+    "NahmDR/Sec16WL1.lean",
+    "NahmDR/Sec16WL3.lean",
+    "NahmDR/Sec16X.lean",
+    "NahmDR/Sec16XSem.lean",
+    "NahmDR/Sec16XPlace.lean",
+    "NahmDR/Sec16XRep.lean",
+    "NahmDR/Sec16XL2.lean",
+    "NahmDR/Sec16XL4.lean",
+    "NahmDR/Sec16XZC.lean",
+    "NahmDR/Sec16H.lean",
+    "NahmDR/Sec16HSem.lean",
+    "NahmDR/Sec16HPlace.lean",
+    "NahmDR/Sec16HRep.lean",
+    "NahmDR/Sec16HS0.lean",
+    "NahmDR/Sec16HS3.lean",
+    "NahmDR/Sec16HS3d.lean",
+    "NahmDR/Sec16HS4.lean",
+    "NahmDR/Sec16Iso.lean",
+    "NahmDR/Trunc16Defs.lean",
+    "NahmDR/Trunc16.lean"
+   ],
+   "notes": "Theorem 16.3 in Lean (1 Dec 2026): Sec16.T163.thm163: for a number field K = Q(x, y) with a real embedding and the facts KFacts (Nahm equations with denominator prime to 7, D != 0, lambda_1 = r, lambda_2..5 = 0, letters and determinant units at every embedding into Qbar_7), residues (a, b, d, B, C, r) mod 7 in one of the 428 curve fibres give [K:Q] <= 4. Words in S, J, T1 to the 24 representatives (Thm163Res.fibWords_ok, Thm163Move.kf_word); first-order censuses on the charts of the four exact loci, the zero centre and the half-shift representatives; Lemma 16.2 and Section 16.5 at p0; exact loci give x, y rational (real embedding). In Lean the curve fibres of the canonical charts are treated inside the rows E1b.* with Theorem 16.3 (see the rows). Lean (2 Dec 2026): the rows R3 (Asm24.r3_finrank) complete the use of Section 21."
+  },
+  {
+   "id": "loc.z0",
+   "kind": "lemma",
+   "paper": "Sections 15-17, 20",
+   "depends_on": [
+    "lib.weierstrass",
+    "deg.count"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "z0_identities.py",
+    "z0_weighted.py",
+    "tensors.py",
+    "run_cert.py",
+    "dunit0.py"
+   ],
+   "lean": null,
+   "notes": "R1.int certificate: 12 005 records x 7^6 second-digit vectors = 1 412 376 245 tests; affine in the digits mod 49. Lean: row R1.int (Asm24.zero_cubic_int, Asm24.zero_cubic_int_J; see row.R1.int)."
+  },
+  {
+   "id": "loc.spole22",
+   "kind": "lemma",
+   "paper": "Section 22",
+   "depends_on": [
+    "deg.norms",
+    "entry.graph7"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Thm221.lean",
+    "NahmDR/Asm22.lean",
+    "NahmDR/Lemma223.lean"
+   ],
+   "notes": "Theorem 22.1 (regular shift poles): NahmDR.Thm221.finrank_le_four, built and audited 21 Nov 2026 (audit13.log); see row.U0.spole for the parts."
+  },
+  {
+   "id": "loc.r147",
+   "kind": "lemma",
+   "paper": "Section 23 (Thm 23.1)",
+   "depends_on": [
+    "loc.spole22"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Thm231.lean",
+    "NahmDR/R2b.lean"
+   ],
+   "notes": "Bound three on the 147-residue domain. Lean: Theorem 23.1 (Thm231.finrank_le_four23, R2b.r2_finrank; see row.R2)."
+  },
+  {
+   "id": "loc.z0pole",
+   "kind": "lemma",
+   "paper": "Section 24 (Thm 24.8)",
+   "depends_on": [
+    "loc.spole22",
+    "loc.z0"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Thm248.lean"
+   ],
+   "notes": "Uses D24 to exclude 42 | e_p. Lean: Theorem 24.8 (Asm24.zero_cubic_pole, Asm24.zero_cubic_pole_J; see row.R1.pole)."
+  },
+  {
+   "id": "loc.families",
+   "kind": "lemma",
+   "paper": "Sections 6-7 (Prop 6.1, Props 7.5-7.6)",
+   "depends_on": [
+    "lib.newton"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "exact_families.py",
+    "exact_cells.py"
+   ],
+   "lean": null,
+   "notes": "Digit trees (7.4-7.5) and the sampled cells (Prop 7.4) are written or sampled; see the checker README. Lean: rows E0, E1a.E1, E1a.T, E1a.H. For the families T and H the Lean proof does not use the digit trees of Section 7 (see row.E1a.T, row.E1a.H)."
+  },
+  {
+   "id": "row.E0",
+   "kind": "row",
+   "paper": "Table 6: Section 8 (Prop 8.1): direct proof; uses only lambda_1",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.families"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/RowE0.lean"
+   ],
+   "notes": "cap 3, coefficient order 4, uses D24: no; Lean (15 Nov 2026): row_E0, hypotheses of Thm 2.2 with a = 1, b = 0, only lambda_1 used. Entry (4 Dec 2026): called by the entry argument as row_E0 (docs/proof_map.md).",
+   "theorem": "row_E0"
+  },
+  {
+   "id": "row.E1a.T",
+   "kind": "row",
+   "paper": "Table 6: Section 7, Prop 6.1: exact family T",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.families"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/FamilyOne.lean",
+    "NahmDR/FamilyTQ.lean",
+    "NahmDR/FamilyTInt.lean",
+    "NahmDR/QuintTTab.lean",
+    "NahmDR/QuintTDefs.lean",
+    "NahmDR/QuintT.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (3 Dec 2026): QuintT.famT_finrank_le_four from the Nahm data of the family. Not the paper's digit refinement: if [K:Q] = 5 the minimal polynomial is F_T/c5 (quint_setup), mu = H + psi W; charts: matrix pole (caseII, identities idI/idII and norms), integral chart (caseZero: famT_int_depth0 outside the eleven classes, case0_wnz/case0_table on them), shift pole (caseI: least scale, top forms of Q2..Q4 via top_dvd, or a triple root excluded by no_triple). Tables are native_decide (QuintTTab). Entry (4 Dec 2026): called by the entry argument as QuintT.famT_finrank_le_four (docs/proof_map.md).",
+   "theorem": "QuintT.famT_finrank_le_four"
+  },
+  {
+   "id": "row.E1a.H",
+   "kind": "row",
+   "paper": "Table 6: Section 7, Prop 6.1: exact family H",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.families"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/FamilyOne.lean",
+    "NahmDR/FamilyHQ.lean",
+    "NahmDR/FamilyHRoot.lean",
+    "NahmDR/FamilyHRel.lean",
+    "NahmDR/FamilyHPole.lean",
+    "NahmDR/FamilyHTab.lean",
+    "NahmDR/FamilyHCert.lean",
+    "NahmDR/FamilyHAsm.lean",
+    "NahmDR/FamilyHOrbTab.lean",
+    "NahmDR/FamilyHOrb.lean",
+    "NahmDR/FamilyH.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (3 Dec 2026): FamilyH.famH_finrank_le_four from the Nahm data of the family. X = y is an algebraic integer with (1-X)^n = X^m (1+X)^n; F_H(X) = 0 (degree 6) and Q2(X) = Q3(X) = 0 (calculator identities). Charts for [K:Q] >= 5: pole of tau (FamilyHPole.famH_tpole, key identity), integral chart (pencil of 24 l^2 F_H and D_N^3 with Q2, int_tab), shift pole Case I (pencil at l = 0 and top forms of Q2, Q3, caseI_tab; cube factors impossible), and the two orbit classes (tau0, b0) = (-2, 1), (4, -1/2) with mu-bar = phi-bar psi-bar^2: FamilyHOrb.orbFalse (analogue of Prop 6.1: Newton, |phi(z)| <= |tau - tau0|/7 via the Nahm relation, first-order expansion orb_check and lin_check). Entry (4 Dec 2026): called by the entry argument as FamilyH.famH_finrank_le_four (docs/proof_map.md).",
+   "theorem": "FamilyH.famH_finrank_le_four"
+  },
+  {
+   "id": "row.E1a.E1",
+   "kind": "row",
+   "paper": "Table 6: row sums one: the point is rational",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.families"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/RowE1.lean"
+   ],
+   "notes": "cap 1, coefficient order 4, uses D24: no; Lean (16 Nov 2026): row_E1a_E1, from the uniqueness of the Nahm point (nahm_point_unique, NahmPoint.lean); uses neither lambda_j nor D24. Entry (4 Dec 2026): called by the entry argument as row_E1a_E1 (docs/proof_map.md).",
+   "theorem": "row_E1a_E1"
+  },
+  {
+   "id": "row.E1b.u.int",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/CanI1.lean",
+    "NahmDR/CanI2.lean",
+    "NahmDR/CanI3.lean",
+    "NahmDR/CanI4.lean",
+    "NahmDR/Rep2Defs.lean",
+    "NahmDR/Rep2C1.lean",
+    "NahmDR/Rep2C2.lean",
+    "NahmDR/Rep2Sem.lean",
+    "NahmDR/Q4Defs.lean",
+    "NahmDR/Q4C1.lean",
+    "NahmDR/Q4C2.lean",
+    "NahmDR/Q4Sem.lean",
+    "NahmDR/Q4Fib.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (2-3 Dec 2026, built cani5): CanU.canon_int_finrank. int3 splits the 41 residues: 22 by one move J or T1 to a regular residue (finrank_J, finrank_T with Pole14.finrank_le_four_regL, local units), 17 uncovered simple residues (U1S.finrank_le_four_simple76C; the four canonical five-point fibres (1,6,d0,4,C0;1) by the six-fibre refinement of Section 11.4, Q4.five_canon: the quartic point is excluded modulo 49 by q4_ok1..4 and quartic_false), and the two repeated residues with the two norms of X and y (Rep2.rep_card2, rep_pole2). Audited (audit34, 3 Dec 2026). Entry (4 Dec 2026): called by the entry argument as CanU.canon_int_finrank (docs/proof_map.md).",
+   "theorem": "CanU.canon_int_finrank"
+  },
+  {
+   "id": "row.E1b.u.pole",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/CanU1.lean",
+    "NahmDR/CanU2.lean",
+    "NahmDR/CanU3.lean",
+    "NahmDR/CanU4.lean",
+    "NahmDR/CanU5.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (2 Dec 2026, built canu1/canu2): CanU.canon_pole_finrank. Proposition 11.4 by moving every residue to a proved census (J/T1 to Lemma 22.3 for 22 residues, Lemma 23.8 at M for 19; CanU.ucountC, route3), simple residues by Bezout certificates (certs_ok, dq_unit) and nonsoft_none (with the interface, iface_cubic_none), soft places by Soft22.soft_core (simple_finrank); the repeated residues (1,3,5), (1,5,6) by the cap four above the critical point and the norms of X and y (repeated_finrank). Audited (audit34, 3 Dec 2026). Entry (4 Dec 2026): called by the entry argument as CanU.canon_pole_finrank (docs/proof_map.md).",
+   "theorem": "CanU.canon_pole_finrank"
+  },
+  {
+   "id": "row.E1b.u.tpole",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/CanT1.lean",
+    "NahmDR/CanT2.lean",
+    "NahmDR/CanTC.lean",
+    "NahmDR/DUZDefs.lean",
+    "NahmDR/DUZ.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes. Lean (3 Dec 2026, built cani4): CanT.canon_tpole_finrank. The move I to A^-1 (residue diag(1,0)) at (1-x, 1-y) with denominator 2D (CanT.nahm_I), coefficients by InvI.lam_I, lam_I_one, determinant D/((tau-h^2)XY) a unit at every place (hessDet_I, hD_norm). Integral transformed data: the census at (1,0,0) on the equations stripped of their factors D (DUZ.stripD, matz100, kf_censusz) and Theorem 16.3 on its 15 curve fibres; a transformed scalar pole is impossible; a transformed shift pole: Lemma 23.8 at (1,0,0) in M (inM100), the dual-sum curve by CanU.exact_noneC. Audited (audit34, 3 Dec 2026). Entry (4 Dec 2026): called by the entry argument as CanT.canon_tpole_finrank (docs/proof_map.md).",
+   "theorem": "CanT.canon_tpole_finrank"
+  },
+  {
+   "id": "row.E1b.n.int",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Lag3.lean",
+    "NahmDR/Mod9.lean",
+    "NahmDR/NDefs.lean",
+    "NahmDR/NC.lean",
+    "NahmDR/NCen.lean",
+    "NahmDR/NCub.lean",
+    "NahmDR/NInt.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes. Lean (3 Dec 2026): NInt.n_int_finrank (HPos data, integral B, C, tau; lambda_2..lambda_5 = 0; a real embedding). No T place (tplace_at gives 1 < |B|); a U place excludes nonunit places, r integral at U places; KFacts at (1, 0, tau, B, C, r) with m = 2Nd; Theorem 16.3 on the curve fibres; the stripped census matOKn (1, 0, d) (matn_all) elsewhere except the two cubic fibres, which are excluded by Lemma 12.4 (Mod9.mod9_obstruction with Lag3.lag3) instead of the mod-49 six-fibre refinement: cub_card gives at most three places. All nonunit: at most two. Audited (audit34, 3 Dec 2026). Entry (4 Dec 2026): called by the entry argument as NInt.n_int_finrank (docs/proof_map.md).",
+   "theorem": "NInt.n_int_finrank"
+  },
+  {
+   "id": "row.E1b.n.pole",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "tools/chart1/chart1.py",
+    "tools/chart1/emit_chart1.py",
+    "tools/chart2/chart2.py",
+    "tools/chart2/emit_chart2.py",
+    "tools/lemma11_11/check_depth_cases.py",
+    "tools/lemma11_11/check_ev.py",
+    "tools/lemma11_11/check_free.py",
+    "tools/uflat/adj_check.py",
+    "tools/uflat/flat_check.py",
+    "tools/uflat/lred_check.py",
+    "tools/uflat/redchk_sim.py",
+    "tools/uflat/univ_psi.py",
+    "tools/uplace/axis.py",
+    "tools/uplace/emit_udata.py",
+    "tools/uplace/gen_split.py",
+    "tools/uplace/psi2.py",
+    "tools/uprod/prod_check.py"
+   ],
+   "lean": [
+    "NahmDR/Gauss7.lean",
+    "NahmDR/Disc7.lean",
+    "NahmDR/Shift11.lean",
+    "NahmDR/Geom7.lean",
+    "NahmDR/Lemma11.lean",
+    "NahmDR/Depth11.lean",
+    "NahmDR/Chart1Data.lean",
+    "NahmDR/Chart1.lean",
+    "NahmDR/Chart2Data.lean",
+    "NahmDR/Chart2.lean",
+    "NahmDR/Thm1114.lean",
+    "NahmDR/Ncap.lean",
+    "NahmDR/Units7.lean",
+    "NahmDR/Excl7.lean",
+    "NahmDR/UData.lean",
+    "NahmDR/UPlace.lean",
+    "NahmDR/TData.lean",
+    "NahmDR/TPoint.lean",
+    "NahmDR/TCount.lean",
+    "NahmDR/TPlace.lean",
+    "NahmDR/NUInt.lean",
+    "NahmDR/HPos.lean",
+    "NahmDR/UCount.lean",
+    "NahmDR/UTopData.lean",
+    "NahmDR/UTop.lean",
+    "NahmDR/UCensusData.lean",
+    "NahmDR/UCensus.lean",
+    "NahmDR/UCapFacts.lean",
+    "NahmDR/UCap.lean",
+    "NahmDR/UnivDefs.lean",
+    "NahmDR/UnivData.lean",
+    "NahmDR/UnivCalc.lean",
+    "NahmDR/USubst.lean",
+    "NahmDR/FlatExtra.lean",
+    "NahmDR/UFlat.lean",
+    "NahmDR/ProdExtra.lean",
+    "NahmDR/UnivProdDefs.lean",
+    "NahmDR/UnivProdData.lean",
+    "NahmDR/UProd.lean"
+   ],
+   "notes": "cap 2, coefficient order 4, uses D24: no. Lean (18 Nov 2026): the nonunit part is built. Lemma 11.11 analytic core (Lemma11.nonunit_card_le_two); Theorem 11.14 (Thm1114.w_gt_sixth: v7(v) > 1/6, from Depth11.depth_cases, Chart1.chart1_absurd (152 monomials) and Chart2.chart2_absurd (201 monomials)); the count over embeddings n_N <= 2 (Ncap.nonunit_embeddings_le_two); the canonical units at the places above 7, which supply the valuation relation N w = M u and the sign (-X)^N = y^M from the signed equations (Units7.nonunit_embeddings_le_two'). The nonunit step of the incompatibility lemmas is built (Excl7.no_nonunit_of_shift_bounds: no N place when v7(B) < 0, C/B and r/B^2 integral). Audit 18 Nov 2026: standard axioms, plus Lean.ofReduceBool and Lean.trustCompiler for the UData checks and the UPlace theorems. N and U are incompatible (UPlace.no_nonunit_of_unit_place: at a U place lambda_2 = 0 forces v7(B) = v7(C), from the axis coefficients of Psi_2 checked by native_decide in UData). The T places are built (18 Nov 2026): the boundary estimate at a T point (TPoint.tpoint_bounds, from the T-coordinate forms of Psi_1, Psi_2, Psi_3 checked by native_decide in TData), n_T <= 2 (TPlace.t_embeddings_le_two, local length two by Strassmann in TCount.tcore), and a T place excludes N and U places (TPlace.no_nonunit_of_tplace, TPlace.no_unit_of_tplace). Also built (18 Nov 2026): N beside U with integral shifts (NUInt.no_nonunit_of_unit_place_int) and the assembly [K:Q] <= 2 for v7(h) > 0 given at most two U places (HPos.finrank_le_two_of_ucap, via the N/T/U trichotomy HPos.place_trichotomy). The U places are built for v7(h) > 0 with a shift pole (18-19 Nov 2026): unique lifts (UCount), the residue equations from the top forms of Psi_1..Psi_3 at h = 0 (UTopData, UTop), the census of the 294 residue classes of (tau, C/B, r/B^2) by mod-7 certificates (UCensusData, UCensus), and n_U <= 1 outside the curve classes (UCap.u_card_le_one). Theorem (i) for v7(h) > 0 with a shift pole: UCap.finrank_le_two_pole, [K:Q] <= 2 unless (tau, C/B, r/B^2) = (0, 1, 0) or (1, -1, 4) mod 7. The flat curve class (0, 1, 0) is built (19 Nov 2026): the universal calculator in formal variables (UnivDefs, UnivCalc.eval_PsiU) with one native_decide for the flat chart (UnivData.allChecks_ok), Lemma canx:up:lem:extra for the flat family (FlatExtra.flat_extra: xy = 1 or |xy - 1| < |tau + 2h|, standard axioms), and the 3x3 linear system in (delta, eh, sigma) with determinant X^2(X-1)(X+1)/576 (UFlat.lin_alg), giving X = 1, y = 2 mod 7 at every U place and n_U <= 1 (UFlat.u_card_le_one_flat). Theorem (i) for v7(h) > 0 with a shift pole: UFlat.finrank_le_two_pole', [K:Q] <= 2 unless (tau, C/B, r/B^2) = (1, -1, 4) mod 7 (uses lambda_4 = 0). The product curve class (1, -1, 4) is built (19 Nov 2026): the product chart W = 1/X, delta = tau - (1+h)^2, sigma = C/B + 1 + h with one native_decide (UnivProdData.prodChecks_ok: e^(j+1) Psi_j = -X^(3j) L_j(delta, -eh, sigma; W) up to remainder terms, L_j the linear forms of the flat chart), Lemma canx:up:lem:extra (2) for the product curve (ProdExtra.prod_extra: x + y = 1 or |1 - x - y| < |tau - (1+h)^2|), and UFlat.lin_alg at X := W, giving X = 1, y = 4 mod 7 at every U place and n_U <= 1 (UProd.u_card_le_one_prod). Theorem (i) for v7(h) > 0 with a shift pole, all residue classes: UProd.finrank_le_two_pole_all, [K:Q] <= 2 (uses lambda_4 = 0). Audit 19 Nov 2026 (audit6.log): no sorryAx in any theorem of this row; standard axioms plus Lean.ofReduceBool and Lean.trustCompiler for the chart theorems and UProd.finrank_le_two_pole_all; standard axioms alone for Univ.eval_PsiU, FlatExtra.flat_extra, ProdExtra.prod_extra. Entry (4 Dec 2026): called by the entry argument as UProd.finrank_le_two_pole_all (docs/proof_map.md).",
+   "theorem": "UProd.finrank_le_two_pole_all"
+  },
+  {
+   "id": "row.E1b.n.tpole.int",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/TPoleDefs.lean",
+    "NahmDR/TPoleData.lean",
+    "NahmDR/TPoleGauss.lean",
+    "NahmDR/TPolePr.lean",
+    "NahmDR/TPoleSer.lean",
+    "NahmDR/TPoleSer2.lean",
+    "NahmDR/TPoleSer3.lean",
+    "NahmDR/TPoleSer4.lean",
+    "NahmDR/TPoleSer5.lean",
+    "NahmDR/NewtonC.lean",
+    "NahmDR/TPoleCount.lean",
+    "NahmDR/TPoleBal*.lean",
+    "NahmDR/TPoleVal.lean",
+    "NahmDR/TPoleTeich.lean",
+    "NahmDR/TPoleEmb.lean",
+    "NahmDR/TPoleInv.lean",
+    "NahmDR/TPoleNorm.lean",
+    "NahmDR/TPoleCen*.lean",
+    "NahmDR/TPoleCur*.lean",
+    "NahmDR/TPoleGam*.lean",
+    "NahmDR/TPoleUnitI.lean",
+    "NahmDR/TPoleRowI.lean",
+    "NahmDR/TPoleRowP.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (3-4 Dec 2026, built): TPoleRow.tpole_int_finrank. At most three nonunit places (TPoleEmb.Datum.nonunit_le_three_int: the Gauss estimate exponent_gt of TPoleGauss.lean on the 269 error monomials, the Strassmann count of TPoleCount.lean, the degree entry and Lemma 11.18 in TPoleVal.lean) and at most one unit place in the inverse chart at (1, 0, 0) (TPoleUnit.unit_card_int: census on 320 fibres, eight fibres with a quadratic point excluded by norms, Theorem 11.16 on the fifteen curve fibres with Lemma 11.15 (b), TPoleTeich.curve_congr). Entry (4 Dec 2026): called by the entry argument as TPoleRow.tpole_finrank (docs/proof_map.md).",
+   "theorem": "TPoleRow.tpole_finrank"
+  },
+  {
+   "id": "row.E1b.n.tpole.Rpole",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/TPoleDefs.lean",
+    "NahmDR/TPoleData.lean",
+    "NahmDR/TPoleGauss.lean",
+    "NahmDR/TPolePr.lean",
+    "NahmDR/TPoleSer.lean",
+    "NahmDR/TPoleSer2.lean",
+    "NahmDR/TPoleSer3.lean",
+    "NahmDR/TPoleSer4.lean",
+    "NahmDR/TPoleSer5.lean",
+    "NahmDR/NewtonC.lean",
+    "NahmDR/TPoleCount.lean",
+    "NahmDR/TPoleBal*.lean",
+    "NahmDR/TPoleVal.lean",
+    "NahmDR/TPoleTeich.lean",
+    "NahmDR/TPoleEmb.lean",
+    "NahmDR/TPoleInv.lean",
+    "NahmDR/TPoleNorm.lean",
+    "NahmDR/TPoleCen*.lean",
+    "NahmDR/TPoleCur*.lean",
+    "NahmDR/TPoleGam*.lean",
+    "NahmDR/TPoleUnitI.lean",
+    "NahmDR/TPoleRowI.lean",
+    "NahmDR/TPoleRowP.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): TPoleRow.tpole_pole_finrank, case of TPoleEmb.Datum.nonunit_summary with at most four nonunit places and |R| > 1, |J|^2, |K|^2; then no unit place (lambda_1 = R is bounded by the square of the shifts: Lemma223.rho_int, Int14.int_vals). Entry (4 Dec 2026): called by the entry argument as TPoleRow.tpole_finrank (docs/proof_map.md).",
+   "theorem": "TPoleRow.tpole_finrank"
+  },
+  {
+   "id": "row.E1b.n.tpole.JKpole.nonbalanced",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/TPoleDefs.lean",
+    "NahmDR/TPoleData.lean",
+    "NahmDR/TPoleGauss.lean",
+    "NahmDR/TPolePr.lean",
+    "NahmDR/TPoleSer.lean",
+    "NahmDR/TPoleSer2.lean",
+    "NahmDR/TPoleSer3.lean",
+    "NahmDR/TPoleSer4.lean",
+    "NahmDR/TPoleSer5.lean",
+    "NahmDR/NewtonC.lean",
+    "NahmDR/TPoleCount.lean",
+    "NahmDR/TPoleBal*.lean",
+    "NahmDR/TPoleVal.lean",
+    "NahmDR/TPoleTeich.lean",
+    "NahmDR/TPoleEmb.lean",
+    "NahmDR/TPoleInv.lean",
+    "NahmDR/TPoleNorm.lean",
+    "NahmDR/TPoleCen*.lean",
+    "NahmDR/TPoleCur*.lean",
+    "NahmDR/TPoleGam*.lean",
+    "NahmDR/TPoleUnitI.lean",
+    "NahmDR/TPoleRowI.lean",
+    "NahmDR/TPoleRowP.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): TPoleRow.tpole_pole_finrank. With a pole of J or K_sh and at most three nonunit places (tpole_card_le_three in TPoleCount.lean), the unit places are at most one (Lemma238.det_unit_embeddings_le_one23 on the inverse datum). Entry (4 Dec 2026): called by the entry argument as TPoleRow.tpole_finrank (docs/proof_map.md).",
+   "theorem": "TPoleRow.tpole_finrank"
+  },
+  {
+   "id": "row.E1b.n.tpole.JKpole.balanced",
+   "kind": "row",
+   "paper": "Table 6: Sections 10-11: canonical valuation chart",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/TPoleDefs.lean",
+    "NahmDR/TPoleData.lean",
+    "NahmDR/TPoleGauss.lean",
+    "NahmDR/TPolePr.lean",
+    "NahmDR/TPoleSer.lean",
+    "NahmDR/TPoleSer2.lean",
+    "NahmDR/TPoleSer3.lean",
+    "NahmDR/TPoleSer4.lean",
+    "NahmDR/TPoleSer5.lean",
+    "NahmDR/NewtonC.lean",
+    "NahmDR/TPoleCount.lean",
+    "NahmDR/TPoleBal*.lean",
+    "NahmDR/TPoleVal.lean",
+    "NahmDR/TPoleTeich.lean",
+    "NahmDR/TPoleEmb.lean",
+    "NahmDR/TPoleInv.lean",
+    "NahmDR/TPoleNorm.lean",
+    "NahmDR/TPoleCen*.lean",
+    "NahmDR/TPoleCur*.lean",
+    "NahmDR/TPoleGam*.lean",
+    "NahmDR/TPoleUnitI.lean",
+    "NahmDR/TPoleRowI.lean",
+    "NahmDR/TPoleRowP.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): TPoleRow.tpole_pole_finrank. Proposition 11.20 (TPoleBalData, TPoleBalU, TPoleBalR, TPoleBal0, StrassmannC.circle_zeros_full in NewtonC.lean): at most four nonunit places, and then |K| > 1, |J| and there is no unit place (the leading census in the direction (0 : 1) has no point). Entry (4 Dec 2026): called by the entry argument as TPoleRow.tpole_finrank (docs/proof_map.md).",
+   "theorem": "TPoleRow.tpole_finrank"
+  },
+  {
+   "id": "row.E1b.neg->n.int",
+   "kind": "row",
+   "paper": "Table 6: reciprocity (19.5), then Section 11",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Recip5.lean",
+    "NahmDR/RowNegI.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): RowNeg.finrank_le_four_neg_int. After the reciprocity, row E1b.n.int (NInt.n_int_finrank) applies to the transformed datum; lambda_5* = 0 from the word T1, T2, I, S (Recip.lam_recip_zero). Entry (4 Dec 2026): called by the entry argument as RowNeg.finrank_le_four_neg_int (docs/proof_map.md).",
+   "theorem": "RowNeg.finrank_le_four_neg_int"
+  },
+  {
+   "id": "row.E1b.neg->n.pole",
+   "kind": "row",
+   "paper": "Table 6: reciprocity (19.5), then Section 11",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "tools/urecip/recip_check.py"
+   ],
+   "lean": [
+    "NahmDR/RecipDefs.lean",
+    "NahmDR/RecipData.lean",
+    "NahmDR/Recip.lean",
+    "NahmDR/RowNeg.lean"
+   ],
+   "notes": "cap 2, coefficient order 4, uses D24: no. Lean (19 Nov 2026, built): the canonical reciprocity h* = 1/h, tau* = 1 + (1 - tau)/h^2, B* = 1/2 + (B - 1/2)/h, C* = (tau - 1)(B - 1/2)/h^2 + C/h + 1/2 - 1/(2h), X* = -y, Y* = -x is checked directly on the universal Psi_1..Psi_4 (RecipData.recipChecks_ok, native_decide, 601 s; it does not use the single moves T1, T2, I, S): Psi_j* = ((1-x)(1-y)/h^2)^(3j) Psi_j for j = 2, 3, 4 and Psi_1* = ((1-x)(1-y)/h^2)^3 (Psi_1 - kappa D^3). Recip.lean: D* = -((1-x)(1-y)/h^2) D (hessDet_recip), lambda_j = 0 => lambda_j* = 0 for j = 2, 3, 4 (lam_recip), lambda_1* = kappa - lambda_1 (lam_recip_one). RowNeg.lean: the transformed squared Nahm equations (e1_aux; star_E2, which takes a 7^t-th root when 7^t divides the denominator of tau and uses that K has no 7-torsion), Q(x*, y*) = Q(x, y) (adjoin_star), and RowNeg.finrank_le_two_neg_pole: [K:Q] <= 2 by UProd.finrank_le_two_pole_all applied to the transformed datum. Stated for prepared data: h = M/N with 7 not dividing M and N = 7^s N0, tau = n/d with d = 7^t d0, the integer n* with n* 7^t = N^2 d + M^2 d - n N^2 (tau* = n*/(M^2 d0) is 7-integral), a pole of a transformed shift, the squared Nahm equations, and the hypothesis that z^7 = 1 implies z = 1 in K. Audit 19 Nov 2026 (audit7.log): no sorryAx in any theorem of this row; standard axioms plus Lean.ofReduceBool and Lean.trustCompiler for Recip.Psi_recip, Recip.lam_recip, Recip.lam_recip_one and RowNeg.finrank_le_two_neg_pole; standard axioms alone for Recip.hessDet_recip, Recip.eval_cancel3, RowNeg.star_E2, RowNeg.adjoin_star. Entry (4 Dec 2026): called by the entry argument as RowNeg.finrank_le_two_neg_pole (docs/proof_map.md).",
+   "theorem": "RowNeg.finrank_le_two_neg_pole"
+  },
+  {
+   "id": "row.E1b.neg->n.tpole.int",
+   "kind": "row",
+   "paper": "Table 6: reciprocity (19.5), then Section 11",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Recip5.lean",
+    "NahmDR/TPoleRowC.lean",
+    "NahmDR/RowNegT.lean",
+    "NahmDR/RowNegT2.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): RowNeg.finrank_le_four_neg_tpole' covers the four rows. After the reciprocity tau* has a pole and the rows E1b.n.tpole apply to the transformed datum (TPoleRow.tpole_int_finrank, TPoleRow.tpole_pole_core); the second squared equation holds after a 7^w-th root (no 7-torsion in K); x* y* = 1 is x + y = 1, where tau* = -2/h has no pole. RowNegT2 assumes 0 < rho(x) < 1 only (the route of the locus E1). Entry (4 Dec 2026): called by the entry argument as RowNeg.finrank_le_four_neg_tpole' (docs/proof_map.md).",
+   "theorem": "RowNeg.finrank_le_four_neg_tpole'"
+  },
+  {
+   "id": "row.E1b.neg->n.tpole.Rpole",
+   "kind": "row",
+   "paper": "Table 6: reciprocity (19.5), then Section 11",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Recip5.lean",
+    "NahmDR/TPoleRowC.lean",
+    "NahmDR/RowNegT.lean",
+    "NahmDR/RowNegT2.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): RowNeg.finrank_le_four_neg_tpole' covers the four rows. After the reciprocity tau* has a pole and the rows E1b.n.tpole apply to the transformed datum (TPoleRow.tpole_int_finrank, TPoleRow.tpole_pole_core); the second squared equation holds after a 7^w-th root (no 7-torsion in K); x* y* = 1 is x + y = 1, where tau* = -2/h has no pole. RowNegT2 assumes 0 < rho(x) < 1 only (the route of the locus E1). Entry (4 Dec 2026): called by the entry argument as RowNeg.finrank_le_four_neg_tpole' (docs/proof_map.md).",
+   "theorem": "RowNeg.finrank_le_four_neg_tpole'"
+  },
+  {
+   "id": "row.E1b.neg->n.tpole.JK.nonbalanced",
+   "kind": "row",
+   "paper": "Table 6: reciprocity (19.5), then Section 11",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Recip5.lean",
+    "NahmDR/TPoleRowC.lean",
+    "NahmDR/RowNegT.lean",
+    "NahmDR/RowNegT2.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): RowNeg.finrank_le_four_neg_tpole' covers the four rows. After the reciprocity tau* has a pole and the rows E1b.n.tpole apply to the transformed datum (TPoleRow.tpole_int_finrank, TPoleRow.tpole_pole_core); the second squared equation holds after a 7^w-th root (no 7-torsion in K); x* y* = 1 is x + y = 1, where tau* = -2/h has no pole. RowNegT2 assumes 0 < rho(x) < 1 only (the route of the locus E1). Entry (4 Dec 2026): called by the entry argument as RowNeg.finrank_le_four_neg_tpole' (docs/proof_map.md).",
+   "theorem": "RowNeg.finrank_le_four_neg_tpole'"
+  },
+  {
+   "id": "row.E1b.neg->n.tpole.JK.balanced",
+   "kind": "row",
+   "paper": "Table 6: reciprocity (19.5), then Section 11",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.canonical",
+    "entry.canonical"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Recip5.lean",
+    "NahmDR/TPoleRowC.lean",
+    "NahmDR/RowNegT.lean",
+    "NahmDR/RowNegT2.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes Lean (4 Dec 2026, built): RowNeg.finrank_le_four_neg_tpole' covers the four rows. After the reciprocity tau* has a pole and the rows E1b.n.tpole apply to the transformed datum (TPoleRow.tpole_int_finrank, TPoleRow.tpole_pole_core); the second squared equation holds after a 7^w-th root (no 7-torsion in K); x* y* = 1 is x + y = 1, where tau* = -2/h has no pole. RowNegT2 assumes 0 < rho(x) < 1 only (the route of the locus E1). Entry (4 Dec 2026): called by the entry argument as RowNeg.finrank_le_four_neg_tpole' (docs/proof_map.md).",
+   "theorem": "RowNeg.finrank_le_four_neg_tpole'"
+  },
+  {
+   "id": "row.R3.int",
+   "kind": "row",
+   "paper": "Table 6: canonical matrix-pole entry",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.r3"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/LUBP.lean",
+    "NahmDR/LUEnt.lean",
+    "NahmDR/LUAsm.lean",
+    "NahmDR/R3.lean"
+   ],
+   "notes": "cap 2, coefficient order 4, uses D24: yes Lean (2 Dec 2026, built r3b.log): Asm24.r3_finrank covers R3.int and R3.pole. The reflection J takes the canonical matrix (1,-h;-h,tau), h = tau = 1 mod 7, to (0,h;h,1-tau) with residue A0 and a = 0 exactly (Thm248.refl_point, nahm_reflect, lam_reflect). The Section 24 / R1.int proofs (Asm24, Ent24*, Int24*, Pos24Thm, BP24*) use the four global units only through local units at every embedding and the integrality of x, except at the norm step of the boundary pairs (24.19) and the exact conic (24.10); local-unit copies: LUBP (BP.bp_countL: with a = 0 only the boundary pair ((0:0:1),0) remains, the support has degree <= 2, so at most two embeddings; bp_field_count0, bp_closed_count0), LUEnt (Ent24.deep_row_embL, deep_card_le_three_intL), LUAsm (conic_closedL: a rational point gives [K:Q] = 1; bdry_zero_countL, pair_finrank0L, pos_finrankL, int_finrankL), R3 (zero_cubic_le0L, zero_cubic_pole0L, zero_cubic_int0L, r3_finrank). Hypotheses: local units of the four letters at every embedding, x^-1 and y^-1 integral, [K:Q] <= 41, a real embedding, h != 1. Audited (audit34, 3 Dec 2026). Entry (4 Dec 2026): called by the entry argument as Asm24.r3_finrank (docs/proof_map.md).",
+   "theorem": "Asm24.r3_finrank"
+  },
+  {
+   "id": "row.R3.pole",
+   "kind": "row",
+   "paper": "Table 6: canonical matrix and shift poles",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.r3"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/LUBP.lean",
+    "NahmDR/LUEnt.lean",
+    "NahmDR/LUAsm.lean",
+    "NahmDR/R3.lean"
+   ],
+   "notes": "cap 2, coefficient order 4, uses D24: yes Lean (2 Dec 2026, built r3b.log): Asm24.r3_finrank covers R3.int and R3.pole. The reflection J takes the canonical matrix (1,-h;-h,tau), h = tau = 1 mod 7, to (0,h;h,1-tau) with residue A0 and a = 0 exactly (Thm248.refl_point, nahm_reflect, lam_reflect). The Section 24 / R1.int proofs (Asm24, Ent24*, Int24*, Pos24Thm, BP24*) use the four global units only through local units at every embedding and the integrality of x, except at the norm step of the boundary pairs (24.19) and the exact conic (24.10); local-unit copies: LUBP (BP.bp_countL: with a = 0 only the boundary pair ((0:0:1),0) remains, the support has degree <= 2, so at most two embeddings; bp_field_count0, bp_closed_count0), LUEnt (Ent24.deep_row_embL, deep_card_le_three_intL), LUAsm (conic_closedL: a rational point gives [K:Q] = 1; bdry_zero_countL, pair_finrank0L, pos_finrankL, int_finrankL), R3 (zero_cubic_le0L, zero_cubic_pole0L, zero_cubic_int0L, r3_finrank). Hypotheses: local units of the four letters at every embedding, x^-1 and y^-1 integral, [K:Q] <= 41, a real embedding, h != 1. Audited (audit34, 3 Dec 2026). Entry (4 Dec 2026): called by the entry argument as Asm24.r3_finrank (docs/proof_map.md).",
+   "theorem": "Asm24.r3_finrank"
+  },
+  {
+   "id": "row.U0.int",
+   "kind": "row",
+   "paper": "Table 6: regular integral shifts (Section 14)",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.cusp14",
+    "loc.box1420"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Elim14.lean",
+    "NahmDR/DU14*.lean",
+    "NahmDR/Cen14J*.lean",
+    "NahmDR/Ent14.lean",
+    "NahmDR/Loc14.lean",
+    "NahmDR/Root14.lean",
+    "NahmDR/Chart14*.lean",
+    "NahmDR/Val14.lean",
+    "NahmDR/Disc14.lean",
+    "NahmDR/Ctr14.lean",
+    "NahmDR/Cen14*.lean",
+    "NahmDR/Brg14*.lean",
+    "NahmDR/SemTr14.lean",
+    "NahmDR/Eis14.lean",
+    "NahmDR/Cen14N.lean",
+    "NahmDR/Eis14N.lean",
+    "NahmDR/Int14.lean",
+    "NahmDR/Pole14.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (28-29 Nov 2026, built; audited audit29): for the 100 regular residues, integral shifts, four global units, D != 0, lambda_1 = r rational: Int14.finrank_le_four_int (r integral: no place with |D| < 1, at most four determinant-unit embeddings), Pole14.finrank_le_four_pole (r a pole: one open rational centre per configuration, at most three embeddings), Pole14.finrank_le_four_reg (the row). Entry (4 Dec 2026): called by the entry argument as Pole14.finrank_le_four_reg (docs/proof_map.md).",
+   "theorem": "Pole14.finrank_le_four_reg"
+  },
+  {
+   "id": "row.U0.spole",
+   "kind": "row",
+   "paper": "Table 6: regular shift poles (Section 22); needs lambda_5",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.spole22"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "tools/univ5/univ5_psi.py",
+    "tools/univ5/univ5_test.py",
+    "tools/univ5/univ5_all.py",
+    "tools/univ5/check_top5defs.py",
+    "tools/cen22/census.py",
+    "tools/norm22/normal1.py",
+    "tools/norm22/normal2.py",
+    "tools/norm22/normal3.py",
+    "tools/wt22/wt5.py",
+    "tools/deep22/deep22.py",
+    "tools/soft22/soft4.py",
+    "tools/iface22/chart1.py",
+    "tools/iface22/uniq1.py",
+    "tools/iface22/lean_ids.py",
+    "tools/bdry22/v2.py",
+    "tools/norm5/norm5.py",
+    "tools/norm5/vieta_chk.py"
+   ],
+   "lean": [
+    "NahmDR/Univ5Defs.lean",
+    "NahmDR/Univ5Data.lean",
+    "NahmDR/Univ5Calc.lean",
+    "NahmDR/Top5.lean",
+    "NahmDR/Top5Defs.lean",
+    "NahmDR/Top5Data.lean",
+    "NahmDR/Lead5.lean",
+    "NahmDR/Deriv7.lean",
+    "NahmDR/Cen22Defs.lean",
+    "NahmDR/Cen22Data.lean",
+    "NahmDR/Cen22.lean",
+    "NahmDR/Unit22.lean",
+    "NahmDR/Trunc22.lean",
+    "NahmDR/Norm22Defs.lean",
+    "NahmDR/Norm22Sum.lean",
+    "NahmDR/Norm22Prod.lean",
+    "NahmDR/Norm22Dual.lean",
+    "NahmDR/Norm22Data.lean",
+    "NahmDR/Norm22.lean",
+    "NahmDR/Norm22Fam.lean",
+    "NahmDR/Lemma223.lean",
+    "NahmDR/Wt22Defs.lean",
+    "NahmDR/Wt22Data.lean",
+    "NahmDR/Wt22.lean",
+    "NahmDR/Deep22Defs.lean",
+    "NahmDR/Deep22Data.lean",
+    "NahmDR/Deep22.lean",
+    "NahmDR/Deep22Pt.lean",
+    "NahmDR/Bdry22Defs.lean",
+    "NahmDR/Bdry22Data.lean",
+    "NahmDR/Bdry22.lean",
+    "NahmDR/Cubic22.lean",
+    "NahmDR/Soft22.lean",
+    "NahmDR/Iface22Defs.lean",
+    "NahmDR/Iface22Data.lean",
+    "NahmDR/Iface22.lean",
+    "NahmDR/Iface22Pt.lean",
+    "NahmDR/Res22.lean",
+    "NahmDR/Norm5Defs.lean",
+    "NahmDR/Norm5Data.lean",
+    "NahmDR/Norm5.lean",
+    "NahmDR/Asm22.lean",
+    "NahmDR/Thm221.lean"
+   ],
+   "notes": "cap 4, coefficient order 5, uses D24: no. Lean (19 Nov 2026, built): (1) the fifth coefficient. Univ5Defs: the universal Psi_1..Psi_5 in the variables D, s11, s12, s22, B, C, P_k(X), P_k(Y) (k <= 10); Psi_5 has 72,822 terms in this form. Univ5Calc.eval_Psi5: they evaluate to the frozen Psi for j <= 5 (lam_five). Univ5Data.univ5Checks_ok (native_decide, 920 s): Gaussian degree condition, 7-integrality of Psi_2..Psi_4, and the denominator audit of Section 22.5 for Psi_5 (shift degree <= 6; a 7 in a denominator only in shift degree 0, with exponent 1). (2) the equations on the shift chart (entry point to Lemma 22.3), for an arbitrary matrix integral in C_7 at a point with D != 0 and a shift pole, (u, v) = (theta B, theta C): Lead5.psi_expand5: |top_j(u,v) + theta sub_j(u,v) - theta^(j+1) Psi_j| <= |theta|^2 for j = 1..5 (beta >= 7 if j = 5), where top_j, sub_j are the parts of shift degree j+1 and j of the universal Psi_j (text tables in Top5Defs, compared with the calculator's output by Top5Data.top5Checks_ok, native_decide, 686 s, together with the 7-integrality of Psi_1 and of 7c for the coefficients c of Psi_5); Lead5.top_le_of_psi_zero and Lead5.top_one_le are the residue equations of the leading-support calculation. Audited (audit8, 19 Nov 2026: no sorryAx outside degree_reduction). (3) the leading census of Lemma 22.3 (20 Nov 2026, built, audited in audit9): Deriv7.lean is a checker for residue derivations at an integral point of C_7 (run_sound); Cen22Defs has the chart of E_0 = Q_{1,2} - rho D, Q_{2,3}, Q_{3,4}, D, a builder of derivations (not trusted) and the list of 32 curve fibres; Cen22Data.censusAll_ok (native_decide, 214 s) checks all 5600 fibres (100 regular matrix residues x 8 directions x 7 values of rho): a curve fibre, or an accepted derivation ending with 1 (no determinant-unit residue point) or with X - x0, Y - y0; Cen22.leading_point: for a matrix integral in C_7 with regular residue, a shift pole with beta >= 7, lam_1 = r, lam_2 = lam_3 = 0, outside the curve fibres every point with X, 1+X, Y, 1+Y, D units is congruent to the point of its fibre. Python prototype tools/cen22: 5300 empty fibres, 268 with one point, 32 curve fibres. (4) built 20 Nov 2026: Unit22.lean, uniqueness of the lift at a determinant-unit point for a matrix integral at 7 (unit_unique) and at most one determinant-unit place when all have the same residues (unit_embeddings_le_one). (5) built 20 Nov 2026: the normal census on the 32 curve fibres. Trunc22.lean (first-order expansion of substitutions, error at most eps^2); Norm22Defs.lean (normal chart, the sum, product and dual-sum families, first-order equations, builder and checks); Norm22Sum/Norm22Prod/Norm22Dual.lean (native_decide, one run per family: generic checks and the census of 32 fibres x 400 directions); Norm22Data.lean (side checks; curveChk_ok: E_0 is the curve of the family on every curve fibre); Norm22.lean (normal_dir, phaseA at a place); Norm22Fam.lean (sum_point, prod_point, dual_point). Prototype tools/norm22 (python-flint) reproduces the table of Section 22.5 (with Psi_2..Psi_5: 12788 directions without support, 12 with one point, 0 with two). (6) built 20 Nov 2026: LEMMA 22.3, Lemma223.det_unit_embeddings_le_one: for rational a, b, d integral at 7 with regular residue matrix, rational shifts with max(|B|,|C|) >= 7, lambda_1 rational and lambda_2 = ... = lambda_5 = 0, K = Q(x, y) has at most one embedding into the algebraic closure of Q_7 at which x, 1-x, y, 1-y and D are units (select_dir, rho_int, place_pair, then Unit22.unit_embeddings_le_one). (7) built and audited 21 Nov 2026 (audit13.log): THEOREM 22.1, Thm221.finrank_le_four: K = Q(x, y) with the Nahm equations of (alpha/m, beta/m; beta/m, delta/m), m prime to 7, regular residue matrix, rational shifts with max(|B|,|C|) >= 7, X, 1+X, Y, 1+Y global units (IsGlobalUnit: nonzero, z and 1/z integral over Z), D != 0, lambda_1 rational, lambda_2 = ... = lambda_5 = 0; then [K : Q] <= 4. Parts: Wt22* (the weighted identities h^(3j) Psi_j = C_j(L, T, W) + E_j, j <= 4, and the weight bound for E_j); Deep22*, Deep22Pt, Bdry22* (Lemma 22.2: no nonsoft place with v(D) > k; Bdry22 is the case k = 1 on the ramified boundary, one native_decide run on E_4); Cubic22 (the cubic q(h), simple roots for a regular matrix); Soft22 (local length at a soft point: at most 2, or 3 at a cubic point, by Strassmann); Iface22*, Iface22Pt (no nonsoft place with 0 < v(D) < k; a nonsoft place with v(D) = k is cubic, has v_7(r) = -3k and is determined by the residue of h); Res22 (residue ring of the unit disc of C_7); Norm5* (five places force three cubic roots and twice the soft residue, and then the norms of X, 1+X, Y, 1+Y are not all +-1: 574 configurations); Asm22.core_le_four (the assembly for a finite family of points of C_7^2); Thm221 (integral elements have norm <= 1 in C_7, the product of the conjugates of a global unit is +-1, embeddings_core). The count of Section 22.6 is replaced by a simpler one (at most 1 + 3 places, or five, which the norms exclude). Entry (4 Dec 2026): called by the entry argument as Thm221.finrank_le_four (docs/proof_map.md).",
+   "theorem": "Thm221.finrank_le_four"
+  },
+  {
+   "id": "row.U1.simple.int",
+   "kind": "row",
+   "paper": "Table 6: simple determinant centres",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.census13",
+    "loc.cusp14",
+    "loc.curves"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "tools/u1s/ents76.py",
+    "tools/u1s/trans76.py"
+   ],
+   "lean": [
+    "NahmDR/Mats76.lean",
+    "NahmDR/Int14S.lean",
+    "NahmDR/Five76.lean",
+    "NahmDR/DU76Defs.lean",
+    "NahmDR/DU76R1.lean",
+    "NahmDR/DU76R2.lean",
+    "NahmDR/DU76R3.lean",
+    "NahmDR/DU76R4.lean",
+    "NahmDR/DU76R5.lean",
+    "NahmDR/DU76Chk.lean",
+    "NahmDR/U1S.lean",
+    "NahmDR/Pole14S.lean",
+    "NahmDR/Mats76Cov.lean",
+    "NahmDR/U1SPole.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (1-2 Dec 2026, built; audited audit33): for the 76 uncovered residues of the simple-root stratum, integral shifts, four global units, D != 0, lambda_1 = r rational: U1S.finrank_le_four_int76 (r integral: Prop 14.7 via Int14S.no_small_int' and the census mats76, so every place has a unit determinant; 368 curve fibres by Theorem 16.3; 32 five-point fibres by the norms of X, 1 + X (five_card, five_norm); the other fibres by words of moves to five representatives (transOK_ok, kf_word) and the census DU14.fibOK there (cen76_1..cen76_5, kf_census)); U1S.finrank_le_four_pole76 (scalar pole: one open rational Eisenstein centre, at most three places); U1S.finrank_le_four_simple76 (the row). Entry (4 Dec 2026): called by the entry argument as U1S.finrank_le_four_simple76 (docs/proof_map.md).",
+   "theorem": "U1S.finrank_le_four_simple76"
+  },
+  {
+   "id": "row.U1.repeated.int",
+   "kind": "row",
+   "paper": "Table 6: repeated determinant centres",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.census13",
+    "loc.cusp14",
+    "loc.curves"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "tools/u1r/rep22.py",
+    "tools/u1r/words22.py",
+    "tools/u1r/pole22.py",
+    "tools/u1r/chk4.py"
+   ],
+   "lean": [
+    "NahmDR/Mix14Defs.lean",
+    "NahmDR/Mix14Chk.lean",
+    "NahmDR/Mix14F1.lean",
+    "NahmDR/Mix14F2.lean",
+    "NahmDR/Mix14F3.lean",
+    "NahmDR/Mix14Cen.lean",
+    "NahmDR/Mix14DU.lean",
+    "NahmDR/Mix14.lean",
+    "NahmDR/Cmp14.lean",
+    "NahmDR/JetL.lean",
+    "NahmDR/Rep14Defs.lean",
+    "NahmDR/Rep14C1.lean",
+    "NahmDR/Rep14C2.lean",
+    "NahmDR/Rep14Chk.lean",
+    "NahmDR/Rep14Move.lean",
+    "NahmDR/Rep14Sem.lean",
+    "NahmDR/Rep14.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no. Lean (2 Dec 2026, built; audited audit33): for the 22 uncovered residues of the repeated-root stratum (rep22), integral shifts, four global units, D != 0, lambda_1 = r rational: places with a small determinant lie over the critical point of Cap23 (Rep14.cen_res) and are at most capZ (4 or 5; Rep14.cen_card via Cap23.soft_cap); determinant-unit places lie on the leaves of solve or refine4, and the census repOK at the representatives (1,3,5), (4,6,4) (rep_ok1, rep_ok2) with the four norm tests gives at most four places (Rep14.rep_count), except four centre places with a place on the quadratic leaf of a mixed fibre, excluded by Prop 14.15 (Mix14.mix_false); transport by RFacts (KFacts with global units instead of determinant units) and the words words22 (transOK22_ok); scalar pole: every place over the centre, at most capZ <= 5, five excluded by the norms (poleOK22_ok). Rep14.finrank_le_four_repeated22 (the row). Entry (4 Dec 2026): called by the entry argument as Rep14.finrank_le_four_repeated22 (docs/proof_map.md).",
+   "theorem": "Rep14.finrank_le_four_repeated22"
+  },
+  {
+   "id": "row.U1.bzero.int",
+   "kind": "row",
+   "paper": "Table 6: zero-coupling residue (Section 12)",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.zerocoupling"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/BZDefs.lean",
+    "NahmDR/BZHalf.lean",
+    "NahmDR/BZSem.lean",
+    "NahmDR/BZC1.lean",
+    "NahmDR/BZC2.lean",
+    "NahmDR/BZC3.lean",
+    "NahmDR/BZC4.lean",
+    "NahmDR/BZChk.lean",
+    "NahmDR/BZRow.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: no Lean (4 Dec 2026, built): BZ.finrank_le_four_bzero. A place with a small determinant lies over the rank-zero centre (BZ.small_det_centre), at most four such places (BZ.cen_card4). Scalar pole: every place lies over the centre. Integral scalar: words of moves to eleven representatives; at (1, 0, d) the census of row E1b.n.int, at (2,0,2), (2,0,3), (3,0,3), (3,0,5) the census matOKb, at (2,0,2) with the parity of Lemma 12.2 (BZ.half_norm, BZ.even_centre). Entry (4 Dec 2026): called by the entry argument as BZ.finrank_le_four_bzero (docs/proof_map.md).",
+   "theorem": "BZ.finrank_le_four_bzero"
+  },
+  {
+   "id": "row.R1.int",
+   "kind": "row",
+   "paper": "Table 6: zero-cubic integral shifts (Sections 15-17, 20)",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.z0"
+   ],
+   "status": "done",
+   "separately_checked_by": [
+    "tools/cusp24/",
+    "tools/r1int/"
+   ],
+   "lean": [
+    "NahmDR/Cusp24Defs.lean",
+    "NahmDR/Cusp24Data.lean",
+    "NahmDR/Cusp24Alg.lean",
+    "NahmDR/Cusp24Cls.lean",
+    "NahmDR/Cusp24.lean",
+    "NahmDR/M24IntDefs.lean",
+    "NahmDR/M24IntData.lean",
+    "NahmDR/M24Int.lean",
+    "NahmDR/End24d.lean",
+    "NahmDR/Cusp24Deep.lean",
+    "NahmDR/Int24Defs.lean",
+    "NahmDR/Int24Data.lean",
+    "NahmDR/Int24Cusp.lean",
+    "NahmDR/Int24Deep.lean",
+    "NahmDR/Int24Rank.lean",
+    "NahmDR/Int24Neg.lean",
+    "NahmDR/Int24Thm.lean",
+    "NahmDR/Con24*.lean",
+    "NahmDR/Uch24*.lean",
+    "NahmDR/UCen24*.lean",
+    "NahmDR/GaussN7.lean",
+    "NahmDR/Flat24*.lean",
+    "NahmDR/UPl24.lean",
+    "NahmDR/UCnt24.lean",
+    "NahmDR/Pos24C.lean",
+    "NahmDR/Pos24Thm.lean",
+    "NahmDR/Thm24Int.lean"
+   ],
+   "notes": "cap 4, coefficient order 4, uses D24: yes. Lean (26-27 Nov 2026, built and audited: audit27, audit28): in the chart (tp, 1 + tq; 1 + tq, tg), |t| = 7^-(k+1), (p, q, g) congruent to one of the 57 directions, 7-integral rational shifts, K = Q(x, y) of degree <= 41, the four global units, D != 0, lambda_1 = r rational, lambda_2 = lambda_3 = lambda_4 = 0: Ent24.deep_card_le_three_int (Prop 15.6(ii), Thm 15.10, Section 20.1), Asm24.neg_finrank (Thm 15.12, v(r) < -v(t)), Asm24.pos_finrank (Section 17, v(r) >= -v(t): every point is a determinant-unit place or a conic place, the rows R1 and R2 are empty, at most two determinant-unit places and bnd(r) conic places, at most four points: Con24.pos_card), Asm24.int_finrank (the row in the chart). Thm24Int: zero_cubic_int (residue A0) and zero_cubic_int_J (residue I - A0, reflection J): [K : Q] <= 4. Entry (4 Dec 2026): called by the entry argument as Asm24.zero_cubic_int, Asm24.zero_cubic_int_J (docs/proof_map.md).",
+   "theorem": "Asm24.zero_cubic_int, Asm24.zero_cubic_int_J"
+  },
+  {
+   "id": "row.R1.pole",
+   "kind": "row",
+   "paper": "Table 6: zero-cubic shift poles (Section 24); needs lambda_5",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.z0pole"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/End24c.lean (endpoint_gap), NahmDR/Deep24.lean (deep_count), NahmDR/Conic24.lean (conic_finrank), NahmDR/Thm241.lean (soft_point_reduction)",
+    "NahmDR/Thm248.lean"
+   ],
+   "notes": "cap 4, coefficient order 5, uses D24: yes The fifth coefficient is available in Lean (Univ5Defs/Univ5Data/Univ5Calc, 19 Nov 2026). Built and audited 21 Nov 2026 (audit15.log): Theorem 24.4 endpoint gap (Val7, End24a/b/c, M24Defs/Data/M24), deep count of Sections 24.11-24.12 (Deep24.deep_count), exact conic of Section 24.10 (Conic24.conic_finrank). Built and audited 22 Nov 2026 (audit16.log): Theorem 24.1 soft-point reduction (Soft24Defs/Data/Data4/Approx/Wt/Face, Thm241.soft_point_reduction). Completed 22-25 Nov 2026: Theorem 24.8 (Asm24.zero_cubic_pole and its reflection; README, \"Row R1.pole\"). Entry (4 Dec 2026): called by the entry argument as Asm24.zero_cubic_pole, Asm24.zero_cubic_pole_J (docs/proof_map.md).",
+   "theorem": "Asm24.zero_cubic_pole, Asm24.zero_cubic_pole_J"
+  },
+  {
+   "id": "row.R2",
+   "kind": "row",
+   "paper": "Table 6: remaining 147 shift-pole residues (Section 23)",
+   "depends_on": [
+    "entry.casetree",
+    "deg.count",
+    "loc.r147"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/Thm231.lean",
+    "NahmDR/Asm23a.lean",
+    "NahmDR/Asm23b.lean",
+    "NahmDR/Asm23c.lean",
+    "NahmDR/Cyc23.lean",
+    "NahmDR/Ndc23.lean",
+    "NahmDR/R2Ndc.lean",
+    "NahmDR/Cap23.lean",
+    "NahmDR/B0Loc.lean",
+    "NahmDR/Con23.lean",
+    "NahmDR/FoldX23.lean",
+    "NahmDR/Lemma238.lean",
+    "NahmDR/Cen23.lean",
+    "NahmDR/R2b.lean"
+   ],
+   "notes": "cap 3, coefficient order 4, uses D24: no. Lean (30 Nov - 1 Dec 2026, built): Thm231.finrank_le_four23 (Theorem 23.1): [K:Q] <= 4 for the 147 residue rows M23 with a shift pole, lambda_1 = r, lambda_2..5 = 0, global units, D != 0 and the facts of the real point. Lemma 23.8 (Lemma238.det_unit_embeddings_le_one23), Lemmas 23.5/23.6 (Con23), fold exclusion (FoldX23), local lengths (Cap23, B0Loc, Wst2), Theorem 23.4 (R2Ndc.norm_depth, Ndc23.depth_compare), Lemma 23.9 (Cyc23, Asm23a/b/c). Audited (audit31.log, 731 rows; only degree_reduction uses sorryAx). Lean (4 Dec 2026, built): R2b.r2_finrank is the row for a field with a real embedding; of the facts of the real point it keeps (1-x)(1-y) != 1 and x + y = 1 -> ad - b^2 != -1, and excludes xy = 1 on the exact sum families by the real signed equations and the global units (R2b.sum_excl). Entry (4 Dec 2026): called by the entry argument as R2b.r2_finrank (docs/proof_map.md).",
+   "theorem": "R2b.r2_finrank"
+  },
+  {
+   "id": "thm.2.2.proof",
+   "kind": "proof",
+   "paper": "Section 25",
+   "depends_on": [
+    "thm.2.2",
+    "asm.abstract",
+    "entry.casetree",
+    "row.E0",
+    "row.E1a.T",
+    "row.E1a.H",
+    "row.E1a.E1",
+    "row.E1b.u.int",
+    "row.E1b.u.pole",
+    "row.E1b.u.tpole",
+    "row.E1b.n.int",
+    "row.E1b.n.pole",
+    "row.E1b.n.tpole.int",
+    "row.E1b.n.tpole.Rpole",
+    "row.E1b.n.tpole.JKpole.nonbalanced",
+    "row.E1b.n.tpole.JKpole.balanced",
+    "row.E1b.neg->n.int",
+    "row.E1b.neg->n.pole",
+    "row.E1b.neg->n.tpole.int",
+    "row.E1b.neg->n.tpole.Rpole",
+    "row.E1b.neg->n.tpole.JK.nonbalanced",
+    "row.E1b.neg->n.tpole.JK.balanced",
+    "row.R3.int",
+    "row.R3.pole",
+    "row.U0.int",
+    "row.U0.spole",
+    "row.U1.simple.int",
+    "row.U1.repeated.int",
+    "row.U1.bzero.int",
+    "row.R1.int",
+    "row.R1.pole",
+    "row.R2"
+   ],
+   "status": "done",
+   "separately_checked_by": [],
+   "lean": [
+    "NahmDR/EntryBase.lean",
+    "NahmDR/EntryMain.lean",
+    "NahmDR/DegreeReduction.lean",
+    "NahmDR/Statement.lean",
+    "NahmDR/StatementCheck.lean"
+   ],
+   "notes": "Lean (4 Dec 2026): NahmDR.degree_reduction_proved (DegreeReduction.lean) has the frozen statement word for word. Entry.base_data gives a datum over K = Q(x, y) with its inclusion in R; Entry.main_abs is Sections 19 and 25; Entry.realRows_joint supplies the four rows stated in the real format. See docs/proof_map.md. Since 4 Dec 2026 (evening) Statement.lean proves degree_reduction by degree_reduction_proved (final3.log, 7986 jobs); StatementCheck.lean proves degree_reduction_holds : DegreeReductionStatement. Axioms: propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler (415 native_decide computations, docs/native_decide.md); no sorryAx."
+  }
+ ],
+ "status": "Theorem 2.2 proved in Lean on 4 December 2026 (NahmDR.degree_reduction_proved)."
+}

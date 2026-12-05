@@ -1,0 +1,213 @@
+/-! ## The exact families at a real embedding -/
+
+/-- On the sum curve `xy = 1` the exact sum families `b = a` and `b = a - 1` contradict the
+global units: at a real embedding the first Nahm equation gives `x = 2`, respectively
+`x = 1/2`. -/
+theorem sum_excl (ρ : K →+* ℝ) {m : ℕ} (hm0 : m ≠ 0) {α β : ℤ} {x y : K} (hx0 : x ≠ 0)
+    (hx1 : x ≠ 1) (hxy : x * y = 1) (E : (1 - x) ^ m = x ^ α * y ^ β)
+    (gX : Thm221.IsGlobalUnit (x / (1 - x))) (gX1 : Thm221.IsGlobalUnit (1 + x / (1 - x)))
+    (h : β = α ∨ β = α - m) : False := by
+  have hmZ : (m : ℤ) ≠ 0 := Int.natCast_ne_zero.mpr hm0
+  have hy : y = x⁻¹ := eq_inv_of_mul_eq_one_right hxy
+  rw [hy, inv_zpow', ← zpow_add₀ hx0] at E
+  rcases h with h | h
+  · -- `b = a`: `(1 - x)^m = 1`, so `x = 2`
+    have he : α + -β = 0 := by omega
+    rw [he, zpow_zero] at E
+    have E' : (1 - x) ^ (m : ℤ) = 1 := by
+      rw [zpow_natCast]
+      exact E
+    rcases BP.pm_one_of_zpow ρ hmZ E' with h1 | h1
+    · exact hx0 (by linear_combination -h1)
+    · have hx2 : x = 2 := by linear_combination -h1
+      have hint := gX.2.2
+      have e : (x / (1 - x))⁻¹ = -(2 : K)⁻¹ := by
+        rw [hx2]
+        norm_num
+      rw [e] at hint
+      have h2 := hint.neg
+      rw [neg_neg] at h2
+      exact BP.half_not_integral h2
+  · -- `b = a - 1`: `(1 - x)^m = x^m`, so `x = 1/2`
+    have he : α + -β = (m : ℤ) := by omega
+    rw [he, zpow_natCast] at E
+    have E' : ((1 - x) / x) ^ (m : ℤ) = 1 := by
+      rw [zpow_natCast, div_pow, E, div_self (pow_ne_zero m hx0)]
+    rcases BP.pm_one_of_zpow ρ hmZ E' with h1 | h1
+    · have h2 : 1 - x = x := by
+        rw [div_eq_iff hx0, one_mul] at h1
+        exact h1
+      have hx2 : x = 1 / 2 := by linear_combination (-1 / 2 : K) * h2
+      have hint := gX1.2.2
+      have e : (1 + x / (1 - x))⁻¹ = (2 : K)⁻¹ := by
+        rw [hx2]
+        norm_num
+      rw [e] at hint
+      exact BP.half_not_integral hint
+    · have h2 : 1 - x = -x := by
+        rw [div_eq_iff hx0, neg_one_mul] at h1
+        exact h1
+      have h3 : (1 : K) = 0 := by linear_combination h2
+      exact one_ne_zero h3
+
+/-- A residue `n < 7` with small norm is zero. -/
+theorem res_zero_of_small {n : ℕ} (hn : n < 7) (h : ‖(n : C7)‖ < 1) : n = 0 := by
+  by_contra h0
+  have hc : Nat.Coprime 7 n :=
+    (Nat.Prime.coprime_iff_not_dvd Nat.prime_seven).mpr fun hd =>
+      h0 (Nat.eq_zero_of_dvd_of_lt hd hn)
+  have h1 := C7.norm_natCast_eq_one hc
+  rw [h1] at h
+  exact lt_irrefl _ h
+
+/-- The residue row `(0, 1, 0)` of the zero-cubic centre is not in `M`. -/
+theorem not_inM_centre : ¬ (Cen23.inM 0 1 0 = true) := by
+  first
+    | decide
+    | native_decide
+
+/-! ## The row -/
+
+set_option maxHeartbeats 1000000 in
+/-- **Row R2** (Theorem 23.1) for a field with a real embedding. Let `K = ℚ(x, y)`, where
+`(x, y)` satisfies the Nahm equations `(1 - x)^m = x^α y^β`, `(1 - y)^m = x^β y^δ` of the matrix
+`(α/m, β/m; β/m, δ/m)`, with `m` prime to `7`. Assume that the residue row `(a₀, b₀, d₀)` is in
+`M23`, that the rational shifts `B, C` have a pole at `7`, that `X = x/(1 - x)`, `1 + X`,
+`Y = y/(1 - y)`, `1 + Y` are global units, that `D ≠ 0`, that `λ₁ = r ∈ ℚ`,
+`λ₂ = λ₃ = λ₄ = λ₅ = 0`, that `(1 - x)(1 - y) ≠ 1`, and that `ad - b² ≠ -1` if `x + y = 1`.
+Then `[K : ℚ] ≤ 4`. -/
+theorem r2_finrank (ρ : K →+* ℝ) {m : ℕ} {α β δ : ℤ} (hm : Nat.Coprime 7 m)
+    (aq bq dq Bq Cq rq : ℚ) (haq : aq * m = α) (hbq : bq * m = β) (hdq : dq * m = δ)
+    {a0 b0 d0 : ℕ} (ha0 : a0 < 7) (hb0 : b0 < 7) (hd0 : d0 < 7)
+    (ca : ‖(aq : C7) - (a0 : C7)‖ < 1) (cb : ‖(bq : C7) - (b0 : C7)‖ < 1)
+    (cd : ‖(dq : C7) - (d0 : C7)‖ < 1) (hM : Cen23.inM a0 b0 d0 = true)
+    (hpole : 7 ≤ max ‖(Bq : C7)‖ ‖(Cq : C7)‖) {x y : K}
+    (hgen : Algebra.adjoin ℚ {x, y} = ⊤) (hx1 : x ≠ 1) (hy1 : y ≠ 1)
+    (E1 : (1 - x) ^ m = x ^ α * y ^ β) (E2 : (1 - y) ^ m = x ^ β * y ^ δ)
+    (hDK : hessDet (aq : K) (bq : K) (dq : K) (x / (1 - x)) (y / (1 - y)) ≠ 0)
+    (hl1 : lam (aq : K) (bq : K) (dq : K) (Bq : K) (Cq : K) (x / (1 - x)) (y / (1 - y)) 1 =
+      (rq : K))
+    (hl : ∀ j ∈ [2, 3, 4, 5],
+      lam (aq : K) (bq : K) (dq : K) (Bq : K) (Cq : K) (x / (1 - x)) (y / (1 - y)) j = 0)
+    (hdual : (1 - x) * (1 - y) ≠ 1) (hΔ : x + y = 1 → aq * dq - bq ^ 2 ≠ -1)
+    (gX : Thm221.IsGlobalUnit (x / (1 - x))) (gX1 : Thm221.IsGlobalUnit (1 + x / (1 - x)))
+    (gY : Thm221.IsGlobalUnit (y / (1 - y))) (gY1 : Thm221.IsGlobalUnit (1 + y / (1 - y))) :
+    Module.finrank ℚ K ≤ 4 := by
+  have hm0 : m ≠ 0 := by
+    intro h0
+    rw [h0] at hm
+    exact absurd hm (by decide)
+  have hmQ : (m : ℚ) ≠ 0 := Nat.cast_ne_zero.mpr hm0
+  have hx0 : x ≠ 0 := fun h => gX.1 (by rw [h, zero_div])
+  have hy0 : y ≠ 0 := fun h => gY.1 (by rw [h, zero_div])
+  -- the exact sum families
+  have hsum : x * y = 1 → (bq = aq ∨ bq = aq - 1 ∨ bq = dq ∨ bq = dq - 1) → False := by
+    intro hxy hmat
+    have hyx : y * x = 1 := by
+      rw [mul_comm]
+      exact hxy
+    have E2' : (1 - y) ^ m = y ^ δ * x ^ β := by
+      rw [mul_comm]
+      exact E2
+    rcases hmat with h | h | h | h
+    · refine sum_excl ρ hm0 hx0 hx1 hxy E1 gX gX1 (Or.inl ?_)
+      have e : (β : ℚ) = (α : ℚ) := by rw [← hbq, ← haq, h]
+      exact_mod_cast e
+    · refine sum_excl ρ hm0 hx0 hx1 hxy E1 gX gX1 (Or.inr ?_)
+      have e : (β : ℚ) = (α : ℚ) - (m : ℚ) := by
+        rw [← hbq, ← haq, h]
+        ring
+      exact_mod_cast e
+    · refine sum_excl ρ hm0 hy0 hy1 hyx E2' gY gY1 (Or.inl ?_)
+      have e : (β : ℚ) = (δ : ℚ) := by rw [← hbq, ← hdq, h]
+      exact_mod_cast e
+    · refine sum_excl ρ hm0 hy0 hy1 hyx E2' gY gY1 (Or.inr ?_)
+      have e : (β : ℚ) = (δ : ℚ) - (m : ℚ) := by
+        rw [← hbq, ← hdq, h]
+        ring
+      exact_mod_cast e
+  -- the field is real: no cyclotomic points
+  have hcxK : x ^ 2 - x + 1 ≠ 0 := by
+    intro h
+    have hr := congrArg ρ h
+    rw [map_add, map_sub, map_pow, map_one, map_zero] at hr
+    nlinarith [sq_nonneg (ρ x - 1 / 2)]
+  have hcyK : y ^ 2 - y + 1 ≠ 0 := by
+    intro h
+    have hr := congrArg ρ h
+    rw [map_add, map_sub, map_pow, map_one, map_zero] at hr
+    nlinarith [sq_nonneg (ρ y - 1 / 2)]
+  -- the exact product family `(a, 1 - a; 1 - a, a)`: `x = y = 1/2`
+  have hhalf : x + y = 1 → bq = 1 - aq → dq = aq → x = 1 / 2 ∧ y = 1 / 2 := by
+    intro hs hb hd
+    -- `a ≠ 0`, because the residue row `(0, 1, 0)` is not in `M`
+    have ha : aq ≠ 0 := by
+      intro ha
+      have hb1 : bq = 1 := by rw [hb, ha, sub_zero]
+      have hd0' : dq = 0 := by rw [hd, ha]
+      have ca' := ca
+      have cb' := cb
+      have cd' := cd
+      rw [ha, Rat.cast_zero, zero_sub, norm_neg] at ca'
+      rw [hb1, Rat.cast_one] at cb'
+      rw [hd0', Rat.cast_zero, zero_sub, norm_neg] at cd'
+      have ea : a0 = 0 := res_zero_of_small ha0 ca'
+      have ed : d0 = 0 := res_zero_of_small hd0 cd'
+      have eb : b0 = 1 := by
+        by_contra hne
+        rcases Nat.lt_or_ge b0 1 with hlt | hge
+        · have e0 : b0 = 0 := by omega
+          rw [e0, Nat.cast_zero, sub_zero, norm_one] at cb'
+          exact lt_irrefl _ cb'
+        · have hk : b0 - 1 < 7 := by omega
+          have hk0 : b0 - 1 ≠ 0 := by omega
+          have hsm : ‖((b0 - 1 : ℕ) : C7)‖ < 1 := by
+            rw [Nat.cast_sub hge, Nat.cast_one, norm_sub_rev]
+            exact cb'
+          exact hk0 (res_zero_of_small hk hsm)
+      have hM' := hM
+      rw [ea, eb, ed] at hM'
+      exact not_inM_centre hM'
+    have hα : α ≠ 0 := by
+      intro h0
+      have e : aq * (m : ℚ) = 0 := by rw [haq, h0, Int.cast_zero]
+      rcases mul_eq_zero.mp e with h | h
+      · exact ha h
+      · exact hmQ h
+    have hβ : β = (m : ℤ) - α := by
+      have e : (β : ℚ) = (m : ℚ) - (α : ℚ) := by
+        rw [← hbq, ← haq, hb]
+        ring
+      exact_mod_cast e
+    have e1 : 1 - x = y := by linear_combination -hs
+    have E1' := E1
+    rw [e1, hβ] at E1'
+    have key : (y / x) ^ α = 1 := by
+      rw [div_zpow, div_eq_one_iff_eq (zpow_ne_zero α hx0)]
+      have h2 : y ^ (m : ℤ) = x ^ α * y ^ ((m : ℤ) - α) := by
+        rw [zpow_natCast]
+        exact E1'
+      have h3 : y ^ (m : ℤ) = y ^ α * y ^ ((m : ℤ) - α) := by
+        have e : α + ((m : ℤ) - α) = (m : ℤ) := by ring
+        rw [← zpow_add₀ hy0, e]
+      have hne : y ^ ((m : ℤ) - α) ≠ 0 := zpow_ne_zero _ hy0
+      exact mul_right_cancel₀ hne (h3.symm.trans h2)
+    rcases BP.pm_one_of_zpow ρ hα key with h1 | h1
+    · have hyx : y = x := by
+        rw [div_eq_iff hx0, one_mul] at h1
+        exact h1
+      refine ⟨?_, ?_⟩
+      · linear_combination (1 / 2 : K) * hs - (1 / 2 : K) * hyx
+      · linear_combination (1 / 2 : K) * hs + (1 / 2 : K) * hyx
+    · exfalso
+      have hyx : y = -x := by
+        rw [div_eq_iff hx0, neg_one_mul] at h1
+        exact h1
+      have h3 : (0 : K) = 1 := by linear_combination hs - hyx
+      exact zero_ne_one h3
+  exact finrank_le_four23' hm aq bq dq Bq Cq rq haq hbq hdq ha0 hb0 hd0 ca cb cd hM hpole hgen
+    hx1 hy1 E1 E2 hDK hl1 hl hsum hdual hΔ hhalf hcxK hcyK gX gX1 gY gY1
+
+end ThmPart
+
+end NahmDR.R2b

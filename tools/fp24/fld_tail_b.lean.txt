@@ -1,0 +1,89 @@
+  have hB0x : (1 : K) + x / (1 - x) ≠ 0 := fun h => by
+    rw [h, zero_mul] at h1X1
+    exact zero_ne_one h1X1
+  have hB0y : (1 : K) + y / (1 - y) ≠ 0 := fun h => by
+    rw [h, zero_mul] at h1Y1
+    exact zero_ne_one h1Y1
+  have hxK : x = x / (1 - x) / (1 + x / (1 - x)) := by
+    rw [eq_div_iff hB0x]
+    linear_combination (-1 : K) * hXx
+  have hyK : y = y / (1 - y) / (1 + y / (1 - y)) := by
+    rw [eq_div_iff hB0y]
+    linear_combination (-1 : K) * hYy
+  -- the parameters of the flat pair
+  have htq1 : ‖(tq : C7)‖ < 1 := by
+    rw [ht]
+    exact hlt1
+  have htqC0 : (tq : C7) ≠ 0 := Rat.cast_ne_zero.mpr htq0
+  have hc7 : c < 7 := by
+    rcases mem_five hc with rfl | rfl | rfl | rfl | rfl <;> norm_num
+  have hCi0 : (Cq : C7)⁻¹ ≠ 0 := inv_ne_zero hCC
+  have hC7 : 7 ≤ ‖(Cq : C7)‖ := by
+    have h1 : ‖((Cq⁻¹ : ℚ) : C7)‖ < 1 := by
+      rw [Rat.cast_inv]
+      exact hτ
+    have h2 := Val7.rat_small h1
+    rw [Rat.cast_inv] at h2
+    exact seven_le_of_inv hCC h2
+  have hpole7 : 7 ≤ max ‖(Bq : C7)‖ ‖(Cq : C7)‖ := hC7.trans (le_max_right _ _)
+  have hzc : ‖(zq : C7) - (c : C7)‖ < 1 := by
+    have e : ((zq : C7) - (c : C7)) * (gq : C7) = (qq : C7) - (c : C7) * (gq : C7) := by
+      linear_combination c4
+    have h := congrArg norm e
+    rw [norm_mul, ug, mul_one] at h
+    rw [h]
+    exact hcz
+  have hℓ : ‖(Bq : C7) * (Cq : C7)⁻¹ - (c : C7)‖ < 1 := by
+    rw [mul_comm]
+    exact hB
+  have hεC : ‖(zq : C7) ^ 2 + (εq : C7) - (zq : C7) ^ 2‖ < 1 := by
+    have e : (zq : C7) ^ 2 + (εq : C7) - (zq : C7) ^ 2 = (εq : C7) := by ring
+    rw [e]
+    exact hε
+  have ic : ‖(c : C7)‖ ≤ 1 := FlatExtra.norm_nat_le c
+  have izl : ‖(zq : C7) + (Bq : C7) * (Cq : C7)⁻¹‖ ≤ 1 := by
+    have e : (zq : C7) + (Bq : C7) * (Cq : C7)⁻¹ =
+        ((zq : C7) - (c : C7)) + ((Bq : C7) * (Cq : C7)⁻¹ - (c : C7)) + ((c : C7) + (c : C7)) := by
+      ring
+    rw [e]
+    exact nle_add' (nle_add' hzc.le hℓ.le) (nle_add' ic ic)
+  obtain ⟨uu, huu⟩ : ∃ uu : C7, uu = (Bq : C7) * (Cq : C7)⁻¹ - (c : C7) := ⟨_, rfl⟩
+  obtain ⟨τc, hτc⟩ : ∃ τc : C7, τc = (Cq : C7)⁻¹ := ⟨_, rfl⟩
+  obtain ⟨pa, hpa⟩ : ∃ pa : C7,
+      pa = (zq : C7) ^ 2 + (εq : C7) - ((Bq : C7) * (Cq : C7)⁻¹) ^ 2 := ⟨_, rfl⟩
+  obtain ⟨pb, hpb⟩ : ∃ pb : C7, pb = (zq : C7) - (Bq : C7) * (Cq : C7)⁻¹ := ⟨_, rfl⟩
+  obtain ⟨pR, hpR⟩ : ∃ pR : C7,
+      pR = (sq : C7) * (Cq : C7)⁻¹ ^ 2 * (rq : C7) - 1 / 2 := ⟨_, rfl⟩
+  have ra : Lemma223.IsRat pa := by
+    rw [hpa]
+    exact (((Lemma223.isRat_rat zq).pow 2).add (Lemma223.isRat_rat εq)).sub
+      (((Lemma223.isRat_rat Bq).mul (Lemma223.isRat_rat Cq).inv).pow 2)
+  have rb : Lemma223.IsRat pb := by
+    rw [hpb]
+    exact (Lemma223.isRat_rat zq).sub ((Lemma223.isRat_rat Bq).mul (Lemma223.isRat_rat Cq).inv)
+  have rR : Lemma223.IsRat pR := by
+    have e : (sq : C7) * (Cq : C7)⁻¹ ^ 2 * (rq : C7) - 1 / 2 =
+        (sq : C7) * (Cq : C7)⁻¹ ^ 2 * (rq : C7) - 1 * (2 : C7)⁻¹ := by ring
+    rw [hpR, e]
+    exact (((Lemma223.isRat_rat sq).mul ((Lemma223.isRat_rat Cq).inv.pow 2)).mul
+      (Lemma223.isRat_rat rq)).sub (Lemma223.isRat_one.mul Lemma223.isRat_two.inv)
+  have rρ : Lemma223.IsRat τc := by
+    rw [hτc]
+    exact (Lemma223.isRat_rat Cq).inv
+  have hτc0 : τc ≠ 0 := by
+    rw [hτc]
+    exact hCi0
+  -- **the facts at an embedding outside the deep row**
+  have fact : ∀ σ : K →ₐ[ℚ] PadicAlgCl 7,
+      ‖(tq : C7)‖ ≤ ‖emb σ (hessDet ((tq : K) * (pq : K)) (1 + (tq : K) * (qq : K))
+        ((tq : K) * (gq : K)) (x / (1 - x)) (y / (1 - y)))‖ →
+      Chart c (sq : C7) uu τc (emb σ (x / (1 - x)))
+          ((emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1) / (sq : C7)) pa pb ∧
+        (∀ i, i ≤ 3 → Eqn c i (sq : C7) uu τc (emb σ (x / (1 - x)))
+          ((emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1) / (sq : C7)) pa pb pR = 0) ∧
+        End24.Deep sq zq εq m ea eb ed (emb σ x) (emb σ y) ∧
+        ‖emb σ (x / (1 - x)) * emb σ (y / (1 - y)) - 1‖ = ‖emb σ x + emb σ y - 1‖ ∧
+        ‖emb σ x / (1 - emb σ x) - (zq : C7)‖ = 1 ∧
+        emb σ x = emb σ (x / (1 - x)) / (1 + emb σ (x / (1 - x))) ∧
+        emb σ y = emb σ (y / (1 - y)) / (1 + emb σ (y / (1 - y))) := by
+    intro σ hP

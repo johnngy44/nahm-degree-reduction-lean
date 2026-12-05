@@ -1,0 +1,171 @@
+import NahmDR.BP24Two
+import NahmDR.FP24Dec
+
+/-!
+# The five flat pairs: two places
+
+"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+24.14 (as Section 24.18 for the boundary pairs, `BP24Two.lean`): the uniqueness of the lift. Two
+places `(X, Q)` and `(X', Q')` of a flat pair with the same `t, u, τ, εa, εb, εR` are compared:
+if `‖X' − X‖ ≤ r̂` and `‖Q' − Q‖ ≤ s r̂`, then the errors of the first-order approximation at the
+two places differ by at most `μ (s r̂)` (`two_point`).
+
+The proof applies the four-point bounds of `BP24Four.lean` to the decomposition of
+`FP24Dec.lean`: the two places and their two base points. The second part of this file is
+generated from `BP24Two.lean` by `tools/fp24/gentwo.py`.
+-/
+
+noncomputable section
+
+set_option linter.unusedSectionVars false
+
+open NahmDR.Strassmann NahmDR.Branch7 NahmDR.Gauss7 NahmDR.Calc NahmDR.QPoly NahmDR.Univ
+  NahmDR.Univ5 NahmDR.Deriv7 NahmDR.Soft24 NahmDR.BP
+
+namespace NahmDR.FP
+
+/-! ## The base: the terms beyond `t^{2j} τ K̄` -/
+
+/-- The terms `t^{2j} τ X^m` of the base. -/
+def selKF (j : ℕ) (t : Mon × ℚ) : Bool :=
+  t.1.getD 0 0 == 2 * j && t.1.getD 1 0 == 0 && t.1.getD 2 0 == 1
+
+/-- The other terms of the base. -/
+def restKF (j : ℕ) (p : QPoly) : QPoly := p.filter fun t => !selKF j t
+
+theorem eval_selKF (w : ℕ → C7) (j : ℕ) (p : QPoly) :
+    eval w (p.filter (selKF j)) = w 0 ^ (2 * j) * w 2 * eval w (kbarF j p) := by
+  have e : kbarF j p = (p.filter (selKF j)).map fun t => ((t.1.set 0 0).set 2 0, t.2) := rfl
+  rw [e, eval_eq_sum, eval_eq_sum, List.map_map, ← List.sum_map_mul_left]
+  congr 1
+  refine List.map_congr_left fun t ht' => ?_
+  obtain ⟨m, c⟩ := t
+  have hm := (List.mem_filter.mp ht').2
+  simp only [selKF, Bool.and_eq_true, beq_iff_eq] at hm
+  simp only [Function.comp_apply]
+  have e0 := evalMon_extract w m 0
+  have e2 := evalMon_extract w (m.set 0 0) 2
+  have g2 : (m.set 0 0).getD 2 0 = m.getD 2 0 := by
+    simp [List.getD_eq_getElem?_getD, List.getElem?_set]
+  rw [g2] at e2
+  rw [e0, e2, hm.1.1, hm.2, pow_one]
+  ring
+
+theorem base_splitF (w : ℕ → C7) (j : ℕ) (p : QPoly) :
+    eval w p = w 0 ^ (2 * j) * w 2 * eval w (kbarF j p) + eval w (restKF j p) := by
+  have h := eval_filter_add w (selKF j) p
+  rw [eval_selKF] at h
+  exact h
+
+theorem norm_rest_leF {w : ℕ → C7} {j : ℕ} {ν : ℝ} (p : QPoly) (hok : baseOKF j p = true)
+    (hint : intOK p = true) (hw1 : ∀ k, ‖w k‖ ≤ 1) (ht : ‖w 0‖ ≤ ν) (hu : ‖w 1‖ ≤ ν)
+    (hτ : ‖w 2‖ ≤ ν) (hν : ν ≤ 1) :
+    ‖eval w (restKF j p)‖ ≤ ‖w 0‖ ^ (2 * j) * ‖w 2‖ * ν := by
+  have h := norm_base_subF p hok hint hw1 ht hu hτ hν
+  have e : eval w p - w 0 ^ (2 * j) * w 2 * eval w (kbarF j p) = eval w (restKF j p) := by
+    rw [base_splitF w j p]
+    ring
+  rwa [e] at h
+
+theorem rest_sizeF {x0 x1 x2 ν : ℝ} (h0 : 0 ≤ x0) (h1 : 0 ≤ x1) (h2 : 0 ≤ x2) (l0 : x0 ≤ ν)
+    (l1 : x1 ≤ ν) (l2 : x2 ≤ ν) (hν : ν ≤ 1) {j a0 a1 a2 : ℕ} (b0 : 2 * j ≤ a0) (b2 : 1 ≤ a2)
+    (hnot : ¬ (a0 = 2 * j ∧ a1 = 0 ∧ a2 = 1)) :
+    x0 ^ a0 * x1 ^ a1 * x2 ^ a2 ≤ x0 ^ (2 * j) * x2 * ν := by
+  have hν0 : 0 ≤ ν := h0.trans l0
+  have k2 : x2 ^ a2 ≤ x2 := pow_le_self_of h2 (l2.trans hν) b2
+  have k1 : x1 ^ a1 ≤ 1 := pow_le_one₀ h1 (l1.trans hν)
+  by_cases c0 : a0 = 2 * j
+  · by_cases c1 : a1 = 0
+    · have c2 : 1 < a2 := by
+        by_contra hc
+        exact hnot ⟨c0, c1, by omega⟩
+      have k2' := pow_le_mul_of h2 l2 hν c2
+      rw [pow_one] at k2'
+      rw [c0, c1, pow_zero, mul_one]
+      calc x0 ^ (2 * j) * x2 ^ a2 ≤ x0 ^ (2 * j) * (x2 * ν) :=
+            mul_le_mul_of_nonneg_left k2' (pow_nonneg h0 _)
+        _ = x0 ^ (2 * j) * x2 * ν := by ring
+    · have c1' : 1 ≤ a1 := by omega
+      have k1' : x1 ^ a1 ≤ ν := (pow_le_self_of h1 (l1.trans hν) c1').trans l1
+      rw [c0]
+      calc x0 ^ (2 * j) * x1 ^ a1 * x2 ^ a2 ≤ x0 ^ (2 * j) * ν * x2 :=
+            mul_le_mul (mul_le_mul_of_nonneg_left k1' (pow_nonneg h0 _)) k2 (pow_nonneg h2 _)
+              (mul_nonneg (pow_nonneg h0 _) hν0)
+        _ = x0 ^ (2 * j) * x2 * ν := by ring
+  · have c0' : 2 * j < a0 := by omega
+    have k0 := pow_le_mul_of h0 l0 hν c0'
+    calc x0 ^ a0 * x1 ^ a1 * x2 ^ a2 ≤ x0 ^ (2 * j) * ν * 1 * x2 :=
+          mul_le_mul (mul_le_mul k0 k1 (pow_nonneg h1 _) (mul_nonneg (pow_nonneg h0 _) hν0)) k2
+            (pow_nonneg h2 _) (mul_nonneg (mul_nonneg (pow_nonneg h0 _) hν0) zero_le_one)
+      _ = x0 ^ (2 * j) * x2 * ν := by ring
+
+/-- **The rest of the base at two points** that share `t, u, τ`. -/
+theorem norm_rest_subF {w w' : ℕ → C7} {j : ℕ} {ν dd : ℝ} (p : QPoly)
+    (hok : baseOKF j p = true) (hint : intOK p = true) (hw1 : ∀ k, ‖w k‖ ≤ 1)
+    (hw1' : ∀ k, ‖w' k‖ ≤ 1) (hag : ∀ k, k ≤ 2 → w' k = w k) (hd : ∀ k, ‖w k - w' k‖ ≤ dd)
+    (ht : ‖w 0‖ ≤ ν) (hu : ‖w 1‖ ≤ ν) (hτ : ‖w 2‖ ≤ ν) (hν : ν ≤ 1) :
+    ‖eval w (restKF j p) - eval w' (restKF j p)‖ ≤ ‖w 0‖ ^ (2 * j) * ‖w 2‖ * ν * dd := by
+  have hdd : 0 ≤ dd := (norm_nonneg _).trans (hd 0)
+  have hn0 := norm_nonneg (w 0)
+  have hn1 := norm_nonneg (w 1)
+  have hn2 := norm_nonneg (w 2)
+  have hν0 : 0 ≤ ν := hn0.trans ht
+  have hσ0 : ∀ k, 0 ≤ sigB w k := fun k => by
+    unfold sigB
+    split_ifs
+    · exact norm_nonneg _
+    · exact zero_le_one
+  have hσ1 : ∀ k, sigB w k ≤ 1 := fun k => by
+    unfold sigB
+    split_ifs
+    · exact hw1 k
+    · exact le_rfl
+  have hwσ : ∀ k, ‖w k‖ ≤ sigB w k := fun k => by
+    unfold sigB
+    split_ifs
+    · exact le_rfl
+    · exact hw1 k
+  have hwσ' : ∀ k, ‖w' k‖ ≤ sigB w k := fun k => by
+    unfold sigB
+    split_ifs with h
+    · rw [hag k h]
+    · exact hw1' k
+  have hdσ : ∀ k, ‖w k - w' k‖ ≤ sigB w k * dd := fun k => by
+    unfold sigB
+    split_ifs with h
+    · rw [hag k h, sub_self, norm_zero]
+      exact mul_nonneg (norm_nonneg _) hdd
+    · rw [one_mul]
+      exact hd k
+  have hI := intQ_of_intOK hint
+  refine BP.norm_eval_sub_le (mul_nonneg (mul_nonneg (mul_nonneg (pow_nonneg hn0 _) hn2) hν0)
+    hdd) _ fun t ht' => ?_
+  have hmem := List.mem_filter.mp (show t ∈ p.filter (fun t => !selKF j t) from ht')
+  refine ⟨hI t hmem.1, ?_⟩
+  have h1 := List.all_eq_true.mp hok t hmem.1
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at h1
+  have hnot : ¬ (t.1.getD 0 0 = 2 * j ∧ t.1.getD 1 0 = 0 ∧ t.1.getD 2 0 = 1) := by
+    intro hc
+    have h2 := hmem.2
+    simp only [selKF, hc.1, hc.2.1, hc.2.2, beq_self_eq_true, Bool.and_self, Bool.not_true,
+      Bool.false_eq_true] at h2
+  have hsz : sizeMon (sigB w) t.1 ≤
+      ‖w 0‖ ^ t.1.getD 0 0 * ‖w 1‖ ^ t.1.getD 1 0 * ‖w 2‖ ^ t.1.getD 2 0 := by
+    have h2 := size_le_prodL hσ0 hσ1 [0, 1, 2] (by decide) t.1
+    have s0 : sigB w 0 = ‖w 0‖ := if_pos (by norm_num)
+    have s1 : sigB w 1 = ‖w 1‖ := if_pos (by norm_num)
+    have s2 : sigB w 2 = ‖w 2‖ := if_pos (le_refl 2)
+    have e1 : (([0, 1, 2] : List ℕ).map fun k => sigB w k ^ t.1.getD k 0).prod =
+        ‖w 0‖ ^ t.1.getD 0 0 * ‖w 1‖ ^ t.1.getD 1 0 * ‖w 2‖ ^ t.1.getD 2 0 := by
+      simp only [List.map_cons, List.map_nil, List.prod_cons, List.prod_nil, mul_one, s0, s1, s2]
+      ring
+    rw [e1] at h2
+    exact h2
+  calc ‖evalMon w t.1 - evalMon w' t.1‖ ≤ sizeMon (sigB w) t.1 * dd :=
+        norm_evalMonAux_sub_size hσ0 hdd hwσ hwσ' hdσ 0 t.1
+    _ ≤ ‖w 0‖ ^ (2 * j) * ‖w 2‖ * ν * dd :=
+        mul_le_mul_of_nonneg_right
+          (hsz.trans (rest_sizeF hn0 hn1 hn2 ht hu hτ hν h1.1 h1.2 hnot)) hdd
+
+/-! ## Two places: the coordinates -/
+

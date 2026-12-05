@@ -1,0 +1,12 @@
+`NahmDR/StatementCheck.lean` prints the axioms of `degree_reduction_holds`, and
+`NahmDR/AuditFinal.lean` those of `degree_reduction`, `degree_reduction_proved`, `Entry.main_abs`,
+`Entry.exc_route`, `Entry.can_route`, `Entry.gen_all` (`check1.log`, `final3.log`,
+4 December 2026). Each list is
+
+`propext`, `Classical.choice`, `Quot.sound`, `Lean.ofReduceBool`, `Lean.trustCompiler`.
+
+There is no `sorryAx`. The first three are the standard axioms of Lean and Mathlib. The last two
+come from `native_decide`: a statement proved by `native_decide` is true if the Lean compiler and
+its runtime evaluate the checker correctly. The kernel does not re-check these computations, and
+external checkers (`lean4checker`, `lake comparator` with other kernels) cannot check proofs that
+use them.
