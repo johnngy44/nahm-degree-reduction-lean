@@ -98,9 +98,16 @@ lake exe cache get    # downloads Mathlib's compiled files
 lake build            # builds the proof and prints the axioms above
 ```
 
-A build from scratch takes many hours, because the finite computations run during the build. Since
-the build runs compiled code, a reviewer who does not want to trust the authors' code should build
-in a virtual machine or a container.
+A build from scratch takes many hours, because the finite computations run during the build, and
+some files need several GB of memory each. On 5 December 2026 a fresh clone of this repository
+(commit `0710e54`, whose Lean files are identical to this version) was built this way on a home
+Windows PC, compiling about eight files at a time. It took about 16 hours in two runs: one file
+(`NahmDR/Con24D4.lean`) ran out of memory in the first run, and running `lake build` again, which
+keeps every file already built, finished with `Build completed successfully (7986 jobs)` and the
+axioms shown above. If a file runs out of memory, close other programs and run `lake build` again.
+
+Since the build runs compiled code, a reviewer who does not want to trust the authors' code should
+build in a virtual machine or a container.
 
 ## Contents
 
