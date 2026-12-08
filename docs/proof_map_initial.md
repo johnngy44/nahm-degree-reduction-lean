@@ -1,6 +1,7 @@
 # Proof map: Theorems 4.1 and 2.1 in Lean
 
-Paper: *Classification of symmetric rank-two modular Nahm sums*, arXiv:2611.12868. This file says
+Paper: *A complete classification of modular Nahm sums of rank two*, arXiv:2611.12868 (the first
+version is titled *Classification of symmetric rank-two modular Nahm sums*). This file says
 where each step of the Lean proof of Theorem 4.1 (the degree bound 24) is, and how Theorem 2.1
 (the degree bound 4) follows. It is a map; the statements are in the files it names. The proof of
 Theorem 2.2 has its own map, [`proof_map.md`](proof_map.md).
@@ -8,6 +9,23 @@ Theorem 2.2 has its own map, [`proof_map.md`](proof_map.md).
 The proof of Theorem 4.1 was added on 7 December 2026. It consists of the 45 files
 `NahmDR/D24*.lean`; with `StatementInitialProp.lean`, `DegreeFour.lean` and `InitialCheck.lean`
 these are 48 new files. No file of the proof of Theorem 2.2 was changed.
+
+Numbers of statements of the paper are those of its second version (source of 7 December 2026).
+Comments in some of the Lean files `NahmDR/D24*.lean` quote other numbers for seven statements of
+Section 4. They mean:
+
+| In the Lean comments | In the paper | Statement |
+|---|---|---|
+| Lemma 4.20 | Lemma 4.11 | the first coefficient: `R₁` on the conic and on two lines, `f_r ≠ 0` |
+| Lemma 4.21 | Lemma 4.12 | rank-one edge divisibility |
+| Lemma 4.22 | Lemma 4.13 | width |
+| Proposition 4.10 | Proposition 4.4 | edges |
+| Proposition 4.17 | Proposition 4.18 | the decoupled case |
+| Theorem 4.16 | Theorem 4.17 | sixfold cancellation |
+| Theorem 4.18 | Theorem 4.19 | common components |
+
+The numbers 4.1, 4.23, 4.24 and 4.25, and Theorem 4.17 where it is called a theorem, are quoted
+correctly in the Lean comments.
 
 ## 1. The theorems
 
@@ -42,7 +60,7 @@ Here the finiteness of `ℚ(x, y)` over `ℚ` is part of the conclusion, whereas
 a hypothesis.
 
 [`freeze_review_initial.md`](freeze_review_initial.md) compares the two statements with the paper
-row by row. It was prepared on 6 December 2026 and awaits the author's sign-off.
+row by row. The author signed it off on 7 December 2026.
 
 `NahmDR/InitialCheck.lean` proves
 
@@ -71,11 +89,11 @@ number `r = λ₁`, and `P = (x/(1 - x), y/(1 - y))` is the Nahm point. Since `�
 | Lemma 4.24 in dimension form: for coprime `F, G ∈ k[X, Y]` the quotient `k[X, Y]/(F, G)` has dimension at most `deg_X F · deg_Y G + deg_Y F · deg_X G` | `D24Count` | `finrank_quot_le` |
 | Two coprime curves through `P` bound `[ℚ(x, y) : ℚ]` | `D24Field` | `jointField_finrank_le` |
 | `D`, `Ψ₁`, `Ψ₂` in `ℚ[X, Y]`; Lemma 4.23 for `j = 2` | `D24Poly` (from `Div14`) | `Psi2xy_div` |
-| `f_r ≠ 0` unless `b = 0`, `a = d = 1` (Lemma 4.20); an irreducible factor `G` of `f_r` through `P` | `D24Fr` | `fr_ne_zero`, `exists_component` |
+| `f_r ≠ 0` unless `b = 0`, `a = d = 1` (Lemma 4.11(d)); an irreducible factor `G` of `f_r` through `P` | `D24Fr` | `fr_ne_zero`, `exists_component` |
 | Case `G ∤ Ψ₂`: `Ψ₂ = D² σ₂ + f_r Φ₂`, bound `3·4 + 3·4 = 24` | `D24J2` | `bound_j2` |
 | Reduction of Theorem 4.1 to three cases with `G ∣ Ψ₂`; the degenerate case `x = y = 1/2` | `D24Cases` | `initial_bound_of_cases` |
-| Lemma 4.21 (rank-one edge divisibility) | `D24Rk1Data`, `D24Rk1` | `edgediv` |
-| Lemma 4.22 (width): if `G ∣ Ψ₂` then `G` has degree at most `2` in `X` and in `Y`, unless `b = 0` and `a = 1` or `d = 1` | `D24Width` | `widthJ2` |
+| Lemma 4.12 (rank-one edge divisibility) | `D24Rk1Data`, `D24Rk1` | `edgediv` |
+| Lemma 4.13 (width): if `G ∣ Ψ₂` then `G` has degree at most `2` in `X` and in `Y`, unless `b = 0` and `a = 1` or `d = 1` | `D24Width` | `widthJ2` |
 | The decoupled cases `b = 0`, `a = 1` or `d = 1`: bound `3` | `D24Decoupled` | `decoupled_bound` |
 | Case `G ∣ Ψ₂`, `G ∤ Ψ₃`: Lemma 4.23 for `j = 3`, bound `2·6 + 2·6 = 24` | `D24J3Data`, `D24J3`, `D24Width` | `bound_j3`, `caseJ3` |
 | Case `G ∣ Ψ₂, Ψ₃`, `G ∤ Ψ₄`: Lemma 4.23 for `j = 4`; for degrees `w + h ≤ 3` the bound `8 (w + h) ≤ 24` | `D24J4Data`, `D24J4` | `bound_j4`, `caseJ4_of` |
