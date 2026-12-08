@@ -1,7 +1,7 @@
 /-!
 # Two-variable literals of the conic census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 15 and 17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 15 and 17.
 The residues modulo `7` of the leading forms `H₁ − ρh³δ³`, `H₂`, `H₃`, `H₄` as polynomials in
 `h` and `δ` (used for the chart `R1`), as token lists (`Con24L2Defs.parseN2`): the number of
 powers of `δ`, then for each power a nested polynomial in the format of `Con24Lit.lean`. They were

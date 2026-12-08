@@ -3,7 +3,7 @@ import NahmDR.UCensus
 /-!
 # The facts at a determinant-unit place with a shift pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition
 `canx:up:prop:unitpart` and Theorem 2.2 (i), in the case `v₇(h) > 0`, `τ ∈ ℤ₇` and
 `k = -min(v₇ B, v₇ C) > 0`.
 

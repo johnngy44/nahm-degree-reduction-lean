@@ -4,8 +4,8 @@ import NahmDR.Chart1
 /-!
 # Valuations in `ℂ₇` and seventh powers of principal units
 
-Tools for the zero-cubic shift-pole residues ("Classification of symmetric rank-two modular Nahm
-sums", arXiv:2611.12868, Section 24), where the places can be ramified to any order and the
+Tools for the zero-cubic shift-pole residues ("A complete classification of modular Nahm sums of
+rank two", arXiv:2611.12868, Section 24), where the places can be ramified to any order and the
 valuations are arbitrary real numbers.
 
 * `val x = -log₇ ‖x‖` is the valuation with `v(7) = 1` (and `val 0 = 0`). `VGe c x` and

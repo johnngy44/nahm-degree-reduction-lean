@@ -3,7 +3,7 @@ import NahmDR.FPoly
 /-!
 # Bivariate polynomials over `𝔽₇` and their values (the determinant-unit census)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13.
 The determinant-unit census eliminates `Y` from the reduced equations of a fibre. This file
 provides the arithmetic and its semantics.
 

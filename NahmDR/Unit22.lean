@@ -5,7 +5,7 @@ import NahmDR.Geom7
 /-!
 # Uniqueness of the lift at a determinant-unit point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.4 and the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.4 and the
 proof of Lemma 22.3: "A rational support point on `D ≠ 0` has actual Nahm local length one."
 
 Let `A = (a b; b d)` have rational entries with common denominator `m` prime to `7`,

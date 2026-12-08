@@ -3,7 +3,7 @@ import NahmDR.Wt22Defs
 /-!
 # Theorem 24.1: the soft-point polynomials, truncated
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.1. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.1. At a
 soft point the paper writes
 
   `X = h - a`,  `Y = (b² + D)/h - d`,  `B = (Z + hV)/(bπ)`,  `C = V/π`,

@@ -3,7 +3,7 @@ import NahmDR.Kap14
 /-!
 # Theorem 16.3: the 428 curve fibres and their moves to the 24 representatives
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16 and
 Proposition 19.1. The residues `(a, b, d, B, C, r)` modulo `7` of the 428 curve fibres of the
 determinant-unit census, and for each a word in the moves `S`, `J`, `T₁` (`T₁` only where
 `a ≢ 0`) that takes it to one of the 24 representatives (`fibWords`, checked by `fibWords_ok`).

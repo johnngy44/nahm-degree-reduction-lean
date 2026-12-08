@@ -7,7 +7,7 @@ import NahmDR.Sec16HS3d
 /-!
 # Lemma 16.1 at the half-shift representatives
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.3. The representatives `(0, 0, 0, 4, 4, r̄)` with `r̄ = 0, 4` (no zero image) and `r̄ = 3`
 (the curve `X + Y = 0`, one flat direction, resolved at the second normal order).
 

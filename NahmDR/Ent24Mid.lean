@@ -4,7 +4,7 @@ import NahmDR.Ent24MidData
 /-!
 # The entry table for a shift pole: the rows `0 < v(D) ≤ k`, all directions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3,
 steps 1 and 2 (the leading equations `Rⱼ`).
 
 The matrix is `(tp, 1 + tq; 1 + tq, tg)` with `‖t‖ < 1` and `p, q, g` integral, `τ = 1/C` is

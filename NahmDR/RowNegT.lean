@@ -6,7 +6,7 @@ import NahmDR.TPoleRowI
 /-!
 # Rows `E1b.neg->n.tpole`: `v₇(h) < 0`, after the reciprocity a pole of `τ*`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.4 and
 Sections 11.24 to 11.28. The canonical datum has `h = M/N` with `7 ∤ M`, `N = 7ˢ N₀`, `s ≥ 1`,
 and `τ = n/d`. The reciprocity sends it to
 

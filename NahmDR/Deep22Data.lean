@@ -3,7 +3,7 @@ import NahmDR.Deep22Defs
 /-!
 # Lemma 22.2 (deep nonsoft places): the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.3. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.3. The
 Boolean checks of `Deep22Defs.lean` on the scaled weighted forms, evaluated by compiled code
 (`native_decide`). All the polynomials have two or three variables and at most a few dozen
 terms.

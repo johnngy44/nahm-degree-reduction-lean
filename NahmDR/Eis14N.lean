@@ -7,7 +7,7 @@ import NahmDR.Cen14QAll
 /-!
 # Non-Eisenstein centres and killed shifts at a point (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 
 * `digit2`: the first `7`-adic digit of a `7`-integral rational close to `a₀ < 7` is `a₀`.
 * `noneis_eps`: at an entry of `Cen14N.nonEnts`, with one solution in the residue disc, the

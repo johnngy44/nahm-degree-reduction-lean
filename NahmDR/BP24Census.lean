@@ -3,7 +3,7 @@ import NahmDR.BP24Lit
 /-!
 # The boundary pairs: the transverse census modulo `7`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18.
 For `z = 0, −1` (written `0, 1`) the reduced first-order equations are
 
   `n̄ᵢ(x) w + L̄ᵢ(x)(η) = 0`,   `L̄ᵢ(η) = ηa L̄ᵢa + ηb L̄ᵢb + ηR L̄ᵢR + ηρ K̄ᵢ`   (`i = 0, …, 3`),

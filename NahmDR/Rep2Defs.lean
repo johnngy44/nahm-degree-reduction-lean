@@ -3,7 +3,7 @@ import NahmDR.Rep14Defs
 /-!
 # Row E1b.u.int at the repeated residues: the census (Section 11)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11 (the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11 (the
 canonical matrix `(1, -h; -h, τ)` with integral shifts and scalar) at the two repeated residues
 `(a, b, d) ≡ (1, 3, 5), (1, 5, 6)` (root of multiplicity two, local length four, critical point
 `(X, Y) ≡ (1, 3)`, cap four). Only `X` and `y = Y/(1 + Y)` are global units in the canonical

@@ -3,7 +3,7 @@ import NahmDR.Sec16W
 /-!
 # Lemma 16.1 with five or six normal coordinates
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.2. The second and fourth exact loci have five transverse coordinates, the zero centre six.
 The chart of `Sec16Defs.lean` is extended by the pairs `ex` of an extra normal coordinate and its
 scaled coordinate: `(31, 7)` (the slot of the second kept parameter becomes a normal coordinate,

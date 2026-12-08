@@ -4,7 +4,7 @@ import NahmDR.TCount
 /-!
 # Local counts in two variables, by Weierstrass preparation and division
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.9:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.9:
 
 > When `b = 0` in the residue field and `h` is a unit, `Y = -d` on `D = 0` and
 > `V(D) = hY(1 + Y) ≠ 0`, giving length two. … At a rank-zero point `b = h = d + Y = 0`, the two

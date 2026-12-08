@@ -5,7 +5,7 @@ import NahmDR.Deep24
 /-!
 # The deep places of the five rank-one directions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.6
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.6
 ("Deep-entry conclusion"), 24.7 and 24.12.
 
 The matrix is `(tp, 1 + tq; 1 + tq, tg)` with `‖t‖ = 7^{-(k+1)}`, `(p, q, g) ≡ (α, β, γ)` one of

@@ -5,7 +5,7 @@ import NahmDR.Branch7
 # Gauss norms over `ℂ₇`
 
 Generic facts used for the first-order systems of Sections 15.3 and 20.2 of
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868):
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868):
 
 * `k7_infinite`: the residue field `k₇` is infinite (a root of `Xᑫ − X − 1`, `q = #k₇`, would
   reduce to an element with `ωᑫ = ω` and `ωᑫ − ω − 1 = 0`).

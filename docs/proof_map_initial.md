@@ -11,21 +11,6 @@ The proof of Theorem 4.1 was added on 7 December 2026. It consists of the 45 fil
 these are 48 new files. No file of the proof of Theorem 2.2 was changed.
 
 Numbers of statements of the paper are those of its second version (source of 7 December 2026).
-Comments in some of the Lean files `NahmDR/D24*.lean` quote other numbers for seven statements of
-Section 4. They mean:
-
-| In the Lean comments | In the paper | Statement |
-|---|---|---|
-| Lemma 4.20 | Lemma 4.11 | the first coefficient: `R₁` on the conic and on two lines, `f_r ≠ 0` |
-| Lemma 4.21 | Lemma 4.12 | rank-one edge divisibility |
-| Lemma 4.22 | Lemma 4.13 | width |
-| Proposition 4.10 | Proposition 4.4 | edges |
-| Proposition 4.17 | Proposition 4.18 | the decoupled case |
-| Theorem 4.16 | Theorem 4.17 | sixfold cancellation |
-| Theorem 4.18 | Theorem 4.19 | common components |
-
-The numbers 4.1, 4.23, 4.24 and 4.25, and Theorem 4.17 where it is called a theorem, are quoted
-correctly in the Lean comments.
 
 ## 1. The theorems
 

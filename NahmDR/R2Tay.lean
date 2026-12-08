@@ -3,7 +3,7 @@ import NahmDR.R2Jet
 /-!
 # Row R2: the Taylor data at the cyclotomic point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23: the
 Taylor facts of Lemmas 23.2 and 23.3 in the coordinate `u = x/ξ - 1`, from the jets of `R2Jet`.
 
 `MatData` collects a matrix `(a, b; b, d)` over `ℤ₇` with `a = 1/2 + αₐ`, `b = w + 1/2 + α_b`,

@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Lemma 4.24 in dimension form
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Lemma 4.24, in the form used by the Lean proof of Theorem 4.1. Let `k` be a field and let
 `F, G ∈ k[X, Y]` be nonzero polynomials with no common factor of positive degree (`IsRelPrime`).
 Let `p, q` be the degrees of `F` in `X` and in `Y`, and `w, h` those of `G`. Then

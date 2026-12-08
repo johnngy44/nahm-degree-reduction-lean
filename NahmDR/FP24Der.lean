@@ -4,7 +4,7 @@ import NahmDR.FP24Red
 /-!
 # The five flat pairs: the derivative of the census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14 (as `BP24Der.lean` for the boundary pairs): "at each common root, a unit normal derivative
 and the squarefree wedge gcd give a nonzero two-equation Jacobian". This file is the algebra over
 a domain of characteristic `7`, with no analysis:

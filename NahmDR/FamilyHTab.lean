@@ -4,7 +4,7 @@ import NahmDR.QuintTTab
 /-!
 # Family H: the residue tables
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868). This file holds the computable definitions and the `native_decide` tables for
 family H; their meaning is proved in `FamilyHCert.lean` (kept apart so that the tables are not
 recomputed when the proofs change).

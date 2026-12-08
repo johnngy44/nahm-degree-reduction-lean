@@ -5,8 +5,8 @@ import NahmDR.FamilyTQ
 # Family H: the equations `Q₂, Q₃`
 
 Family H is `A = (1, -1; -1, τ)`; the first Nahm equation gives `y = x/(1 - x)`, so the letters
-are `X` (the value `y`) and `Y = X/(1 - X)` (Section 7 of "Classification of symmetric rank-two
-modular Nahm sums", arXiv:2611.12868). The numerators `Ψⱼ = D^{3j} λⱼ` satisfy
+are `X` (the value `y`) and `Y = X/(1 - X)` (Section 7 of "A complete classification of modular
+Nahm sums of rank two", arXiv:2611.12868). The numerators `Ψⱼ = D^{3j} λⱼ` satisfy
 
   `(1 - X)^{3j} Ψⱼ(X, Y) = facⱼ · Qⱼ(X) + ((1 - X) Y - X) · Wⱼ(X, Y)`,
 

@@ -4,7 +4,7 @@ import NahmDR.LamOne
 /-!
 # Row E0 of Table 6: the small diagonal row (Proposition 8.1)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, version of
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, version of
 8 November 2026), Section 8 (p. 40). Built and checked on 15 November 2026 (no `sorry`). Table 6 records cap 3 for this row, coefficient order 1 in
 practice (only `λ₁` is used), and no use of the degree-24 bound.
 

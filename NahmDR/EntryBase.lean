@@ -4,7 +4,7 @@ import NahmDR.NahmPoint
 /-!
 # Entry: from the hypotheses of Theorem 2.2 to a datum
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.1. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.1. The
 frozen statement `NahmDR.degree_reduction` is about the subfield `K = ℚ(x, y)` of `ℝ`
 (`jointField x y`), the real Nahm equations with real powers, and the coefficients `λ_j`
 evaluated in `ℝ`. The rows are stated for an abstract field `K` with two generators and a real

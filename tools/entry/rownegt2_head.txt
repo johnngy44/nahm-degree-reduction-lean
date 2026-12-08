@@ -3,7 +3,7 @@ import NahmDR.RowNegT
 /-!
 # Rows `E1b.neg->n.tpole` without the sign of `y` at the real place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 19.2 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 19.2 and
 19.4. On the route of the locus `E₁` (word `T₁, I, S`) the canonical point is
 `(x_c, y_c) = (1 - y, -x/(1 - x))`: `0 < x_c < 1`, but `y_c < 0`. The rows
 `RowNeg.finrank_le_four_neg_tpole` assume `0 < y < 1`, used only to exclude the exact curve

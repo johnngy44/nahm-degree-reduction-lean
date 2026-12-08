@@ -4,7 +4,7 @@ import NahmDR.Thm163Move
 /-!
 # Lemma 12.4: the mod-nine obstruction
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 12.4. Let
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 12.4. Let
 `K` be a real field with a point `(x, y)` of the Nahm equations
 `(1 - x)^m = x^α y^β`, `(1 - y)^m = x^β y^δ` (a symmetric rational matrix with denominator
 `m`). For an integer relation vector `w ∈ S` (`Lag3.InS`) the monomial

@@ -5,7 +5,7 @@ import NahmDR.Sec161L3
 /-!
 # Lemma 16.1 at the zero centre
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.2. The representative `(0, 0, 0, 0, 0, 0)`: all six parameters `a, b, d, B, C, r` are small,
 the residue point of every determinant-unit place lies on `XY + X + Y = 0` (`on_curve0`), and
 the six parameters are the normal coordinates of the chart `famZC`.

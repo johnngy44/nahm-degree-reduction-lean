@@ -5,7 +5,7 @@ import NahmDR.Residue7
 /-!
 # The residue field of `ℂ₇` and reduction of polynomials (the determinant-unit census)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13.
 
 * `mIdeal = {‖x‖ < 1}`, a maximal ideal of `O7`; `κ7 = O7 ⧸ mIdeal` is a field, `πκ` the
   reduction, `φκ : 𝔽₇ → κ7`.

@@ -5,7 +5,7 @@ import NahmDR.Geom7
 /-!
 # The branch series on the disc of radius `7^{-7/24}`: graded bounds (Section 11.28)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.24 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.24 and
 11.28. In the balanced case `A = E` the cubic coefficient of the first-coefficient equation can
 cancel, and the Weierstrass degree on the disc `v(1 - y) ≥ ρ = 7/24` is read off from the quartic
 and quintic coefficients. This needs more of the branch series `U(c·t) = Σ uₙ cⁿ tⁿ`,

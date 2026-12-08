@@ -4,7 +4,7 @@ import NahmDR.Val7
 /-!
 # The norm on the unit places (Section 11.24, the two valid norms)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. In the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. In the
 rows `E1b.n.tpole` the letters `X` and `y` are global units, and at a nonunit place their residues
 are `-1` and `1`. So the product of the conjugates of `X` (of `y`) over the **unit** places is
 congruent to `±1`.

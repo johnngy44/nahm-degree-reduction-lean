@@ -4,7 +4,7 @@ import NahmDR.Cen23Defs
 /-!
 # The curve fibres of Lemma 23.8: the fibre lists
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 The leading census of Lemma 23.8 (`Cen23Defs.lean`) leaves 81 curve fibres. The 69 with
 direction `(1 : v)` lie on the three exact families of Lemma 22.3 (sum, product, dual sum); the
 12 with direction `(0 : 1)` become fibres with direction `(1 : 0)` of the product and dual-sum

@@ -5,7 +5,7 @@ import NahmDR.Sec165
 /-!
 # Lemma 16.1 on the third exact locus
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.2. The representatives `(0, 0, 0, 1 - s₀, s₀, r₀)` of the third locus with `s₀ = 1, 6, 5`
 (`(0, 0, 0, 0, 1, 0)`, `(0, 0, 0, 2, 6, 6)`, `(0, 0, 0, 3, 5, 4)`).
 

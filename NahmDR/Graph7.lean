@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # The residue graph at seven (Section 19.3 and Appendix B.2)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, version of
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, version of
 8 November 2026), Section 19.3 (p. 115) and Appendix B.2 (p. 236).
 
 After the uniform normalization of Section 19.3, the matrix `A = (a b; b d)` is integral at 7. Its

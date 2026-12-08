@@ -4,7 +4,7 @@ import NahmDR.Int24Cusp
 /-!
 # The deep row for integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.6.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.6.
 The matrix is `(tp, 1 + tq; 1 + tq, tg)` with `‖t‖ = 7^{-(k+1)}` and `(p, q, g) ≡ (α, β, γ)`, one
 of the `57` directions; the shifts `B, C` are `7`-integral. The statements and proofs are those
 of `Ent24Deep.lean` (`deep_row`, `deep_row_emb`), with the cusp equation `F(h) ≡ 0` at a deep

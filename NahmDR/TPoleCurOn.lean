@@ -3,7 +3,7 @@ import NahmDR.DU14Defs
 /-!
 # Theorem 11.16: the first equation at the nine fibres with the curve `X + Y + 1 = 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.26: "In
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.26: "In
 every fibre the zero set of `F₀ = Ψ₁ - R D³` modulo `7` is the curve together with inadmissible
 lines." At the inverse residue `(1, 0, 0)` and the fibres `(J̄, K̄, 3)` with `K̄ = J̄ + 4`, or
 `(J̄, K̄) = (3, 1), (4, 0)`,

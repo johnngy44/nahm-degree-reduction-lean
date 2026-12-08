@@ -3,7 +3,7 @@ import NahmDR.R2Ser
 /-!
 # Row R2: four roots of a nearly monic series
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23
 (Lemma 23.2 and the proofs of Lemma 23.3 and Theorem 23.4), in a pointwise form.
 
 Let `u₀, …, u₃` be distinct points of the open unit disc of `ℂ₇` and

@@ -3,7 +3,7 @@ import NahmDR.D24Sig3Data
 /-!
 # The determinant conic: the value of order `0` of `σ₃`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the common components of degree `(1, 1)`. With the notation of `NahmDR.D24ConicData`
 and `NahmDR.D24Sig3Data`:
 

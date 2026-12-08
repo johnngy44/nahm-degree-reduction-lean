@@ -3,7 +3,7 @@ import NahmDR.Wt22Defs
 /-!
 # The rank-one cusp of the zero-cubic rows: the computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 20 (row
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 20 (row
 `R1.int`): the deep places over the rank-one cusp, for integral shifts and `v(r) ≥ -k`.
 
 The matrix is `a = t(z² + ε)`, `b = 1 + tz`, `d = t` with `v(t) ≥ 1`, and `h = a + X`. Write

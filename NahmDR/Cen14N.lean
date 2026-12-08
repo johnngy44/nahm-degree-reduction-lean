@@ -5,7 +5,7 @@ import NahmDR.Cen14JDefs
 /-!
 # Non-Eisenstein centres and the bridge to the shift census (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The jet census `Cen14J.mats` flags twelve rational centres as non-Eisenstein, and at some centres
 it lists the shift residues killed by the single-point tests `T₂` / `Tr` (`Cen14.ratEnts`,
 `Cen14Q.qEnts`).

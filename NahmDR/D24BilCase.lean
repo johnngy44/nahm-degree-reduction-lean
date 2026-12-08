@@ -4,7 +4,7 @@ import NahmDR.D24Common
 /-!
 # Common components of degree `(1, 1)`: the reduction to the endpoint family
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. Let `G` be an irreducible common component of `f_r`, `σ₂`, `σ₃` of degree `(1, 1)`
 through the Nahm point, `b ≠ 0`. Then the parameters lie on one of the five loci, where `G` is not
 the Nahm relation and the bound follows (`bil_not_dvd_loci`, `bound_of_loci_rel`), or in one of the

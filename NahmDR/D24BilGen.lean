@@ -6,7 +6,7 @@ import NahmDR.D24Loci
 /-!
 # Common components of degree `(1, 1)`: the generic case and the five loci
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. Let `G` be an irreducible common component of `f_r`, `σ₂`, `σ₃` of degree `(1, 1)`,
 `b ≠ 0`.
 

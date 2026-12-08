@@ -4,7 +4,7 @@ import NahmDR.Flat24JData
 /-!
 # The flat fibres: uniqueness over a residue
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.15. Two
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.15. Two
 conic places over one datum `p* + w η` of a flat fibre with the same residue `h̄` coincide.
 
 Put `q = h − t α*` and `Y = (1 + t w ζ)/q`. At a conic place `ζ` is integral and

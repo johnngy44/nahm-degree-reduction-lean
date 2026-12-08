@@ -7,7 +7,7 @@ import NahmDR.Lemma223
 /-!
 # The boundary pairs: the residue of a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18,
 Lemma 24.7 (the location of the residue). At a place of a boundary pair where the four normalized
 equations vanish, write `p = (εa, εb, εR, uτ) ≈ c · η` with `‖c‖ = s` and `η ∈ 𝔽₇⁴`. Then the
 local approximation (`Place.local_approx`), divided by `c` and reduced modulo the open unit disc,

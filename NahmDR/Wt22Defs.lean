@@ -3,7 +3,7 @@ import NahmDR.Norm22Defs
 /-!
 # The weighted forms of Section 22.2: the chart at a determinant-nonunit place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2. At a
 place with `v(D) > 0` the paper writes `h = a + X`, `U = DB`, `V = DC`,
 
   `L = h(bU - hV)`,  `T = q/6`,  `H = b(h - a)(1 + h - a) q'(h) h / 24`,  `W = HD`,

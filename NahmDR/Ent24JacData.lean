@@ -3,7 +3,7 @@ import NahmDR.Ent24JacDefs
 /-!
 # The isolated points of the entry table: the checks of the Jacobian test
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 The checks of `Ent24JacDefs.lean`, by `native_decide`:
 
 * `ddChk_ok`: the exact identity of divided differences for `R′₂, R′₃, R′₄`, with the

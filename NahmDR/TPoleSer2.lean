@@ -3,7 +3,7 @@ import NahmDR.TPoleSer
 /-!
 # The monomial series `κ · vⁱ · U(c·t)ᵘ` and its coefficient bound (Section 11.24)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. Each
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. Each
 monomial `co · vⁱ Uᵘ hˡ τᵈ Jʲ Kᵏ Rᵠ` of `24·Fpole`, rescaled by `v = c·t`, becomes the power series
 `termSeries m = C κₘ · (C c · X)ⁱ · U(c·t)ᵘ` over `ℂ₇`, with `κₘ = co · hˡ τᵈ Jʲ Kᵏ Rᵠ`. Its
 degree-`n` coefficient vanishes for `n < i`, has norm `≤ ‖κₘ‖·‖c‖ⁱ` always, and norm `< ‖κₘ‖·‖c‖ⁱ`

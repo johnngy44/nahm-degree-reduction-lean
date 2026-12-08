@@ -6,7 +6,7 @@ import NahmDR.Rep2C2
 /-!
 # Row E1b.u.int at the repeated residues: the bound at a fibre (Section 11)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11, the
 canonical matrix with integral shifts at the repeated residues `(1, 3, 5)`, `(1, 5, 6)`. The
 places of a field `K` (the `PtFacts` of `Asm22`, distinct) with the norms of `X` and
 `y = Y/(1 + Y)` equal to `±1` number at most four.

@@ -3,7 +3,7 @@ import NahmDR.TPoleSer4
 /-!
 # The full series `fSer24` and its value `24·Fpole` (Section 11.24, Strassmann setup)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. The
 power series `fSer24 = Σ_{m ∈ allMonos} termSeries m` over `ℂ₇` has coefficients tending to zero
 (`null_coeff_fSer24`, via the subring `geomRing`) and sums, at a nonunit place `t`, to
 `24·Fpole(c·t, U(c·t), …)` (`ev_fSer24`) — using `ev_termSeries` per monomial and `fpole_monoSum`.

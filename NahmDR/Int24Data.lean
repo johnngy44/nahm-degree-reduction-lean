@@ -3,7 +3,7 @@ import NahmDR.Int24Defs
 /-!
 # The second coefficient in powers of the determinant: the check
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 15. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 15. The
 Boolean check of `Int24Defs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

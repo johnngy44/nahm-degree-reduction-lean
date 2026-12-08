@@ -3,7 +3,7 @@ import NahmDR.Soft22
 /-!
 # The deep count at the zero-cubic residue
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.11 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.11 and
 24.12: on the surviving disc `v(w) ≥ 1/2` the Nahm equations have at most three solutions.
 
 Let `t, z, ε ∈ ℂ₇` with `0 < ‖t‖ < 1`, `z` and `1 + z` units and `ε` small, and

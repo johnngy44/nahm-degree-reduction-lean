@@ -3,7 +3,7 @@ import NahmDR.USubst
 /-!
 # The flat locus is approached slowly: `‖xy - 1‖ < ‖τ + 2h‖`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the curve class
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the curve class
 `(0, 1, 0)` of the unit part. At a unit place of the class the residue point lies on the flat
 curve `X + Y + 1 = 0`, i.e. `xy ≡ 1`. The Nahm equations
 

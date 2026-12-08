@@ -3,7 +3,7 @@ import NahmDR.Trunc22
 /-!
 # Substitution to first order with two further small parameters: the computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8: the
 mixed chart. The definitions of `Trunc23.lean`, without the proofs, so that the computations can
 be compiled on their own. As in `Trunc22.lean`, a polynomial is carried as a pair (order `0`,
 order `1`) in the variables of a list `L` (the normal coordinates and the transverse coordinate).

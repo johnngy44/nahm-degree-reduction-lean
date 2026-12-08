@@ -3,7 +3,7 @@ import NahmDR.TPlace
 /-!
 # At most one determinant-unit place over a residue point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section
 "The determinant-unit part", paragraph "Why local units give unique lifts", in the case
 `v₇(h) > 0`, `τ ∈ ℤ₇`: at a unit place the Nahm Jacobian is a unit, so each residue point
 has at most one lift.

@@ -3,7 +3,7 @@ import NahmDR.Cen23Defs
 /-!
 # The leading census of Lemma 23.8: the check
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 `census23All_ok` runs the census of `Cen23Defs.lean`: for each of the 147 matrix residues of
 `M23`, the 8 directions and the 7 values of `ρ`, the fibre is one of the 81 curve fibres of
 `curveFibs23`, or its derivation is accepted by the checker of `Deriv7.lean` and ends with the

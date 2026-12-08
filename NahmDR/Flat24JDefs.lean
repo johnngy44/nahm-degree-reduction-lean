@@ -3,7 +3,7 @@ import NahmDR.Flat24Defs
 /-!
 # The flat fibres: the Jacobian census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.15. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.15. At a
 root `h̄` of the census polynomial `gp` of a direction `η̄` (`Flat24Defs.etaOK`) the Jacobian of
 the scaled first-order system `z̄ νⱼ + λⱼ = 0` in `(h, z)` is, up to units, `P′ᵢⱼ(h̄)` with
 `Pᵢⱼ = νᵢλⱼ − νⱼλᵢ`. The check `jacOK`: for every family, residue `c̄` and direction `η̄ ≠ 0`,

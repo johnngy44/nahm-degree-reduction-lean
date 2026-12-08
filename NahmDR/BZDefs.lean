@@ -4,7 +4,7 @@ import NahmDR.DUZDefs
 /-!
 # Row U1.bzero.int: the census (Section 12)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 12 (finite
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 12 (finite
 zero-coupling residue fibres), at the 49 residues `(a₀, 0, d₀)` of the matrix.
 
 * A place with a small determinant lies over the rank-zero centre `(X, Y) ≡ (-a₀, -d₀)`

@@ -3,7 +3,7 @@ import NahmDR.Sec16XSem
 /-!
 # Lemma 16.1 at a place, five or six normal coordinates: the chart points
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16.2.
 The point `wX` of the chart: `Norm22.wN` with the scaled coordinates `z₅` at `x₇` and `z₆` at
 `x₈`. The extra normal coordinates are at `x₃₁` (`n₅ = sc z₅`) and, for the zero centre, at `x₃₀`
 (`n₆ = sc z₆`).

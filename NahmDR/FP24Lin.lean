@@ -4,7 +4,7 @@ import NahmDR.FP24Defs
 /-!
 # The five flat pairs: the first-order computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.13–24.14. As in `BP24Lin.lean`: the truncated substitutions of `linKF` and the truncated
 product `e0xF = R X³ δ³` are exact up to one remainder in `dropL` (terms with `u`, `τ` or `t`,
 or of degree at least two in `Q, εa, εb, εR`), the same at all points of a family. The

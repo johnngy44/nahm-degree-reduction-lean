@@ -3,7 +3,7 @@ import NahmDR.CanT2
 /-!
 # The inverse chart of the τ-pole rows with `v₇(h) ≥ 0` (Section 11.24)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. For
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. For
 the canonical matrix `(1, b; b, d)` (`b = -h`, `d = τ`) with `‖b‖ ≤ 1 < ‖d‖`, the inverse matrix
 `A⁻¹ = (d, -b; -b, 1)/(d - b²)` is integral with residue `diag(1, 0)`, and the move `I` gives a
 datum at `(1 - x, 1 - y)` in the same field. This is the construction in the proof of

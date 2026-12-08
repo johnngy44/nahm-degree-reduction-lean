@@ -4,7 +4,7 @@ import NahmDR.Ent24JacDefs
 /-!
 # The conic chart: the exact first two equations and their divided differences
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17 (the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17 (the
 unique lifts of the conic places). In the chart `a = tα`, `b = 1 + tβ`, `d = tγ`, `D = tδ`,
 
   `t^{2j} Fⱼ = h^{3j} Ψⱼ`   (`j = 1, 2`)

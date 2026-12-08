@@ -7,7 +7,7 @@ import NahmDR.Chart14b
 /-!
 # Where the determinant-nonunit places lie (Lemma 14.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 14.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 14.4.
 At a point with `X, 1 + X, Y, 1 + Y` units, `‖D‖ < 1` and `Ψ₂ = 0`:
 
 * `R_small`: `‖R‖ < 1` (`36/5 R² = -D(R A_G + D J₂)`);

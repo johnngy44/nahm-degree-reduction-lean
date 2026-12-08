@@ -5,7 +5,7 @@ import NahmDR.Thm241
 /-!
 # Section 24.6: a deep point that is not soft has `F ≡ 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.6:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.6:
 "Theorem 24.1 supplies `F(H) = 0` when `v(Z) > 0` and `v(D) > k`. For `v(Z) = 0`, the following
 support calculation gives the same conclusion. … If `F(H) ≠ 0`, both singleton initial forms are
 nonzero. On the joining face the normalized equations have numerators

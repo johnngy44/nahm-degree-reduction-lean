@@ -5,7 +5,7 @@ import NahmDR.TPoint
 /-!
 # The boundary pairs: the points at a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.17. A
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.17. A
 boundary pair at a place is written
 
   `a = t(ℓ² + εa)`, `b = 1 + t(ℓ + εb)`, `d = t`, `Y = (1 + tQ)/X`, `τB = τ + u` or `u − 1`,

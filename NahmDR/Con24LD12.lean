@@ -3,7 +3,7 @@ import NahmDR.Con24LDefs
 /-!
 # The conic census: the literals of `P₁`, `P₂` and of the minor
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. The
 checks `chkP 1`, `chkP 2` and `chkQ` of `Con24LDefs.lean`, evaluated by compiled code
 (`native_decide`).
 -/

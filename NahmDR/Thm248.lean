@@ -4,7 +4,7 @@ import NahmDR.ReflectJ
 /-!
 # Theorem 24.8: the zero-cubic shift-pole bound
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 24.8, for
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 24.8, for
 the two zero-cubic matrix residues `A₀ = (0 1; 1 0)` and `I − A₀ = (1 −1; −1 1)` modulo `7`.
 Let `K = ℚ(x, y)` be a number field of degree at most `41`, where `(x, y)` is a solution of the
 Nahm equations `(1 − x)^m = x^α y^β`, `(1 − y)^m = x^β y^δ` of the rational matrix

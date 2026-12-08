@@ -3,7 +3,7 @@ import NahmDR.QPoly
 /-!
 # The residue census of the determinant-unit part: certificates
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:census`, in the case `v₇(h) > 0` (residue matrix `(1, 0; 0, τ̄)`).
 
 At a determinant-unit place with a shift pole, `UTop.upoint_residue` gives three congruences

@@ -3,7 +3,7 @@ import NahmDR.Top5
 /-!
 # A checker for residue derivations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.4 and
 22.5: the leading and the normal census are finite calculations in `𝔽₇[X, Y]` (gcds, saturation
 by explicitly stated nonzero factors). This file gives a small format in which such a calculation
 can be written down and checked, with one soundness theorem for all of them.

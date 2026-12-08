@@ -4,7 +4,7 @@ import NahmDR.BPPsi
 /-!
 # The boundary pairs of Section 24: the computations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.17–24.18. For the two boundary pairs `z = 0, −1` the normalized equations
 
   `Eⱼ = τ^{j+1} X^{3j} Ψⱼ / t^{2j}`   (`j = 2, 3, 4`),

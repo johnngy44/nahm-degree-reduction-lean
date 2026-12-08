@@ -3,7 +3,7 @@ import NahmDR.TPoleBalR
 /-!
 # Proposition 11.20: the balanced case with cancellation (Section 11.28)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 11.20.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 11.20.
 
 Balanced case `s + 2 v(K) = A`, `A ≤ 0`, `A ≤ 2 v(J)`, `s ≥ 2`, with `v(R) + s ≥ A`, exact
 `‖h K²‖ = 7^{-A}` and cancellation in the cubic constant, `‖12J² - 1 - 12hK²‖ < 7^{-A}` (without

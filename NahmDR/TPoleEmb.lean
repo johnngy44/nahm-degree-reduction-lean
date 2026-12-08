@@ -4,7 +4,7 @@ import NahmDR.TPoleBal0
 /-!
 # The nonunit places of the τ-pole chart: the count over the number field (Section 11.24, (N))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.24 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.24 and
 11.28. The canonical matrix is `(1, -h; -h, τ)` with `v₇(h) = s > 0` and `v₇(τ) = -T < 0`; the
 inverse shifts `J, K` and the inverse scalar `R` are rational.
 

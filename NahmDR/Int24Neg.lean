@@ -3,7 +3,7 @@ import NahmDR.Int24Cusp
 /-!
 # Integral shifts: a place that is not deep has `v(r) ≥ -v(t)`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.7. For the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.7. For the
 matrix `(tp, 1 + tq; 1 + tq, tg)` with `7`-integral `p, q, g, B, C`, `0 < ‖t‖ < 1`, a unit `X`,
 integral `Y`, and `Ψ₁ = r D³`: if `‖t‖ ≤ ‖D‖` then `‖t r‖ ≤ 1` (`nondeep_r`). Indeed
 

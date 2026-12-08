@@ -5,7 +5,7 @@ import NahmDR.Ent24Two
 /-!
 # The conic chart: unique places over a residue point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. In the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. In the
 chart `a = tα`, `b = 1 + tβ`, `d = tγ`, `D = tδ`:
 
 * `fEx_val`: `t^{2j} Fⱼ(h, δ) = h^{3j} Ψⱼ` exactly (`j = 1, 2`);

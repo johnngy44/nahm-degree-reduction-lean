@@ -41,7 +41,7 @@ import NahmDR.Statement
 /-!
 # Families T and H: the first-coefficient bounds (Section 7.1)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, version of
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, version of
 8 November 2026), Section 7.1, p. 36: "Nonvanishing of the first-coefficient equations".
 
 * Family T, `A = (1, -h; -h, 1)`: the point is diagonal, `K = ℚ(X)`, and

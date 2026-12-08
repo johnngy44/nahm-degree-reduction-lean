@@ -5,7 +5,7 @@ import NahmDR.Lemma223
 /-!
 # Lemma 16.1 at a place, with five or six normal coordinates
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16.2.
 The statements of `Sec16Sem.lean` and `Sec16WSem.lean` for the layouts of `Sec16X.lean`, at an
 abstract point `w` of the chart and an abstract residue point `wc`.
 

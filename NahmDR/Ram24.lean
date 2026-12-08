@@ -4,7 +4,7 @@ import NahmDR.Ncap
 /-!
 # The ramification alternative
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.4,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.4,
 Lemma 24.2: "Let `F/ℚ₇` have ramification index `e`, and let `W` be a principal unit. If
 `v(W^{7^k} − 1) = k` for an integer `k ≥ 1`, then either `v(W − 1) = 1/7` or `42 ∣ e`."
 

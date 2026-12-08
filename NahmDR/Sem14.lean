@@ -3,7 +3,7 @@ import NahmDR.SP14
 /-!
 # The single-point test: the contradiction from computed data (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 Let `t` be a point of the disc with `‖t‖³ = 1/7` (`σ = ‖t‖`), and let `R, D, A, J, G` be series
 over `O7` (in the application: the blocks `Ψ₁`, the Hessian `D`, `A_G`, `J₂` along the curve and the
 series `G` of `Disc14`). Suppose computed polynomials `R̂, D̂, Â, Ĵ, Ĝ` (the hats)

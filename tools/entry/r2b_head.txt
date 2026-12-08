@@ -4,7 +4,7 @@ import NahmDR.BP24Fld
 /-!
 # Row R2 at a real embedding (Theorem 23.1 without the hypotheses of the positive point)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 23.8 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 23.8 and
 19.3. `Thm231.finrank_le_four23` assumes `xy ≠ 1`, `(1 - x)(1 - y) ≠ 1` and `ad - b² ≠ -1`, which
 hold at the positive point of a positive definite matrix. After the normalization of
 Section 19.3 by `T₁` the point is `(1/(1 - x), y)` and these facts can fail: `xy = 1` there

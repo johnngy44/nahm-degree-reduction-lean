@@ -5,7 +5,7 @@ import NahmDR.UFlat
 /-!
 # The leading shift forms at a point with a shift pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.2 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.2 and
 22.4. For an arbitrary matrix `A = (a, b; b, d)` the coefficient numerator `Ψⱼ` is a polynomial
 of degree `j + 1` in the shifts `B, C`. This file isolates its part of top shift degree, as a
 sublist of the universal `Ψⱼ` of `Univ5Defs.lean`, and proves the residue equation it satisfies

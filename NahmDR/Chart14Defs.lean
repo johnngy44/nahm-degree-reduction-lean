@@ -3,7 +3,7 @@ import NahmDR.Chart14a
 /-!
 # The determinant cubic in the chart variables
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.4.
 `qP = q(H)` and `dqP = q'(H)` as polynomials in `a, b, d, H` (variables `30, 31, 32, 35`), for the
 compiled checks of the jets (`Chart14Data`, `JetChk14a`, `JetChk14b`).
 -/

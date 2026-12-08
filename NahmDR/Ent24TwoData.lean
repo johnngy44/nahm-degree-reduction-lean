@@ -3,7 +3,7 @@ import NahmDR.Ent24RedData
 /-!
 # The isolated points of the entry table: the reduced forms inside `KA j`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3. For
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3. For
 the comparison of two places (`Ent24Two.lean`) the exact division of `Ent24MidData.lean` and
 `Ent24RedData.lean` is needed for the form `KA j` itself, with its terms in `τ`: modulo `7`,
 

@@ -14,7 +14,7 @@ import NahmDR.Sec16HS4
 /-!
 # Theorem 16.3: the integral curve fibres of the determinant-unit census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 16.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 16.3.
 Let `K = ℚ(x, y)` be a number field with a real embedding, `(x, y)` a solution of the Nahm
 equations of a rational matrix with rational shifts `B, C`, `λ₁ = r`, `λ₂ = … = λ₅ = 0`,
 `D ≠ 0`, the letters and the determinant units at every embedding into `ℚ̄₇` (`KFacts`), and

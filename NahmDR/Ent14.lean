@@ -3,7 +3,7 @@ import NahmDR.Cen14JSem
 /-!
 # The census at a centre: the residue homs, the facts and discreteness (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 A census entry `E` of a regular matrix residue `M` is a monic factor `X^f + m_{f-1}X^{f-1} + … + m₀`
 of `q̄` (`f = 1, 2, 3`). For an exact root `θO ∈ ℂ₇` of its integer lift (`mev E.m θO = 0`) the
 residue ring `S` of the census maps to `Rk 1` with `θ ↦ θO` (`ιk 1`, `qhom1`, `chom`). This file

@@ -7,7 +7,7 @@ import NahmDR.Thm163Res
 /-!
 # Row U1.repeated.int: the census (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Propositions 14.11,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Propositions 14.11,
 14.12 and 14.15 at the 22 uncovered residues of the repeated-root stratum (`rep22`).
 
 * The moves `S, J, T₁` take every fibre of a residue of `rep22` to a fibre of one of the two

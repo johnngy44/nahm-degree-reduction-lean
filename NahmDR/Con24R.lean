@@ -5,7 +5,7 @@ import NahmDR.Ent24Deep
 /-!
 # The chart `R1` is empty
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.6(iii)
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.6(iii)
 ("the chart R1 is empty for every r") and Section 17. An `R1` place (`PlR`) is a conic place
 (`D = tδ`, `δ` a unit) with `‖XY − 1‖ = ‖t‖` (`v(σ) = k`), whose data are congruent modulo `7`
 to the residue datum (`‖α − a‖ ≤ 1/7`, ...; rational data have this property).

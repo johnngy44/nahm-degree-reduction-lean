@@ -3,7 +3,7 @@ import NahmDR.End24a
 /-!
 # The endpoint gap, part 2: the depths `1/(12·7^h)`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.8, without
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.8, without
 logarithms. In the situation of `NahmDR.End24.Deep` put `w = x/(1 - x) - z`, `ρ = v(w)`,
 `σ = x + y - 1`, and assume `0 < ρ < 1/2`.
 

@@ -3,7 +3,7 @@ import NahmDR.DUZDefs
 /-!
 # The unit census of the τ-pole rows with bound one (Section 11.24, (U))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24 (U),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24 (U),
 Lemma 11.2 (iii). In the rows `E1b.n.tpole` a unit place may come with three nonunit places, so
 the unit places have to be bounded by **one**. `fibOKu` is `DUZ.fibOKz` with the bound `1`:
 the leaves of `Elim14.solve` on the equations stripped of their factors `D`, or their refinement

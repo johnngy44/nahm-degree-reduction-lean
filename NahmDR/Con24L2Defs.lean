@@ -4,7 +4,7 @@ import NahmDR.Con24Lit2
 /-!
 # Two-variable residues of the leading forms
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 15 and 17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 15 and 17.
 For the chart `R1` (`‖XY − 1‖ = ‖t‖`) the residue equations are `Hⱼ(h, δ) ≡ 0` with `δ` free
 (at the conic places of `Con24LDefs.lean`, `δ ≡ L(h)`). The two-variable literals
 `sH₁, …, sH₄` (`Con24Lit2.lean`) are polynomials in `δ` whose coefficients are nested polynomials

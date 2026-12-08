@@ -6,7 +6,7 @@ import NahmDR.Norm22Fam
 /-!
 # Lemma 16.1 at a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16.2,
 Lemma 16.1. The census of `Sec16W.lean` at a place: the point of the chart represents the place,
 the normal coordinates are `sc` times integral numbers `z₁, …, z₄`, and the transverse coordinate
 `Ω = Y - Y_c(T)` is small.

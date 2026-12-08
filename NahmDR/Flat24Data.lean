@@ -3,7 +3,7 @@ import NahmDR.Flat24Defs
 /-!
 # The flat fibres: the first-order census, evaluated
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.16.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.16.
 The census `flatOK` of `Flat24Defs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

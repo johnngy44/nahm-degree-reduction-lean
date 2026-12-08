@@ -5,7 +5,7 @@ import NahmDR.Cusp24Deep
 /-!
 # Deep embeddings for integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.6,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.6,
 Theorem 15.10 and Section 20.1. The statement and proof are those of `Ent24Rank.lean`
 (`deep_card_le_three`) for `7`-integral shifts: at a deep embedding the direction has rank one
 (`deep_row_emb_int`), the point is a point of `End24.Deep`, the endpoint gap is

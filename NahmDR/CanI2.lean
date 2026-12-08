@@ -4,7 +4,7 @@ import NahmDR.Q4Fib
 /-!
 # Row E1b.u.int at the uncovered simple canonical residues (Sections 11.4, 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.3(i) at
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.3(i) at
 the 17 canonical residues `(1, b, d)` that are uncovered with simple admissible roots. The proof
 of `U1S.finrank_le_four_int76` uses the four global units for the local units of the letters,
 for `x, y ≠ 0`, and for the norms of `X` and `1 + X` at the 32 five-point fibres. In the

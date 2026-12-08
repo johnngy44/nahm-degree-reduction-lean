@@ -5,7 +5,7 @@ import NahmDR.UFlat
 /-!
 # The product curve class `(τ, C/B, r/B²) ≡ (1, -1, 4) mod 7`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition
 `canx:up:prop:unitpart`, the curve class of the product curve `XY = 1`.
 
 At a unit place of the class the residue equation `p + t²q ≡ 2ρ` gives `XY ≡ 1`. On the product

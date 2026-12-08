@@ -3,7 +3,7 @@ import NahmDR.Shift11
 /-!
 # Section 11.21, the first outer chart: the exact identity
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.21.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.21.
 
 Put `t = h U` (`= z/v`) and `R = h/U` (`= h²/t`). Dividing `P` by `U²` (each monomial
 `vⁿ Uᵐ hⁱ` becomes `t^{m-2} h^{i-m+2}` if `m ≥ 2` and `R^{2-m} h^{i+m-2}` otherwise) gives

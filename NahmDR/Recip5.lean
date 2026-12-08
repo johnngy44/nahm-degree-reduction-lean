@@ -4,7 +4,7 @@ import NahmDR.InvI
 /-!
 # The canonical reciprocity for `λ₂, …, λ₅`: the word `T₁, T₂, I, S` (Section 19.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.4 and
 (19.5). For the canonical matrix `(1, -h; -h, τ)` the reciprocity
 
 `h* = 1/h`, `τ* = (1 + h² - τ)/h²`, `X* = -y`, `Y* = -x`

@@ -4,7 +4,7 @@ import NahmDR.UTop
 /-!
 # The residue census at a determinant-unit place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:census` in the case `v₇(h) > 0`.
 
 **Statement (`census_point`).** Let `q, τ, t, ρ, p ∈ 𝒪` satisfy the three residue congruences

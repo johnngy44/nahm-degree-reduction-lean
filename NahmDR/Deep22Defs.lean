@@ -3,7 +3,7 @@ import NahmDR.Wt22Defs
 /-!
 # Lemma 22.2 (deep nonsoft places): the polynomials and the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.3. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.3. At a
 nonsoft place with `v(D) > k` the weighted identities `Cⱼ(L, T, W) + Eⱼ = 0`, `j = 2, 3, 4`,
 have no solution. The proof scales the three forms by the dominant one of `L, T, W` and reads
 the result modulo `7`, or, on the ramified boundary, along its Newton polygon. This file has the

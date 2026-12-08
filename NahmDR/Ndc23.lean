@@ -5,7 +5,7 @@ import NahmDR.Cap23Defs
 /-!
 # Section 23.1: the six rows and Theorem 23.4
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.1.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.1.
 For the six rows `(2, 2, 6), (2, 5, 6), (4, 1, 4), (4, 6, 4), (6, 2, 2), (6, 5, 2)`, four
 critical points over a cyclotomic residue pair `(c, c)` and a fold over the opposite pair
 `(c', c')` (`{c, c'} = {2, 4}`) satisfy the comparison of Theorem 23.4: some critical point is

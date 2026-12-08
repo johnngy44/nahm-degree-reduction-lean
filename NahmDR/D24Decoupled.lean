@@ -3,7 +3,7 @@ import NahmDR.D24J3
 /-!
 # The decoupled degenerate cases `b = 0`, `a = 1` or `d = 1`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, proof of Theorem 4.1, degenerate cases.
 
 For `b = 0` and `a = 1` the first Nahm equation reads `1 - x = x`, so `X₀ = x/(1 - x) = 1`. The

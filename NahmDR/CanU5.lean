@@ -5,7 +5,7 @@ import NahmDR.Asm23a
 /-!
 # Canonical shift poles at the two repeated residues (Proposition 11.13)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.17,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.17,
 Proposition 11.13: at the residues `(a, b, d) ≡ (1, 3, 5)`, `(1, 5, 6)` the admissible root
 `H = 2` of `q` is double, with the critical residue point `P : (X, Y) = (1, 3)`, `y = -1`.
 

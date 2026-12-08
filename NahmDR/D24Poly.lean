@@ -4,7 +4,7 @@ import NahmDR.D24Field
 /-!
 # `D`, `Ψ₁`, `Ψ₂` as polynomials in `ℚ[X, Y]`, and Lemma 4.23 for `j = 2`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. For rational `a, b, d, B, C` the numerators `Ψⱼ = D^{3j} λⱼ` are polynomials in `X, Y`
 with rational coefficients. `Div14.lean` computes `D`, `R₁ = Ψ₁`, `Ψ₂` and the cofactors
 `A_G, J₂` of Lemma 4.23 for `j = 2` as polynomials in seven variables (numbered `30, …, 36` for

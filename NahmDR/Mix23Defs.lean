@@ -5,7 +5,7 @@ import NahmDR.T1Lit5
 /-!
 # The mixed chart of Section 23.8: the computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8. On the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8. On the
 flat curve fibres of the leading census of Section 23 the first-order equations of Section 22.5
 vanish in one direction: the fibre lies on an *exact family*, on which `λ₂ = ⋯ = λ₅ = 0` and `λ₁`
 is fixed, for every value of `θ = 1/B`. The paper expands the equations around the exact family.

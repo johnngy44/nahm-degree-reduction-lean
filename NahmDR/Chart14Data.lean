@@ -4,7 +4,7 @@ import NahmDR.Div14bStr
 /-!
 # The chart at a centre: the compiled checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.4.
 
 * `chartR_ok`, …: the charts of `R₁ = Ψ₁` (degree `3` in `Y`), `J₂` (`4`), `A_G` (`2`), `V_G` (`4`),
   `J₃` (`6`) are integral (`Chart14a.chartOK`).

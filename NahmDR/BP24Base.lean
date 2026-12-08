@@ -3,7 +3,7 @@ import NahmDR.BP24Val
 /-!
 # The boundary pairs: the value of the exact base computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.17. On
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.17. On
 the base family `a = tℓ²`, `b = 1 + tℓ`, `d = t`, `Y = 1/X` (`τB = τ + u` or `u − 1`, `τC = 1`)
 the computation `baseP z j` of `BP24Defs.lean` is exact: every factor is multiplied by the power
 of `X` that clears its denominator (`X s₁₁ = tX + 1`, `X^{k+1} qₖ = Pₖ*(X)`, `X𝔇 = t(X − ℓ)²`), so

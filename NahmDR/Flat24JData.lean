@@ -3,7 +3,7 @@ import NahmDR.Flat24JDefs
 /-!
 # The flat fibres: the Jacobian census, evaluated
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.15.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.15.
 The census `jacOK` of `Flat24JDefs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

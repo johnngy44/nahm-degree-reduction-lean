@@ -5,7 +5,7 @@ import NahmDR.UCap
 /-!
 # The flat curve class `(τ, C/B, r/B²) ≡ (0, 1, 0) mod 7`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition
 `canx:up:prop:unitpart`, the curve class of the flat family `X + Y + 1 = 0`.
 
 At a unit place of the class the residue equation `p + t²q ≡ 2ρ` puts the point near the flat

@@ -4,7 +4,7 @@ import NahmDR.Lemma223
 /-!
 # The flat fibres: the transverse coordinates
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 15.3. Let the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 15.3. Let the
 datum `(t, α, β, γ, B, C, r̃)` of a conic place lie in one of the flat fibres with `γ ≡ 1`
 (directions `(0,0,1)` and `(1,6,1)`). In the normalised chart (`t′ = tγ`, `α′ = α/γ`, `β′ = β/γ`,
 `ρ = t′ r̃`) the family `f = famOf a B₀ C₀` has the base point

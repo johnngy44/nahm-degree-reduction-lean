@@ -3,7 +3,7 @@ import NahmDR.Elim14
 /-!
 # Five points and the norms of `X` and `1 + X` (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13
 (the norm relation under four global units). In the 32 five-point fibres of the uncovered
 simple stratum the leaves of `Elim14.solve` are linear or constant in `Y`, distinct linear
 leaves have coprime `m`, and the product `P` of the `m` of the linear leaves has degree five

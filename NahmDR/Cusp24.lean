@@ -3,7 +3,7 @@ import NahmDR.Cusp24Cls
 /-!
 # The rank-one cusp of the zero-cubic rows: no deep place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 20.1 (row
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 20.1 (row
 `R1.int`). In the chart `a = tα`, `b = 1 + tz`, `d = t` of a deep place over the rank-one cusp,
 with `h = a + X` in the class `H` (`‖h - H‖² ≤ 1/7`), integral shifts in the classes `B̄, C̄`,
 `0 < ‖D‖ < ‖t‖` and `‖t r‖ ≤ 1`, the equations `Ψ₁ = r D³` and `Ψ₃ = 0` cannot both hold

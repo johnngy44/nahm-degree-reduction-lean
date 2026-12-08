@@ -3,7 +3,7 @@ import NahmDR.Div14
 /-!
 # The chart at a centre: expansion of the divided forms in `(t, D)` (Section 14.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.4.
 Fix a centre `H` and write `h = a + X`, `t = h - H`, `D = (a + X)(d + Y) - b²`. Then
 `hY = W₀ + D` with `W₀ = b² - dh`, so for a polynomial `F(a, b, d, B, C, X, Y)` of degree at most
 `j` in `Y`, `h^j F = G(h, W₀ + D)` with `G(h, W) = h^j F(h - a, W/h)` a polynomial. Expanding in

@@ -5,7 +5,7 @@ import NahmDR.Div14Data
 /-!
 # The single-point census (Section 14): the computation, rational centres
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 For a rational E-dead centre and a shift residue, everything the single-point test needs is
 computed once in the jet ring `J5 (ZMod 343)` (`Jet14`), with the second digits of
 `a, b, d, B, C` as the five symbols:

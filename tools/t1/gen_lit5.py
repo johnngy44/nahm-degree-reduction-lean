@@ -20,7 +20,7 @@ assert sum(len(s.split(';')) for s in parts) == len(P)
 out = []
 out.append('import NahmDR.BPPsi\n')
 out.append('/-!\n# The universal `Ψ₅` as data, in %d parts\n' % K)
-out.append('"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 19.1.')
+out.append('"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 19.1.')
 out.append('The universal `Ψ₅` of `Univ5Defs.Psi5s` (72,822 terms in the 30 variables of `Univ5Defs.lean`),')
 out.append('written out as strings in the format of `BPPsi.lean` (`i^e.i^e…:p/q`, terms separated by `;`) and')
 out.append('parsed at run time. Each part is a union of classes of terms with equal exponents of the')

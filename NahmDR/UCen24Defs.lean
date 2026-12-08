@@ -4,7 +4,7 @@ import NahmDR.Uch24Lit
 /-!
 # The determinant-unit census of the integral zero-cubic rows: the definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17 (the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17 (the
 determinant-unit chart) and Section 20.2 (the first-order rank test at the six exact centres).
 At a determinant-unit place the residues `ξ = h̄`, `η = D̄` satisfy `fⱼ(ξ, η) = 0`, where `fⱼ` is the
 literal `sUj` (`Uch24Lit.lean`) at `a = β = d = 0` and the residues of the shifts, minus

@@ -5,7 +5,7 @@ import NahmDR.D24ZeroGen
 /-!
 # Common components: the reduction to the case of degree `(1, 1)`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. Let `G` be an irreducible component of `f_r` through the Nahm point that divides `Ψ₂`,
 `Ψ₃` and `Ψ₄` (`CaseCommon`). Outside the decoupled degenerate cases `G` has degree at most `2` in
 `X` and in `Y` (`widthJ2`), and divides `σ₂` and `σ₃`. Then:

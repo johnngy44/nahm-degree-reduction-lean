@@ -3,7 +3,7 @@ import NahmDR.CalcCorrect
 /-!
 # The shift structure of `Ψ₁` and `Ψ₂` for the canonical matrix
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the lemmas on `T`
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the lemmas on `T`
 and `U` places (`v₇(h) > 0`, `τ ∈ ℤ₇`), which use the top shift coefficients of `λ₂`.
 
 For `A = (1, -h; -h, τ)` the calculator gives `Ψ₁` (176 terms) and `Ψ₂ = D⁶ λ₂` (3141 terms) as

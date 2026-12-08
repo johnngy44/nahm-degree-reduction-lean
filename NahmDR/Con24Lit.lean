@@ -1,7 +1,7 @@
 /-!
 # Literals of the conic census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. The
 residues modulo `7` of the polynomials of the conic census (`Con24LDefs.lean`), as token lists
 of nested polynomials (`Con24LDefs.parseN`): the number of powers of `h`, then for each power the
 number of terms `Bᵉ⁶ Cᵉ⁷ ρᵉ¹⁹`, then for each such term `e₆ e₇ e₁₉ n` followed by `n` terms

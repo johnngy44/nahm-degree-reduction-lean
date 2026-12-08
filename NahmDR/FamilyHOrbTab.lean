@@ -3,7 +3,7 @@ import NahmDR.FamilyHTab
 /-!
 # Family H: the orbit classes, tables
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868); the analogue of Proposition 6.1 for the two orbit classes of `FamilyHTab.lean`.
 The proofs are in `FamilyHOrb.lean`; this file holds the computable data and the
 `native_decide` checks.

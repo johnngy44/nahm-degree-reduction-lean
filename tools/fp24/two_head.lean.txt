@@ -4,7 +4,7 @@ import NahmDR.FP24Dec
 /-!
 # The five flat pairs: two places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14 (as Section 24.18 for the boundary pairs, `BP24Two.lean`): the uniqueness of the lift. Two
 places `(X, Q)` and `(X', Q')` of a flat pair with the same `t, u, τ, εa, εb, εR` are compared:
 if `‖X' − X‖ ≤ r̂` and `‖Q' − Q‖ ≤ s r̂`, then the errors of the first-order approximation at the

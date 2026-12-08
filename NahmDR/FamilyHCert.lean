@@ -3,7 +3,7 @@ import NahmDR.FamilyHTab
 /-!
 # Family H: the meaning of the residue tables
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868). The tables of `FamilyHTab.lean` are Boolean computations; this file proves
 what they mean for a monic `μ ∈ 𝔽₇[X]` (the reduction of the minimal polynomial).
 

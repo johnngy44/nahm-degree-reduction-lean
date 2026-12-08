@@ -3,7 +3,7 @@ import NahmDR.Div14Data
 /-!
 # The divided form of `Ψ₃`: the data `V_G`, `J₃`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The polynomials `V_G` (1068 terms) and `J₃` (28940 terms) in `a, b, d, B, C, X, Y` (variables
 `30, …, 36`) of the divided form of `Ψ₃` (`Div14bData`), as strings parsed at run time. Only data:
 the identity and the integrality are checked in `Div14bData`, the charts in `Chart14Data`.

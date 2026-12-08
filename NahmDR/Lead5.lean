@@ -3,7 +3,7 @@ import NahmDR.Top5Data
 /-!
 # The equations of orders one to five on the shift chart
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.4 and
 22.5. Let `A = (a, b; b, d)` be integral in `ℂ₇`, let `X, Y` be integral with `D ≠ 0`, and let
 the shifts have a pole: `‖B‖, ‖C‖ ≤ β`, `β > 1`, `‖θ‖ β = 1`. Put `(u, v) = (θB, θC)`. The
 equation of order `j` on the shift chart is `θ^{j+1} Ψⱼ`, a polynomial in `u, v` and `θ`.

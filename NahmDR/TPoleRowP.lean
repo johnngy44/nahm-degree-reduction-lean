@@ -4,7 +4,7 @@ import NahmDR.TPoleInv
 /-!
 # Rows `E1b.n.tpole` with a pole of `J`, `K_sh` or `R` (Corollary 11.17, Theorem 11.21)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.26 to
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.26 to
 11.28. The canonical matrix is `(1, -h; -h, τ)` with `v₇(h) > 0` and a pole of `τ`; `J, K_sh, R`
 are the inverse shifts and the inverse scalar, and at least one of them has a pole.
 

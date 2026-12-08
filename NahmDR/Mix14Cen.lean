@@ -6,7 +6,7 @@ import NahmDR.Cmp14
 /-!
 # The mixed repeated-centre fibres: the centre (Proposition 14.15)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.9,
 Proposition 14.15: four places at the rational centre of local Nahm length five force the
 comparison `c = j` of the constant terms.
 

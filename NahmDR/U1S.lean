@@ -11,7 +11,7 @@ import NahmDR.DU76R5
 /-!
 # Row U1.simple.int: the 76 uncovered simple residues with an integral scalar (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14,
 Propositions 14.7 and 14.13, at the 76 uncovered residues of the simple-root stratum, with
 integral shifts `B, C`, an integral scalar `r` and four global units.
 

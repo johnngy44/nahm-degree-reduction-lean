@@ -3,7 +3,7 @@ import NahmDR.Iface22
 /-!
 # The shallow and interface places: the statements at a point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2,
 "Shallow and interface places". Let `(a, b; b, d)`, the shifts `B, C` and the point `(X, Y)` be
 in `ℂ₇`, with `a, d` integral, `b`, `X`, `1 + X`, `h = a + X` units, `Y` integral and
 `D = (a + X)(d + Y) - b²` small and nonzero. Let `‖B‖, ‖C‖ ≤ β`, `‖θ‖ β = 1`, and let the point

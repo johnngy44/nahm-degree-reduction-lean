@@ -10,8 +10,8 @@ if `n₀` is the *first* such index, `f` has at most `N - n₀` zeros with `‖x
 (`circle_zeros_le`). The proof is the same division by `x - α` as in `StrassmannC`: when `‖α‖ = 1`
 the quotient has the same first index `n₀` and last index `N - 1` (`Peak.divide`).
 
-Two consequences are used in Section 11.28 of "Classification of symmetric rank-two modular Nahm
-sums" (arXiv:2611.12868):
+Two consequences are used in Section 11.28 of "A complete classification of modular Nahm sums of
+rank two" (arXiv:2611.12868):
 
 * `card_zeros_le_of_tail`: if no coefficient beyond degree `d` is largest, there are at most `d`
   zeros in the closed unit disc;

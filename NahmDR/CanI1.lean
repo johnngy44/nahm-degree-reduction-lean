@@ -5,7 +5,7 @@ import NahmDR.U1SPole
 /-!
 # Local-unit versions of the regular and simple-residue rows (Sections 11, 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.3(i): in
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.3(i): in
 the canonical setting only `X` and `y` are global units, but Proposition 11.1 makes the four
 letters `x, 1 - x, y, 1 - y` local units at seven, and the bounds of Section 14 at regular
 residues (Propositions 14.7, 14.8, 14.13) and at the uncovered simple residues for a scalar pole

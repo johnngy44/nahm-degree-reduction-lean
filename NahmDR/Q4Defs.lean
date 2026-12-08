@@ -4,7 +4,7 @@ import NahmDR.DU76Defs
 /-!
 # The quartic point of the canonical five-point fibres: the computation (Section 11.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.4 (the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.4 (the
 six-fibre refinement) and Lemma 11.2(i). For the canonical matrix `a = 1` with integral shifts
 and scalar, the four fibres `(a, b, d, B, C; r) ≡ (1, 6, d₀, 4, C₀; 1)`, `d₀ ∈ {4, 5}`,
 `C₀ ∈ {3, 4}`, carry a rational determinant-unit point and a quartic one. This file computes,

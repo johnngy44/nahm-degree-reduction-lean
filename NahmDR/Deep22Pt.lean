@@ -4,7 +4,7 @@ import NahmDR.Wt22Data
 /-!
 # Lemma 22.2 (deep nonsoft places): the statement at a point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.3. Let
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.3. Let
 `(a, b; b, d)`, the shifts `B, C` and the point `(X, Y)` be in `ℂ₇`, with `b`, `X`, `1 + X` and
 `h = a + X` units, `Y` integral and `D = (a + X)(d + Y) - b² ≠ 0`. Let `‖B‖, ‖C‖ ≤ β`,
 `β ≥ 7`, `‖θ‖ β = 1`, and let the point be *nonsoft*: `S = b(θB) - h(θC)` is a unit.

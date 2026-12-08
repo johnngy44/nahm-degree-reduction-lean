@@ -3,7 +3,7 @@ import NahmDR.R2Int
 /-!
 # Two series with four common zeros (Proposition 14.15)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.9,
 Proposition 14.15: "Selecting all four roots of `W₄` would force `W₄ = W(E₂)`. If `cᵢ` and `jᵢ`
 are the coefficients of `Φ` and `E₂` along the first Nahm curve, the constant terms of these two
 quartics give the necessary equality `c := (c₁/7)/c₅ = (j₀/7)/j₄ =: j` in `𝔽₇`."

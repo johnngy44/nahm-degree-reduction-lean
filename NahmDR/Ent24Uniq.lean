@@ -3,7 +3,7 @@ import NahmDR.Ent24Two
 /-!
 # The isolated points of the entry table: uniqueness over the residue point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 For the `108` pairs of directions with a point (`Ent24PairDefs.pairOut`, outcome `2`), a place
 with `Ψ₂ = Ψ₃ = Ψ₄ = 0`, `X`, `1 + X`, `Y` units and `‖t‖ ≤ ‖D‖ < 1` lies over the residue point
 `(X, T, S) ≡ (x₀, T₀, S₀)` (`Ent24Pair.mid_row`). Here: **there is at most one such place**

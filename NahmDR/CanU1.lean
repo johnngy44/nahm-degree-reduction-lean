@@ -5,7 +5,7 @@ import NahmDR.Con23
 /-!
 # Canonical shift poles: no nonsoft determinant place (Sections 11.18–11.19)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.18:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.18:
 at a simple admissible root of the cubic, every determinant point that is not soft is excluded,
 in the whole range `0 < v(D)`. Section 22 (four global units) excludes the nonsoft points with
 `v(D) < k` and `v(D) > k` and leaves at most one on the interface `v(D) = k`; the canonical rows

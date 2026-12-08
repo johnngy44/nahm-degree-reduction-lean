@@ -8,7 +8,7 @@ import NahmDR.Norm5
 /-!
 # The whole-field assembly for regular shift poles
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.6. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.6. The
 places over `7` of the field are a finite family of points `(x, y)` of `ℂ₇²`, all of which have
 `x, 1 - x, y, 1 - y` units, satisfy the Nahm equations and `λ₁ = r`, `λ₂ = … = λ₅ = 0`. Write
 `X = x/(1 - x)`, `Y = y/(1 - y)`, `h = a + X`, `D = (a + X)(d + Y) - b²`, and `(u, v) = θ(B, C)`.

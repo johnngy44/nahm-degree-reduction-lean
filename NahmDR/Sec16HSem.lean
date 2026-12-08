@@ -4,7 +4,7 @@ import NahmDR.Sec16XSem
 /-!
 # Lemma 16.1 at the half-shift representatives: the semantics
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.3. The statements of `Sec16XSem.lean` for the layout `ex7` with the constant term moved to
 `u = x₃₆` (`Sec16H.lean`), at an abstract point `w` of the chart (with `w 36 = uv`) and an
 abstract residue point `wc`.

@@ -3,7 +3,7 @@ import NahmDR.Sec16X
 /-!
 # Lemma 16.1 at the half-shift representatives: the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.3. At the representatives `(0, 0, 0, 4, 4, r̄)` the matrix is zero modulo `7` and
 `B ≡ C ≡ 1/2`. At the base point `(0, 0, 0, 1/2, 1/2, r₀)` the equations `F₁ = Ψ₂` and `F₃ = Ψ₄`
 vanish identically, `F₀ = Ψ₁ - r D³` vanishes on the curve `(24 r₀ - 2) XY + X + Y = 0`, and

@@ -3,7 +3,7 @@ import NahmDR.M24
 /-!
 # The exact conic at the zero-cubic residue
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.10:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.10:
 
 > Put `t = d ≠ 0`, `z = (b − 1)/t`, `a = tz²`, `b = 1 + tz`. Set `w = X − z`. On `XY = 1`, exact
 > substitution in the first coefficient gives a polynomial

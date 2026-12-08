@@ -5,7 +5,7 @@ import NahmDR.Val7
 /-!
 # Entry (Section 19.2): the canonical datum
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2. A
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2. A
 canonical datum has the matrix `A_c = (1, -h; -h, τ)` with `h = M/N > 0`, `τ = n/d`, `h ≠ 1`,
 `τ ≠ 1`, `τ ≠ h²`.
 

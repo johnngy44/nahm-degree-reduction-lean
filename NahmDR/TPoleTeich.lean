@@ -3,7 +3,7 @@ import NahmDR.Val7
 /-!
 # Unit places of the τ-pole chart: the two letters are close to roots of unity (Lemma 11.15 (b))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.25,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.25,
 Lemma 11.15 (b). At a place where the four letters `x, 1 - x, y, 1 - y` are units, the signed
 Nahm equations of the canonical matrix `(1, -h; -h, τ)`, `v₇(h) = s > 0`, `v₇(τ) = -T < 0`, read
 

@@ -3,7 +3,7 @@ import NahmDR.Sec16Defs
 /-!
 # Theorem 16.3: the third exact locus, and the census of Section 16.5
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.5. One `native_decide`:
 
 * the third locus `a = d = t`, `b = -t`, `B = 1 - s`, `C = s`, `8(t - 1) r = t + 4s(s - 1)` is an

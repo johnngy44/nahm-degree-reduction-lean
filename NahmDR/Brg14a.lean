@@ -4,7 +4,7 @@ import NahmDR.Div14
 /-!
 # The single-point census: from the computed checks to statements (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 `Cen14.checkEnt` computes in the jet ring `T = J5 (ZMod 343)`. This file turns its Boolean checks
 into statements about series over `O7`:
 

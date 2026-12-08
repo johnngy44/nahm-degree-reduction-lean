@@ -3,7 +3,7 @@ import NahmDR.BP24Val
 /-!
 # The boundary pairs: homogeneity and the first-order computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18.
 
 * **Homogeneity** (`eval_scale`). `KA j` has weight exactly `2j` in `A₁, …, A₄` and no `D, η`;
   at `Aₖ = t αₖ` its value is `t^{2j}` times its value at `α = (ℓ² + εa, ℓ + εb, 1, Q)`.

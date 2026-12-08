@@ -3,7 +3,7 @@ import NahmDR.Con24LDefs
 /-!
 # The conic census: the definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. For each
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. For each
 of the `57 · 7³ = 19551` residue data `(α, β, γ; B, C; ρ)` (direction, shifts, `ρ = t r`), the
 residue polynomials `P̂₁, …, P̂₄ ∈ 𝔽₇[h]` are read off the literals (`Con24LDefs.litP`). Except at
 the `24` flat data (`flat24`, where all `P̂ⱼ` vanish), a certificate shows:

@@ -8,7 +8,7 @@ import NahmDR.FamilyH
 /-!
 # Theorem 2.2: reduction from degree twenty-four (proof)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 2.2 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 2.2 and
 Section 25. This file proves `degree_reduction_proved`, whose statement is the frozen statement of
 Theorem 2.2 word for word. `Statement.lean` imports this file and states the theorem under its
 frozen name, `degree_reduction`.

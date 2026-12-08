@@ -4,7 +4,7 @@ import NahmDR.D24Roots
 /-!
 # The bilinear case on the five loci: the Nahm relation is not a component
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the common components of degree `(1, 1)`. Let `G` be irreducible of degree `(1, 1)` with
 `f_r = G L`, `g₀ = con0 1 (chi a b d G)`, `ℓ₀ = con0 2 (chi a b d L)`, so that
 `g₀ ℓ₀ = α Q̂²` with `α ≠ 0`. On each of the five parameter loci there is a relation

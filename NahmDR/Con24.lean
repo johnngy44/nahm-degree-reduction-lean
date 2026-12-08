@@ -4,7 +4,7 @@ import NahmDR.Int24Cusp
 /-!
 # The conic chart of the integral zero-cubic rows: the leading forms
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. For the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. For the
 matrix `(tα, 1 + tβ; 1 + tβ, tγ)` with `7`-integral `α, β, γ, B, C`, `‖t‖ ≤ 1`, a unit
 `h = tα + X` and `D = tδ` with `δ` integral:
 

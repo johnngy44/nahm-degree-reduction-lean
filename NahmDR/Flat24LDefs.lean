@@ -3,7 +3,7 @@ import NahmDR.Wt22Defs
 /-!
 # The flat fibres: the exact loci
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.13.
 On the four exact loci (with `d = t`)
 
 | family | `(a, b)` | `(B, C)` | `R* = t r*` |

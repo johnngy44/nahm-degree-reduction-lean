@@ -5,7 +5,7 @@ import NahmDR.Eis14
 /-!
 # The residue disc of a centre (Section 14): `τ` from the Nahm equations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 A centre is a root `θO` of the monic lift `mPol E.m` of an admissible factor of `q̄`. Its base
 point `X₀ = θO - a`, `Y₀ = b²/θO - d` lies on `D = 0`; the defects `η₁, η₂` of the Nahm equations
 at the base point lie in `ℚ⟮θO⟯`, so (discreteness) they are `0` or have norm in `7^ℤ`; they

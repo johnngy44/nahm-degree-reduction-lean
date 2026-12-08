@@ -6,7 +6,7 @@ import NahmDR.Thm221
 /-!
 # Row U1.bzero.int: the half valuation at the rank-zero centre (Lemma 12.2)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 12.2 (parity
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 12.2 (parity
 of the centre contribution): if `b ≡ 0` and `a ≡ 2, 4, 6` modulo `7`, then at any place over the
 rank-zero centre `(X, Y) ≡ (-a, -d)` the element `h = a + X` has valuation `1/2`. Consequently the
 number of places over the centre is even.

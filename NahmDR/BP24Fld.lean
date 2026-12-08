@@ -4,7 +4,7 @@ import NahmDR.Thm221
 /-!
 # The boundary pairs: no field in the controlled chart
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.17 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.17 and
 24.19, for the two boundary pairs `z = 0` and `z = −1` (written `z = 1` here; the third pair is
 their transpose). The matrix is `(a b; b t)` and the coordinates of Section 24.17 are
 

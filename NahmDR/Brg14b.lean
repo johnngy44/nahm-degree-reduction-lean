@@ -4,7 +4,7 @@ import NahmDR.Sem14
 /-!
 # The single-point test at a rational census entry (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 `t2_ent`: if `Cen14.checkEnt E` holds, then at an Eisenstein centre of the entry (rational
 parameters with the entry's first digits, centre `a + X₀ = H`, `Y₀ = b²/H − d`) no solution in the
 residue disc has `Ψ₂ = 0`. The proof assembles `Disc14.disc_core` (`‖s‖³ = 1/7`), `Sem14.t2key`

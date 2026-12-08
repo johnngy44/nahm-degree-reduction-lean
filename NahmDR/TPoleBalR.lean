@@ -5,7 +5,7 @@ import NahmDR.NewtonC
 /-!
 # The balanced case with a dominant inverse scalar (Section 11.24, (N))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24: "at
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24: "at
 most `5` only in the balanced case `A = E`, where moreover `v₇(R) + s < A` gives at most `4`".
 
 In the balanced case `s + 2 v(K) = A` (`A ≤ 0`, `A ≤ 2 v(J)`, `s ≥ 2`) the cubic coefficient of

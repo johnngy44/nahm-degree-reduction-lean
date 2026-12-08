@@ -6,7 +6,7 @@ import NahmDR.Trunc22
 /-!
 # Theorem 24.1: the truncation error
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.1. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.1. The
 computation of `Soft24Defs.lean` drops, in every product, the terms whose record dominates a
 generator of `gensS j`. This file bounds the error.
 

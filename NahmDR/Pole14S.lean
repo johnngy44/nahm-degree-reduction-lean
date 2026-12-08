@@ -3,7 +3,7 @@ import NahmDR.Pole14
 /-!
 # Proposition 14.8 at any census matrix (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14,
 Proposition 14.8. `Pole14.pole_ent` and `Pole14.pole_place` for an arbitrary census matrix `M`
 (not only a regular residue): the jet census at the centres of `M` (`hcen`), the location census
 (`hloc`), no non-Eisenstein flag and no killed shift residue (`hnon`, `hkl`), and `b` a unit

@@ -9,7 +9,7 @@ import NahmDR.CalcCorrect
 /-!
 # The mixed repeated-centre fibres: the determinant-unit point (Lemma 14.14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.9,
 Lemma 14.14: at a determinant-unit point the solution of the Nahm equations modulo `49` is the
 census lift, and the coefficient equations `Ψ₂ = Ψ₃ = Ψ₄ = 0` modulo `49` at that lift are
 conditions on the second digits of `a, b, d, B, C` only.

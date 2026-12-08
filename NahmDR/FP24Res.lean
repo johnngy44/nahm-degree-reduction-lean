@@ -5,7 +5,7 @@ import NahmDR.FP24Red
 /-!
 # The five flat pairs: the residue of a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14 (the analogue of Lemma 24.7, the location of the residue). At a place of a flat pair
 `z̄ = c ∈ {1, …, 5}` where the four normalized equations vanish, write
 `p = (εa, εb, εR, τ) ≈ c₀ · η` with `‖c₀‖ = s` and `η ∈ 𝔽₇⁴`. Then the local approximation

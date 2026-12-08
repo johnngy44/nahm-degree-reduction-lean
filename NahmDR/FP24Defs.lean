@@ -3,7 +3,7 @@ import NahmDR.BP24Defs
 /-!
 # The five flat pairs of Section 24: the computations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.13–24.14. For the five flat pairs `z̄ = c = 1, …, 5` (matrix direction `(c² : c : 1)`, shift
 direction `(c : 1)`) the normalized equations are those of the boundary pairs,
 

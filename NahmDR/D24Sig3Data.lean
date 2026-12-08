@@ -3,7 +3,7 @@ import NahmDR.D24SwapData
 /-!
 # The determinant conic: data for `σ₃`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the common components of degree `(w, 0)`. With the notation of `NahmDR.D24ConicData`:
 
 * `conS3_ok`: `conK1 6 σ₃ = -(21/640) b³ κ p⁴ Q̂''² + A₃ Q̂ + B₃ Q̂'`,

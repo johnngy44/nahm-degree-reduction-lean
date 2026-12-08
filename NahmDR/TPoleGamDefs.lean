@@ -3,7 +3,7 @@ import NahmDR.Sec16H
 /-!
 # Theorem 11.16: the gamma fibres — the family and the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.26. At
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.26. At
 the inverse residue `(1, 0, 0)` the six curve fibres `(J̄, K̄, R̄) = (0, 4, R̄)`, `R̄ ≠ 3`, have the
 base point `(a, b, d, B, C, r) = (1, 0, 0, 0, 1/2, r₀)` and the exact curve
 

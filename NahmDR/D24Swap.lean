@@ -5,7 +5,7 @@ import NahmDR.D24SwapData
 /-!
 # The component of degree `(2, 2)`: the algebraic core
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. The exchange symmetry `(a, B, X) ↔ (d, C, Y)` (`rename_fr`, `rename_Psi2`) and the
 assembly of the cases `b = 0` (`core22_zero`), `b ≠ 0`, `d ≠ 1` (`core22_generic`,
 `core22_endpoint`) and `d = 1` (by the exchange) into `core22 : Core22`: an irreducible common

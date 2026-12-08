@@ -4,7 +4,7 @@ import NahmDR.Con24U
 /-!
 # The conic census: the general lemmas
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. Norms,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. Norms,
 the evaluation of nested literals and their residues, the certificates of the census
 (`Con24CDefs`) over the residue field, and the points `ptF` of the conic chart. The conic places
 themselves are in `Con24C.lean`; the chart `R1` in `Con24R.lean`.

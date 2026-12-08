@@ -6,7 +6,7 @@ import NahmDR.BP24Data4
 /-!
 # The five flat pairs: the checks of the computations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.13–24.14. The check `fpChk i` of the equation `Eᵢ` (run by `native_decide` in
 `FP24Data0`–`FP24Data3`, one file for each equation so that they compile in parallel) says, for
 `c = 1, …, 5`:

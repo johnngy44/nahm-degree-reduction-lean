@@ -6,7 +6,7 @@ import NahmDR.Cubic22
 /-!
 # The chart at an exact centre: the coefficient equations of Lemma 14.6 (Section 14.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.4.
 At a point `(X, Y)` with `h = a + X` a unit, `D = (a + X)(d + Y) - b²` nonzero and small, and an
 exact root `H` of the determinant cubic `q` with `t = h - H` small, the equations
 `Ψ₁ = r D³`, `Ψ₂ = Ψ₃ = 0` give the point structure `Val14.Pt` of the valuation analysis, with

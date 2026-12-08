@@ -4,7 +4,7 @@ import NahmDR.Thm221
 /-!
 # The move `I` on the Nahm equations (Section 19.1)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 19.1 for
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 19.1 for
 the move `I : (A; x, y) ↦ (A⁻¹; 1 - x, 1 - y)`. `InvI` transports the coefficients; here:
 
 * `nahm_I_raw`: with `N = αδ - β²`, `x^N = (1 - x)^{mδ} (1 - y)^{-mβ}` and

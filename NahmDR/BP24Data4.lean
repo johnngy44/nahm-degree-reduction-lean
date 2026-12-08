@@ -3,7 +3,7 @@ import NahmDR.BP24Census
 /-!
 # The boundary pairs: the coefficients modulo `7`, as polynomial congruences
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18. The
 census of `BP24Census.lean` works with the lists of coefficients modulo `7` of `BP24Lit.lean`. A
 compiled run (`native_decide`, about twenty minutes, like `BP24Data`) checks that these lists are
 the reductions of the actual coefficients, in a form that the residue argument can use directly:

@@ -4,7 +4,7 @@ import NahmDR.Cen23
 /-!
 # Section 23.9: a fold excludes the determinant-unit places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.9.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.9.
 `fold_excl23`: a determinant-unit place in a fold fibre `(a, b, d, 1, 2bρ, ρ)` (`ρ ≠ 0`) is
 impossible: by `Cen23.leading_point23` the builder of the fibre would have a point, but it has
 none (`FoldX23Data.foldX23_ok`).

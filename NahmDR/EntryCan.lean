@@ -5,7 +5,7 @@ import NahmDR.EntryCanNeg
 /-!
 # Entry (Sections 19.2 and 19.4): the canonical route
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.4: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.4: the
 complete canonical valuation partition. A canonical datum has the matrix `(1, -h; -h, τ)` with
 
   `h > 0`,  `h ≠ 1`,  `τ ≠ 1`,  `τ ≠ h²`     (19.3),

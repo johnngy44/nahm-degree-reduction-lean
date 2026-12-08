@@ -8,7 +8,7 @@ import NahmDR.Norm24
 /-!
 # Section 16.5: the fibre of `p₀ = (0, 0, 0, 4, 4, 1)` at every depth
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16.5:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16.5:
 "A four-variable linear system closes every depth." At the representative
 `p₀ = (0, 0, 0, 4, 4, 1)` of the curve fibres the residue point of every determinant-unit place
 lies on `G = XY + X + Y = 0`. Retract the parameters onto the third exact locus,

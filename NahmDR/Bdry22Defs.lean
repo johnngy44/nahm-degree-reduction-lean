@@ -3,7 +3,7 @@ import NahmDR.Deep22Defs
 /-!
 # The ramified boundary for `k = 1`: the fourth error term
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.3. On
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.3. On
 the ramified boundary `‖T‖² = ‖W‖` of a deep nonsoft place the fourth weighted identity needs
 `‖E₄‖ < ‖T‖⁹` (for `k = 1`; for `k ≥ 2` the weights are enough). The terms of `E₄` have weight
 at least nine; the terms with `U, V` and the terms of weight at least ten are smaller. The

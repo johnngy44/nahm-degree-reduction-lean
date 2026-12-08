@@ -4,7 +4,7 @@ import NahmDR.Elim14
 /-!
 # Lemma 16.1: the census with the transverse coordinate
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16.2,
 Lemma 16.1 (rescaling transverse to an exact locus). The chart and the four first-order
 equations are those of `Sec16Defs.lean`; here the scaled transverse coordinate `ω = x₁` is kept.
 

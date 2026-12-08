@@ -3,7 +3,7 @@ import NahmDR.Ram24
 /-!
 # A second embedding of the same norm
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3: "The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3: "The
 excluded nonflat points have unique unramified lifts … At an equal-depth place the power lemma
 forces ramification divisible by seven. Thus these points cannot occur."
 

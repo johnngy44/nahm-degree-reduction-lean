@@ -3,7 +3,7 @@ import NahmDR.SP14
 /-!
 # The Nahm curve as power series in the residue disc (Section 14, the single-point test)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 On the residue disc of a base point `(x₀, y₀)` a solution is `x = x₀(1 + s)`,
 `y = y₀ C₁ (1 + κs)^{e₁} (1 + s)^{e₂}` (`Disc14.disc_eq`, `κ = −X₀`), and the chart coordinates of
 `λ_j` are `X = x/(1 − x)`, `Y = y/(1 − y)`. Both have the form `z/(1 − z)` for a series `z` over the

@@ -6,7 +6,7 @@ import NahmDR.Thm221
 /-!
 # Theorem 23.1: the R2 rows with a shift pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23:
 Lemma 23.9, Section 23.6 and Theorem 23.4 prove Theorem 23.1. For a residue row of `M23`
 (`Cen23.inM`), rational shifts `B, C` with a pole at `7`, `λ₁ = r ∈ ℚ` and
 `λ₂ = λ₃ = λ₄ = λ₅ = 0`, the degree of `K = ℚ(x, y)` is at most four.

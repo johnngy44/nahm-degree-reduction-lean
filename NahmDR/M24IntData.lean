@@ -3,7 +3,7 @@ import NahmDR.M24IntDefs
 /-!
 # The certificate of Lemma 15.9: the check
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.9. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.9. The
 Boolean check of `M24IntDefs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

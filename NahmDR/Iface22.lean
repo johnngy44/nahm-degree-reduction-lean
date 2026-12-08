@@ -5,7 +5,7 @@ import NahmDR.Cubic22
 /-!
 # The shallow and interface places (abstract part)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2,
 "Shallow and interface places". At a nonsoft place with `0 < v(D) ≤ k` the weighted identities
 
   `h^{3j} Ψⱼ = Cⱼ(L, T, W) + Eⱼ`

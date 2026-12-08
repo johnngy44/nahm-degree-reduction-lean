@@ -5,7 +5,7 @@ import NahmDR.Trunc16Defs
 /-!
 # Theorem 16.3: the exact coefficient loci and the census of Section 16.5
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16. At the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16. At the
 curve fibres of the determinant-unit census the residue point of a place lies on a curve
 `G = 0`, and the equations are expanded to first order around an *exact coefficient locus*
 (Section 16.1): a family of parameters on which `F₀ = Ψ₁ - r D³` (multiplied by a parameter

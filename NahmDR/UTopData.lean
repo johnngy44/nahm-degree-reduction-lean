@@ -3,7 +3,7 @@ import NahmDR.TData
 /-!
 # The top shift forms of `Ψ₁`, `Ψ₂`, `Ψ₃` modulo `h`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the residue census
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the residue census
 of the determinant-unit part (`v₇(h) > 0`, `τ ∈ ℤ₇`).
 
 For `A = (1, -h; -h, τ)` and `j = 1, 2, 3` write `Ψⱼ = mainⱼ + Δⱼ` with

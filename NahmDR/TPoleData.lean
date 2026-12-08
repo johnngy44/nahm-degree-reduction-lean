@@ -3,7 +3,7 @@ import NahmDR.TPoleDefs
 /-!
 # The τ-pole first-coefficient error polynomial: the exact monomial list (Section 11.24, (11.4))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.12 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.12 and
 11.24, the Gauss remainder of the inverse (τ-pole) chart.
 
 Multiplying the first-coefficient polynomial `Fpole` (`TPoleDefs.lean`) by `24` and subtracting

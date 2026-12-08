@@ -5,7 +5,7 @@ import NahmDR.Lemma11
 /-!
 # Evaluating the monomial series at a nonunit place (Section 11.24, Strassmann setup)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. A power
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. A power
 series over the field `ℂ₇` has no `eval₂Hom` (a field is not linearly topologized), so — as in
 `Lemma11.ev_aSeq` — we factor each `termSeries m` as a `ℂ₇`-scalar `κₘ` times an `O7` power series
 `gmO = vSⁱ · U(c·t)ᵘ`, evaluate the `O7` part through the ring map `evO`, and pull `κₘ` out of the

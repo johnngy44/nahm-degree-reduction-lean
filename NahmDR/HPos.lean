@@ -4,7 +4,7 @@ import NahmDR.TPlace
 /-!
 # Theorem (i) when `v₇(h) > 0`, given the unit-place cap
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 2.2 (i)
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 2.2 (i)
 in the case `v₇(h) > 0`: `[K : ℚ] ≤ 2`.
 
 **The three kinds of place** (`place_trichotomy`). By `Units7.norm_rel_of_eqs`, at every

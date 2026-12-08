@@ -3,7 +3,7 @@ import NahmDR.D24J4
 /-!
 # Components of degree `(2, 2)`: the Nahm relations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, proof of Theorem 4.1, the case of a component `G` of `f_r` of degree `2` in `X` and in
 `Y` that divides `Ψ₂`.
 

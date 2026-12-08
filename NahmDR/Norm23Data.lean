@@ -5,7 +5,7 @@ import NahmDR.Norm23Dual
 /-!
 # The normal census of Lemma 23.8: the checked data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 The census of the 31 non-flat curve fibres (`Norm23Sum.lean`, `Norm23Prod.lean`,
 `Norm23Dual.lean`), and the check that every curve fibre of the leading census lies on one of
 the three families with `E₀` its curve (`curveChk23_ok`).

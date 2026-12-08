@@ -3,7 +3,7 @@ import NahmDR.BZDefs
 /-!
 # Row U1.bzero.int: the census at the representative `(2, 0, 3)` (Section 12)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 12: all
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 12: all
 `343` fibres pass `BZ.leavesOKb` on the leaves of the stripped elimination or of their refinement
 by `Ψ₄`.
 -/

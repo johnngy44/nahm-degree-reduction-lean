@@ -4,7 +4,7 @@ import NahmDR.B0Loc
 /-!
 # Section 23.9: the count for `b ≡ 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 23.9 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 23.9 and
 Theorem 23.1 for the residue rows with `b ≡ 0`:
 
 > When `b = 0` in the residue field and `h` is a unit, `Y = -d` on `D = 0` … giving length two.

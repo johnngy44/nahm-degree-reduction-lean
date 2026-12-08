@@ -3,7 +3,7 @@ import NahmDR.Ent24PairDefs
 /-!
 # The entry table for a shift pole: the pairs of directions, the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 The three checks of `Ent24PairDefs.lean`, by `native_decide`:
 
 * `prChk_ok`: for each of the `399` pairs `(α, β, γ; u)`, the derivations of the two branches

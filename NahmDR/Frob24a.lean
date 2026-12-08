@@ -3,7 +3,7 @@ import NahmDR.Ram24
 /-!
 # The local Frobenius restriction, part 1: integer powers near a base point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.5,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.5,
 Lemma 24.3. The paper expands the units `Wᵢ = x^{·} y^{·}` around a lift `(x₀, 1 − x₀)` in the
 maximal unramified subfield. Here the base point is `x^{7^f}`, where `f` is a period of the
 residue of `x` under the Frobenius map; this needs no unramified extension:

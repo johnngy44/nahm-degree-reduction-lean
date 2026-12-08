@@ -4,7 +4,7 @@ import NahmDR.Con24CBase
 /-!
 # The determinant-unit census of the integral zero-cubic rows
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 17 and 20.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 17 and 20.2.
 Let `(B̄, C̄, r̄) ∈ 𝔽₇³` and let `S ⊆ k₇²` be a finite set of residue points `(ξ, η)` of
 determinant-unit places (`UEq`: `ξ, ξ + 1, η, η + 1, ξ + η + 1 ≠ 0` and the four residue
 equations). Then `|S| ≤ 2` (`fib_card`), provided at the shifts `(0,0), (0,1), (1,0)` all points of

@@ -5,7 +5,7 @@ import NahmDR.Soft24Data4
 /-!
 # Theorem 24.1: soft-point reduction
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 24.1. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 24.1. At a
 soft point of the conic chart (`v(D) > 0`, `v(Z) > 0`, with `h, h + 1, V` units and `a, b - 1, d`
 of size at most `u = |7ᵏ|`), the vanishing of `Ψ₂, Ψ₃, Ψ₄` forces
 

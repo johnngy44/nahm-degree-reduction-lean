@@ -3,7 +3,7 @@ import NahmDR.Cen14Q
 /-!
 # The centre census (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 `Disc14.disc_core` needs at the centre `h = a + X₀` that `‖q(h)‖ ≤ 1/7` and `‖q'(h)‖ = 1`
 (`Cubic22.qcub`, `Cubic22.dqcub`). Both depend only on first digits. `cChk` / `cChkQ` evaluate
 `q` and `q'` in the census jet rings of `Cen14` / `Cen14Q` at `(a, b, d, H)` (rational: `H` the

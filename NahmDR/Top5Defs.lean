@@ -3,7 +3,7 @@ import NahmDR.Top5
 /-!
 # The two leading shift parts of the universal `Ψ₁, …, Ψ₅`: tables
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.4 and
 22.5. On the shift chart the equation of order `j` is `θ^{j+1} Ψⱼ`, and only its parts of shift
 degree `j + 1` (the leading form) and `j` (the first normal term) enter the leading and the
 normal census; the other parts are of order `θ²`.

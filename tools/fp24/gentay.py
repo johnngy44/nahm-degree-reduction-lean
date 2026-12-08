@@ -45,7 +45,7 @@ import NahmDR.FP24Der
 /-!
 # The five flat pairs: the Taylor expansion of the reduced rows
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14 (as `BP24Tay.lean` for the boundary pairs): the analytic half of the uniqueness of the
 lift. The general tools (`dval`, `norm_taylor`, `bsm_bound`, `csm_bound`, `tred_bound`, `elim_dq`,
 `elim_jac`, `horner_O7'`) are those of `BP24Tay.lean`.

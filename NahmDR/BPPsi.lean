@@ -3,7 +3,7 @@ import NahmDR.QPoly
 /-!
 # The universal `Ψ₁, …, Ψ₄` as data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868). The universal
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868). The universal
 `Ψⱼ` of `Wt22.psi4s` (`j = 1, …, 4`), written out as strings and parsed at run time, so that
 later computations do not recompute them (`BPPsiData.psiLit_ok` checks that they agree with
 `Wt22.psi4s`). A term is `i^e.i^e…:p/q`; terms are separated by `;`.

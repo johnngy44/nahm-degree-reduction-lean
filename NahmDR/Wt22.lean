@@ -4,7 +4,7 @@ import NahmDR.Cen22
 /-!
 # The weighted forms of Section 22.2: soundness of the computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2. Let
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2. Let
 `(a, b; b, d)` be a matrix, `B, C` shifts and `(X, Y)` a point with `h = a + X ≠ 0` and
 `D = (a + X)(d + Y) - b² ≠ 0`. Put
 

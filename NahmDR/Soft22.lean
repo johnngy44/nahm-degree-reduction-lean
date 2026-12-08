@@ -4,7 +4,7 @@ import NahmDR.Cubic22
 /-!
 # The local length of the Nahm equations at a determinant-nonunit point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.2 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.2 and
 23.9: "The actual Nahm-algebra bounds are local length one for `D ≠ 0`, two for `D = 0`,
 `q ≠ 0`, and three for `D = q = 0`."
 

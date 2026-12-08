@@ -3,7 +3,7 @@ import NahmDR.M24Defs
 /-!
 # The certificate of Section 24.9: the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.9. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.9. The
 Boolean checks of `M24Defs.lean`, evaluated by compiled code (`native_decide`). The polynomial
 `24 q² X⁴ D³ λ₁` has `1491` terms in case 1 and `1385` in case 2.
 -/

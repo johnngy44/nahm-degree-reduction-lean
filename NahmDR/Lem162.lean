@@ -4,7 +4,7 @@ import NahmDR.Unit22
 /-!
 # Lemma 16.2: one additional power of seven
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16.4,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16.4,
 Lemma 16.2 (local arithmetic improvement): "Let `e = a + b` and `f = d - a`. At a place above
 seven in this family, normalize `v(7) = 1`. If `e, f` are not both zero, then
 `v(G) ≥ 1 + min{v(e), v(e + f)}`. If `e = f = 0`, then `G = 0` in characteristic zero."

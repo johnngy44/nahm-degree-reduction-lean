@@ -10,7 +10,7 @@ import NahmDR.Graph7
 /-!
 # Row U1.repeated.int (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Propositions 14.11,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Propositions 14.11,
 14.12, 14.15 and 14.16 at the 22 uncovered residues of the repeated-root stratum.
 
 * `rf_census`: at a fibre of a representative, `Rep14.rep_card` bounds the number of

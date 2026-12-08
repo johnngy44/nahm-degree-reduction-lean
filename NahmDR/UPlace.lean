@@ -4,7 +4,7 @@ import NahmDR.Excl7
 /-!
 # `U` places: the two shifts have the same pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the lemma "An `N`
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the lemma "An `N`
 place and a `U` place cannot coexist" (`v₇(h) > 0`, `τ ∈ ℤ₇`).
 
 At a `U` place the four letters and `D` are local units, so `X`, `1 + X`, `Y`, `1 + Y` and

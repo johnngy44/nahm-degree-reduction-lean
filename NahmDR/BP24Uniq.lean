@@ -4,7 +4,7 @@ import NahmDR.BP24Two
 /-!
 # The boundary pairs: uniqueness of the lift
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18,
 Lemma 24.7: "At each common root, a unit normal derivative and the squarefree wedge gcd give a
 nonzero two-equation Jacobian in `(h, w)`. Hensel lifting gives at most one point over the
 unramified extension of the residue degree."

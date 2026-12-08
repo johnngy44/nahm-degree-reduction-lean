@@ -3,7 +3,7 @@ import NahmDR.TPoleData
 /-!
 # The full monomial list of `24·Fpole` (Section 11.24, Strassmann setup)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. The
 principal part `Fprin24` is the sum of five explicit monomials (`FprinMonos`); together with the
 269 error monomials (`Ecert`) they are the monomial list `allMonos` of `24·Fpole`
 (`fpole_monoSum`). This is the algebraic identity underlying the power series `fSer = Σ termSeries`

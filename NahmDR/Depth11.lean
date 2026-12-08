@@ -3,7 +3,7 @@ import NahmDR.Geom7
 /-!
 # Theorem 11.14, first step: the two coordinate ranges
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.20,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.20,
 "Reduction to two coordinate ranges".
 
 At a nonunit place put `z = 1 + X`, `v = 1 - y`, `u = v(z)`, `w = v(v)`, with the canonical

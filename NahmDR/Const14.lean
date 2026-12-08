@@ -3,7 +3,7 @@ import NahmDR.Mod14
 /-!
 # The constants of the Nahm series without Teichmüller lifts (Section 14, the single-point test)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 At an approximate centre `(x₀, y₀)` the Nahm series carries the constants
 `C₁ = (1 + η₁)^{-1/β}` and `C₂ = (1 + η₂)^{1/m} (1 + η₁)^{-δ/(mβ)}` (`Disc14.disc_eq`), where
 

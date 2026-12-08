@@ -1,20 +1,20 @@
 import NahmDR.D24J2
 
 /-!
-# `f_r ≠ 0` (Lemma 4.20(d))
+# `f_r ≠ 0` (Lemma 4.11(d))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
-Section 4, Lemma 4.20. For rational `a, b, d, B, C, r` with `a > 0` and `ad - b² > 0`, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
+Section 4, Lemma 4.11. For rational `a, b, d, B, C, r` with `a > 0` and `ad - b² > 0`, the
 polynomial `f_r = R₁ - r D³ ∈ ℚ[X, Y]` is nonzero unless `b = 0` and `a = d = 1`.
 
-* **On the determinant conic** (Lemma 4.20(b)). For `κ ≠ 0` the point `X = -a - κ b`,
+* **On the determinant conic** (Lemma 4.11(b)). For `κ ≠ 0` the point `X = -a - κ b`,
   `Y = -d - b/κ` has `D = 0`, and `κ³ R₁ = -(5/24) b³ Q̂(κ)²` with
   `Q̂(κ) = d(d - 1)κ³ + b(2d - 1 + b)κ² + b(2a - 1 + b)κ + a(a - 1)`. This is checked for
   `κ = 1, -1, 2, -2` as an identity of polynomials in `a, b, d, B, C`, by substituting into the
   polynomial `R₁` of `Div14` (one compiled run, `conicChk_ok`). If `f_r = 0` and `b ≠ 0`, the
   cubic `Q̂` has four roots, so it vanishes identically: `a = d = 1` and `b(1 + b) = 0`, which
   contradicts `ad - b² > 0`.
-* **On two lines for `b = 0`** (Lemma 4.20(c) and its exchange). `R₁(-a, Y) = (5/24) a²(a - 1)²(d + Y)³`
+* **On two lines for `b = 0`** (Lemma 4.11(c) and its exchange). `R₁(-a, Y) = (5/24) a²(a - 1)²(d + Y)³`
   and `R₁(X, -d) = (5/24) d²(d - 1)²(a + X)³`, where `D = 0`. If `f_r = 0` then `a = d = 1`.
 
 `exists_component` then gives an irreducible factor of `f_r` through the Nahm point.
@@ -97,7 +97,7 @@ def conicRhs (κ : ℚ) : QPoly :=
   QPoly.smul (-5 / 24) (QPoly.mul (QPoly.pow 37 (QPoly.var 37 31) 3) (QPoly.mul (qhatQ κ) (qhatQ κ)))
 
 /-- **`R₁` on the determinant conic**: `κ³ R₁(-a - κ b, -d - b/κ) = -(5/24) b³ Q̂(κ)²` as polynomials
-in `a, b, d, B, C`, for `κ = 1, -1, 2, -2` (Lemma 4.20(b)). -/
+in `a, b, d, B, C`, for `κ = 1, -1, 2, -2` (Lemma 4.11(b)). -/
 theorem conicChk_ok : ([1, -1, 2, -2] : List ℚ).all (fun κ => (Univ.normalize (Div14.padM 37
     (QPoly.sub (QPoly.smul (κ ^ 3) (R1conic κ)) (conicRhs κ)))).isEmpty) = true := by
   native_decide
@@ -168,7 +168,7 @@ def lineRhsD : QPoly :=
     (QPoly.pow 37 (QPoly.sub (QPoly.var 37 32) (QPoly.const 37 1)) 2))
     (QPoly.pow 37 (QPoly.add (QPoly.var 37 30) (QPoly.var 37 35)) 3))
 
-/-- `R₁(-a, Y) = (5/24) a²(a - 1)²(d + Y)³` for `b = 0` (Lemma 4.20(c)). -/
+/-- `R₁(-a, Y) = (5/24) a²(a - 1)²(d + Y)³` for `b = 0` (Lemma 4.11(c)). -/
 theorem lineChkA_ok :
     (Univ.normalize (Div14.padM 37 (QPoly.sub R1lineA lineRhsA))).isEmpty = true := by
   native_decide
@@ -226,7 +226,7 @@ theorem R1_lineD (a d B C X : ℚ) :
 
 /-! ## `f_r ≠ 0` -/
 
-/-- **Lemma 4.20(d).** For `a > 0` and `ad - b² > 0`, `f_r ≠ 0` unless `b = 0` and `a = d = 1`. -/
+/-- **Lemma 4.11(d).** For `a > 0` and `ad - b² > 0`, `f_r ≠ 0` unless `b = 0` and `a = d = 1`. -/
 theorem fr_ne_zero {a b d B C r : ℚ} (ha : 0 < a) (hΔ : 0 < a * d - b ^ 2)
     (hne : ¬ (b = 0 ∧ a = 1 ∧ d = 1)) : fr a b d B C r ≠ 0 := by
   intro hf

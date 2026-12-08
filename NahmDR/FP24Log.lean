@@ -3,7 +3,7 @@ import NahmDR.End24b
 /-!
 # The five flat pairs: the extra Nahm order
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.20:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.20:
 "the exact logarithmic identity is `log(1 − σ/y) − z_m log(1 − σ/x) = tε log x`. At `G₁`, the
 linear coefficient of `σ` is a unit … Since the completion is `ℚ₇`, it follows that
 `v(σ) ≥ k + ν + 1`."

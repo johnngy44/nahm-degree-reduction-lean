@@ -3,7 +3,7 @@ import NahmDR.DUZDefs
 /-!
 # The census of row `E1b.n.int`: definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.3 (ii)
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.3 (ii)
 (`v₇(h) > 0`, integral shifts and `τ`). All places have unit letters and unit determinant, and
 the residues of `(a, b, d)` are `(1, 0, τ̄)`. The stripped census (`DUZ`) of these residues
 bounds every fibre by four, except the curve fibres of Theorem 16.3 and two fibres with

@@ -3,7 +3,7 @@ import NahmDR.Unit22
 /-!
 # The cubic of Section 22.2 and its simple roots
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2. On
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2. On
 `D = 0` put `h = a + X`. The regular cubic centres are the roots of
 
   `q(h) = d(d - 1)h³ - b²(b + 2d - 1)h² + b³(2a - 1 + b)h - b³a(a - 1)`

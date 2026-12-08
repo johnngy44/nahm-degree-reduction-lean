@@ -4,7 +4,7 @@ import NahmDR.StatementInitialProp
 /-!
 # Theorem 4.1: reduction to the three cases with `G ∣ Ψ₂`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, proof of Theorem 4.1.
 
 * `Psixy j`: `Ψⱼ ∈ ℚ[X, Y]` for `j ≤ 4`, from the universal `Ψⱼ` of `BPPsi` with the substitution
@@ -124,18 +124,18 @@ def CaseHyp (a b d B C r : ℚ) (x y : ℝ) (G : MvPolynomial (Fin 2) ℚ) : Pro
 def Bound24 (x y : ℝ) : Prop :=
   FiniteDimensional ℚ (jointField x y) ∧ Module.finrank ℚ (jointField x y) ≤ 24
 
-/-- **The case `j = 3`**: `G` divides `Ψ₂` but not `Ψ₃` (width Lemma 4.22 and Corollary 4.25). -/
+/-- **The case `j = 3`**: `G` divides `Ψ₂` but not `Ψ₃` (width Lemma 4.13 and Corollary 4.25). -/
 def CaseJ3 : Prop :=
   ∀ (a b d B C r : ℚ) (x y : ℝ) (G : MvPolynomial (Fin 2) ℚ), CaseHyp a b d B C r x y G →
     G ∣ Psixy 2 a b d B C → ¬ G ∣ Psixy 3 a b d B C → Bound24 x y
 
-/-- **The case `j = 4`**: `G` divides `Ψ₂` and `Ψ₃` but not `Ψ₄` (Lemma 4.22, Proposition 4.17
-and Theorem 4.16). -/
+/-- **The case `j = 4`**: `G` divides `Ψ₂` and `Ψ₃` but not `Ψ₄` (Lemma 4.13, Proposition 4.18
+and Theorem 4.17). -/
 def CaseJ4 : Prop :=
   ∀ (a b d B C r : ℚ) (x y : ℝ) (G : MvPolynomial (Fin 2) ℚ), CaseHyp a b d B C r x y G →
     G ∣ Psixy 2 a b d B C → G ∣ Psixy 3 a b d B C → ¬ G ∣ Psixy 4 a b d B C → Bound24 x y
 
-/-- **A common component**: `G` divides `Ψ₂`, `Ψ₃` and `Ψ₄` (Theorem 4.18 and Proposition 4.17). -/
+/-- **A common component**: `G` divides `Ψ₂`, `Ψ₃` and `Ψ₄` (Theorem 4.19 and Proposition 4.18). -/
 def CaseCommon : Prop :=
   ∀ (a b d B C r : ℚ) (x y : ℝ) (G : MvPolynomial (Fin 2) ℚ), CaseHyp a b d B C r x y G →
     G ∣ Psixy 2 a b d B C → G ∣ Psixy 3 a b d B C → G ∣ Psixy 4 a b d B C → Bound24 x y

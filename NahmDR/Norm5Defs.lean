@@ -4,7 +4,7 @@ import NahmDR.Cen22Defs
 /-!
 # The norm test of the whole-field assembly: definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.6.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.6.
 A field of degree five over a regular shift pole would have, at the five places over `7`, the
 residues of `h = a + X` equal to the three roots of the cubic
 

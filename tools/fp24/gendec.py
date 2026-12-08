@@ -38,7 +38,7 @@ HEAD = '''import NahmDR.FP24Loc
 /-!
 # The five flat pairs: the decomposition for a family of places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14 (as Section 24.18 for the boundary pairs, `BP24Dec.lean`). The proof of the local
 approximation (`Place.local_approx`) writes the error of the first-order approximation at a place
 as the error at its base point plus differences of three remainders between the place and its

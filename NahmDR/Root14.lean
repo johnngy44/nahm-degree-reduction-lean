@@ -5,7 +5,7 @@ import NahmDR.FlatExtra
 /-!
 # Exact centres: a root of the determinant cubic near an approximate root (Section 14.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.4.
 The valuation analysis takes place at an *exact* root `H` of the determinant cubic
 `q(h) = d(d - 1)h³ - b²(b + 2d - 1)h² + b³(2a - 1 + b)h - b³a(a - 1)`.
 

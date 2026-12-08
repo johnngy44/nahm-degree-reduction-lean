@@ -7,7 +7,7 @@ import NahmDR.Thm163
 /-!
 # Row `E1b.n.int`: Theorem 11.3 (ii)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.3 (ii):
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.3 (ii):
 the canonical matrix `(1, −h; −h, τ)` with `v₇(h) > 0`, `7`-integral `τ` and integral shifts
 `B, C`. The data are those of `HPos.finrank_le_two_of_ucap` (`h = M/N`, `M = 7ˢ M₀`, `τ = n/d`,
 the squared Nahm equations), with `λ₂ = … = λ₅ = 0` and a real embedding.

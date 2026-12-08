@@ -15,7 +15,7 @@ import NahmDR.USubst
 /-!
 # Transport of the coefficients under `T₁` (Proposition 19.1)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.1,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.1,
 Proposition 19.1, for the move `T₁`. For `a ≠ 0`, `X ≠ 0` and `D = hessDet a b d X Y ≠ 0` the
 transformed datum
 

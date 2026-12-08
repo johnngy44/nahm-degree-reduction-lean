@@ -4,7 +4,7 @@ import NahmDR.Asm22
 /-!
 # The second and fourth loci and the zero centre in the chart
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.2. The families `famL2`, `famL4`, `famZC` of `Sec16X.lean` represent a place at the chart
 point `wX` of `Sec16XPlace.lean`, for every scale.
 

@@ -3,7 +3,7 @@ import NahmDR.Deep22Defs
 /-!
 # The certificate of Section 24.9: the polynomials and the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.9. In the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.9. In the
 deep chart
 
   `a = t(z² + ε)`,  `b = 1 + tz`,  `d = t`,  `X = z + w`,  `XY = 1 + tS`,  `U = qB`,  `V = qC`

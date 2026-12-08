@@ -1,7 +1,7 @@
 /-!
 # Literals of the determinant-unit chart of the integral zero-cubic rows
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 17 and 20.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 17 and 20.2.
 In the chart `a`, `b = 1 + β`, `d` small, `h = a + X`, `D = hessDet` (a unit), the part of
 `h^{3j} Ψⱼ` of degree at most one in `a, β, d` (`Uch24Defs.ucSum`), modulo `7`, as two-variable
 nested polynomials (`Con24L2Defs.parseN2`) in `h` and `D` (the slot of `δ`), with `a, β, d` in the

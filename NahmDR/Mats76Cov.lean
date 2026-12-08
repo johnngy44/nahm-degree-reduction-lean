@@ -3,7 +3,7 @@ import NahmDR.Mats76
 /-!
 # The 76 uncovered simple residues: the coverage census for a scalar pole (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.8 on
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.8 on
 the 76 residues of `Mats76`. At every configuration (shift residue and residue of `7r`) at most
 one centre is open (outside the mask of the jet census), and it is rational (`covOK`); no centre
 carries a non-Eisenstein flag or a killed shift residue.

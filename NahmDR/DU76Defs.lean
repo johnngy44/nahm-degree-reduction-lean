@@ -6,7 +6,7 @@ import NahmDR.Five76
 /-!
 # The determinant-unit census of the uncovered simple stratum: definitions (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13
 on the 76 uncovered simple residues. Of their `76 · 343` fibres, 368 are curve fibres (in the
 428 of Theorem 16.3) and 32 have five determinant-unit points (`five32`: a rational point and a
 quartic point; the norm test of `Five76` excludes the full set). The remaining fibres are

@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # A Lagrangian lattice modulo three (Lemma 12.4: the linear algebra)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 12.4. For a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 12.4. For a
 rational symmetric matrix `A = (α β; β δ)/m` the relation plane
 `V = span{(-a, -b, 1, 0), (-b, -d, 0, 1)}` is Lagrangian for
 `ω(u, v) = u₁v₃ + u₂v₄ − v₁u₃ − v₂u₄` (the coordinates are the exponents of

@@ -4,7 +4,7 @@ import NahmDR.Depth11
 /-!
 # Section 11.21: the first outer chart `0 < α < 2s` is empty
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.21.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.21.
 
 Setting: `‖h‖ = 7^{-s}`, `‖v‖ = 7^{-w}`, `‖h v U‖ = ‖z‖ = 7^{-u}`, `α = u − w ∈ (0, 2s)`, and
 `u`, `u + w`, `w` not integers (Section 11.20, `Depth11.depth_cases`). Then `t = h U` has

@@ -5,7 +5,7 @@ import NahmDR.Ent24Deep
 /-!
 # The chart `R2` is empty
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.4 (gap) and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.4 (gap) and
 Proposition 15.5 ("the chart `R2` is empty"). An `R2` place (`PlS`) has `‖t‖ < ‖D‖ < 1`.
 
 * Write `t = Dτ` (`‖τ‖ < 1`). The matrix is `(D(τα), 1 + D(τβ); 1 + D(τβ), D(τγ))` with

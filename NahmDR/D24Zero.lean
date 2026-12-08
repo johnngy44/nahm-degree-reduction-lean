@@ -5,7 +5,7 @@ import NahmDR.D24Endpoint
 /-!
 # The component of degree `(2, 2)`: the decoupled case `b = 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. For `b = 0` and `a, d ≠ 1` no irreducible polynomial of degree `2` in `X` and in `Y`
 divides both `f_r` and `Ψ₂` (`core22_zero`): in the coordinates `S = X + a`, `T = Y + d` the
 polynomial `f_r` is `(5/24) d² (d - 1)² S³` on `T = 0` and `(5/24) a² (a - 1)² T³` on `S = 0`,

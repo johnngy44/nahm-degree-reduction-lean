@@ -4,7 +4,7 @@ import NahmDR.UProd
 /-!
 # Substitution to first order
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.4 and
 22.5: the normal census expands the equations of the shift chart to first order around an exact
 family. The transverse coordinate and the normal coordinates are small, and everything of second
 order in them is discarded.

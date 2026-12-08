@@ -3,7 +3,7 @@ import NahmDR.Cen23Defs
 /-!
 # Section 23.9: a fold excludes the determinant-unit places (definitions)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.9,
 "A fold excludes the determinant-unit part". By Lemma 23.6 a fold place with `θB ≡ 1` has
 `θ²r ≡ ρ ≠ 0` and `bθB ≡ hθC`, `2hρ ≡ (θB)²`, so `θC ≡ 2bρ` (for `b ≡ 0` and the chart with
 `h` a unit, `θC ≡ 0`). A determinant-unit place lies in the fibre `(a, b, d, 1, 2bρ, ρ)` of the

@@ -4,7 +4,7 @@ import NahmDR.BP24Data
 /-!
 # The boundary pairs: the local approximation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18,
 step (M4). At a place of a boundary pair (`Place`), each normalized equation
 
   `Eⱼ₋₁ = τ^{j+1} X^{3j} Ψⱼ / t^{2j}` (minus `R X³ δ³` for `j = 1`)

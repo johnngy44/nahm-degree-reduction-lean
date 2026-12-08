@@ -5,7 +5,7 @@ import NahmDR.Thm248
 /-!
 # Theorem 16.3: the moves `S`, `J`, `T₁` on a field datum
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16 and
 Proposition 19.1. `KFacts a b d B C r x y va … vr` collects the hypotheses of Theorem 16.3 for
 a point `(x, y)` of a field `K` and rational parameters `(a, b, d, B, C, r)` with residues
 `(va, …, vr)` modulo `7`: the Nahm equations (with some denominator `m` prime to `7`),

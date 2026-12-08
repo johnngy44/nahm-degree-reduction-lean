@@ -5,7 +5,7 @@ import NahmDR.D24EndShape
 /-!
 # The endpoint family of the component of degree `(1, 1)`, and Theorem 4.1
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. In the family `a = 1`, `d = 1 + b²`, `b ∉ {0, 1, -1}` there is no common component
 `G` of `f_r`, `σ₂`, `σ₃` of degree `(1, 1)`:
 
@@ -316,7 +316,7 @@ theorem bilEndpoint : BilEndpoint := by
     exact hT0
   exact endpoint_resultant hb0 hTK p1 p2 m1 m2
 
-/-- **Theorem 4.1** of "Classification of symmetric rank-two modular Nahm sums": the degree-`24`
+/-- **Theorem 4.1** of "A complete classification of modular Nahm sums of rank two": the degree-`24`
 bound for `m = 1`. -/
 theorem initial_bound : InitialBoundStatement :=
   initial_bound_of_endpoint bilEndpoint

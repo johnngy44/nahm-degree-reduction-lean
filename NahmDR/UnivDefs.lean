@@ -3,7 +3,7 @@ import NahmDR.TData
 /-!
 # The universal calculator and the flat chart: definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the curve class
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the curve class
 `(τ, C/B, r/B²) ≡ (0, 1, 0) mod 7` of the unit part (`v₇(h) > 0`).
 
 **The universal calculator.** The calculator of `Calc.lean` is run with every parameter kept as a

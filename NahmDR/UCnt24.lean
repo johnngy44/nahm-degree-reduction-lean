@@ -4,7 +4,7 @@ import NahmDR.Flat24D
 /-!
 # Determinant-unit places: counting
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 17 and 20.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 17 and 20.2.
 At a determinant-unit place (`‖D‖ = 1`) of an integral-shift datum the scalar `r` is integral
 (`u_int`), the residue point `(h̄, D̄)` determines the place (`u_inj`, by the Nahm Jacobian at a
 unit determinant, `Unit22.unit_unique`), and these residue points satisfy the census equations

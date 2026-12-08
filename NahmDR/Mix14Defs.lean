@@ -6,7 +6,7 @@ import NahmDR.JetL
 /-!
 # The mixed repeated-centre fibres: the computation (Proposition 14.15)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.9,
 Lemma 14.14 and Proposition 14.15. On the repeated-root residue `(a, b, d) ≡ (4, 6, 4)` (root of
 multiplicity three, centre `H ≡ 6`, local Nahm length five) the shift residues
 `(B, C) ≡ (1, 1), (2, 2), (6, 6)` (with `r̄ = 1, 4, 6`) have one quadratic determinant-unit point,

@@ -5,7 +5,7 @@ import NahmDR.TPoleDefs
 /-!
 # τ-pole places: the degree entry and the common valuation (Section 11.24, Lemma 11.18)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24.
 The Strassmann counts of the nonunit places in the τ-pole chart (`TPoleCount`, `TPoleBalR`,
 `TPoleBal0`) are statements about a finite set `S ⊂ ℂ₇` of values `v = σ(1 - y)`. This file
 supplies the two facts about these values which come from the number field and not from the

@@ -4,7 +4,7 @@ import NahmDR.Cen22Defs
 /-!
 # The boundary pairs: the checks of the entry table
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.16
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.16
 (the entry table). Two compiled runs (`native_decide`).
 
 * **`v(D) = 0`** (`a0Chk`). At the central matrix `A₀ = (0 1; 1 0)` the leading forms

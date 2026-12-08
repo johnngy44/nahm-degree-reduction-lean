@@ -4,7 +4,7 @@ import NahmDR.Iface22Pt
 /-!
 # Lemma 23.6: fold depth and common scalar
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.6,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.6,
 Lemma 23.6. Let `(a, b; b, d)`, the shifts `B, C` and the point `(X, Y)` be in `ℂ₇`, with `b, X, Y`
 integral, `h = a + X` and `q_A(h)` units and `D = (a + X)(d + Y) - b²` small and nonzero. Let
 `‖θ‖ β = 1` with `β > 1`, let `β₁ = θB`, `β₂ = θC` be integral and not both small, and let

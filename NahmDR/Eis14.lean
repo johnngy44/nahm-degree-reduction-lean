@@ -6,7 +6,7 @@ import NahmDR.Cen14C
 /-!
 # Eisenstein and centre data at the census entries (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 `Brg14.t2_ent` and `Brg14Q.tq_ent` take as hypotheses the defects `η₁, η₂` of the Nahm equations at
 the centre, their smallness, the Eisenstein condition `‖bη₁ - Hη₂‖ = 1/7` (`H = a + X₀`) and the
 centre conditions `‖q(H)‖ ≤ 1/7`, `‖q'(H)‖ = 1`. This file derives them from the census

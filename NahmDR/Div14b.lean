@@ -4,7 +4,7 @@ import NahmDR.Div14
 /-!
 # The divided form of `Ψ₃` (Section 14, the valuation analysis at a centre)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.1.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.1.
 
 **Statement (`psi3_div`).** For `a, b, d, B, C, X, Y` in a field of characteristic zero with
 `D = (a + X)(d + Y) - b² ≠ 0`,

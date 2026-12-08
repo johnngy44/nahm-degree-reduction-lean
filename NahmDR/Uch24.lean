@@ -4,7 +4,7 @@ import NahmDR.Con24
 /-!
 # The determinant-unit chart of the integral zero-cubic rows
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 17 and 20.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 17 and 20.2.
 For the matrix `(a, 1 + β; 1 + β, d)` with `‖a‖, ‖β‖, ‖d‖ ≤ ε ≤ 1`, integral shifts `B, C`, a unit
 `h = a + X` and an integral determinant `D = hessDet ≠ 0`:
 

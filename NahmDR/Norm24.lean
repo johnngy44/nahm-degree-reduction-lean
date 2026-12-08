@@ -3,7 +3,7 @@ import NahmDR.Asm24
 /-!
 # Section 24: the normalization of a matrix `A ≡ A₀`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24:
 `A = A₀ + 7^k (a_k, b_k; b_k, d_k)` with a deformation that is primitive modulo `7`. For a
 rational matrix `(a, b; b, d)` with `a ≡ 0`, `b ≡ 1`, `d ≡ 0` at `7` and `A ≠ A₀`:
 

@@ -3,7 +3,7 @@ import NahmDR.BP24Est
 /-!
 # The boundary pairs: four points
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18, the
 uniqueness of the lift (Lemma 24.7). Two places with the same residue are compared through their
 base points: four points `w₁₁, w₁₀, w₀₁, w₀₀` (first index: which place; second index: the place
 (`1`) or its base point (`0`)). This file bounds the second difference

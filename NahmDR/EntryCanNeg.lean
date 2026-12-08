@@ -5,7 +5,7 @@ import NahmDR.RowNegT2
 /-!
 # Entry (Section 19.2): a canonical datum with `v₇(h) < 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2,
 rows `E1b.neg->n.*` of Table 6. For the canonical matrix `(1, -h; -h, τ)` with `h = M/N`,
 `N = 7ˢ N₀`, `s ≥ 1`, the reciprocal datum has `h* = 1/h` and
 `τ* = 1 + (1 - τ)/h² = T/(M² d)`, `T = N² d + M² d - n N²`. Write `d = 7ᵗ d₀`.

@@ -4,7 +4,7 @@ import NahmDR.UCen24
 /-!
 # Determinant-unit places of the integral zero-cubic rows
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 17 and 20.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 17 and 20.2.
 A determinant-unit place (`PlU`): `a, β = b − 1, d` small, shifts and `r` congruent to integers
 `B₀, C₀, r₀`, the four letters `X, 1 + X, Y, 1 + Y` units, `D = hessDet` a unit and `λ₁ = r`,
 `λ₂ = λ₃ = λ₄ = 0`.

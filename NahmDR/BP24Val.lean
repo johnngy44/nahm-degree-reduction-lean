@@ -5,7 +5,7 @@ import NahmDR.Recip
 /-!
 # The boundary pairs: the value of the computation in the four small variables
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.17–24.18. The computation `KA j` of `BP24Defs.lean` keeps, in every product, the terms of
 weight at most `2j` in `A₁ = a`, `A₂ = b − 1`, `A₃ = d`, `A₄ = XY − 1` and `D = 𝔇`. This file shows
 that it is exact up to a remainder of weight at least `2j + 1`:

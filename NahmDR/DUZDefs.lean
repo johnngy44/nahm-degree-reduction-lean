@@ -3,7 +3,7 @@ import NahmDR.DU76Defs
 /-!
 # The determinant-unit census with the determinant stripped (zero coupling)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.3: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.3: the
 census ideal is saturated by `U = XY(1 + X)(1 + Y)D`. At a residue with `b ≡ 0` the coefficient
 equations `F₁, F₂, F₃` of `DU14` are divisible by powers of `D ≡ (a + X)(d + Y)`, so their
 resultants vanish identically and `Elim14.solve` has no leaf. At a determinant-unit place `D` is a

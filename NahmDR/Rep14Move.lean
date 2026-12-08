@@ -4,7 +4,7 @@ import NahmDR.Thm221
 /-!
 # Row U1.repeated.int: the moves `S`, `J`, `T₁` without determinant units
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16 and
 Proposition 19.1. `RFacts` is `Sec16.T163.KFacts` with the condition that the determinant is a
 unit at every embedding replaced by the four global units `X, 1 + X, Y, 1 + Y`; on the
 repeated-root stratum the determinant is not a unit at the places over the centre. The moves

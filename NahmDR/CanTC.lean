@@ -4,7 +4,7 @@ import NahmDR.Cen23Defs
 /-!
 # Row E1b.u.tpole: the census at the inverse residue `(1, 0, 0)` (Section 11.23)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 11.2(iii): the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 11.2(iii): the
 inverse chart of the canonical matrix with a pole of `τ` has the matrix residue `diag(1, 0)`.
 Every fibre `(1, 0, 0, J, K, R)` outside the curve fibres of Theorem 16.3 passes the
 determinant-unit census on the equations stripped of their factors `D` (`DUZ.matOKz`: at most two

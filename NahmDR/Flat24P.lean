@@ -5,7 +5,7 @@ import NahmDR.Flat24L
 /-!
 # The flat fibres: the equations along lines
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.14. In the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.14. In the
 normalised conic chart (`γ = 1`: `a = tα`, `b = 1 + tβ`, `d = t`, `X = h − tα`,
 `Y = ((1 + tβ)² + tδ)/h − t`, so that `D = tδ`) put
 

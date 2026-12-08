@@ -3,7 +3,7 @@ import NahmDR.BP24Lit
 /-!
 # The boundary pairs: the shape checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.17–24.18. A second compiled run (`native_decide`, about twenty minutes, like `BP24Data`)
 checks the shapes that the value lemmas need, so that the coefficients read off modulo `7` in
 `BP24Data` are the coefficients of the actual equations:

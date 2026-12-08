@@ -3,7 +3,7 @@ import NahmDR.D24J3Data
 /-!
 # Theorem 4.1: the count for `j = 3`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, proof of Theorem 4.1, the case where the component `G` of `f_r` through the Nahm point
 divides `Ψ₂` but not `Ψ₃`.
 
@@ -13,7 +13,7 @@ divides `Ψ₂` but not `Ψ₃`.
 * `bound_j3`: if `λ₁ = r`, `λ₃ = 0`, and an irreducible factor `G` of `f_r` through the Nahm point
   has degree at most `2` in `X` and in `Y` and does not divide `Ψ₃`, then `ℚ(x, y)` is a number
   field of degree at most `2·6 + 2·6 = 24`.
-* `caseJ3_of`: `CaseJ3` follows from the width lemma (`WidthJ2`, Lemma 4.22) and the decoupled
+* `caseJ3_of`: `CaseJ3` follows from the width lemma (`WidthJ2`, Lemma 4.13) and the decoupled
   degenerate cases `b = 0`, `a = 1` or `d = 1` (`DecoupledBound`).
 -/
 
@@ -173,7 +173,7 @@ theorem bound_j3 (ha : 0 < a) (hΔ : 0 < a * d - b ^ 2) {x y : ℝ} (hx : x ∈ 
 
 /-! ## `CaseJ3` from the width lemma -/
 
-/-- **The width lemma** (Lemma 4.22) for a component through the Nahm point: outside the
+/-- **The width lemma** (Lemma 4.13) for a component through the Nahm point: outside the
 decoupled degenerate cases, a component of `f_r` that divides `Ψ₂` has degree at most `2` in `X`
 and in `Y`. -/
 def WidthJ2 : Prop :=

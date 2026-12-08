@@ -5,7 +5,7 @@ import NahmDR.CanT2
 /-!
 # Entry (Section 19.1): the datum and its exact transport
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.1 and
 Proposition 19.1. A datum is a rational matrix `(a b; b d)`, rational shifts `B, C`, a rational
 scalar `r` and a point `(x, y)` of a field `K = ℚ(x, y)` with a real embedding `ρ`, such that
 

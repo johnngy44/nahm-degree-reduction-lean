@@ -4,7 +4,7 @@ import NahmDR.FP24Root
 /-!
 # The five flat pairs: the places over `ℂ₇`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 24.5 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 24.5 and
 Section 24.20, at the level of the places (points of `ℂ₇`), for a flat pair `z̄ = c ∈ {1, …, 5}`.
 
 * `Chart`: a place of the controlled chart: `X`, `1 + X` and `X − ℓ` are units (`ℓ = u + c`; the

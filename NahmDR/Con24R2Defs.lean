@@ -4,7 +4,7 @@ import NahmDR.Con24L2Defs
 /-!
 # The chart `R2`: the census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.5
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.5
 ("the chart `R2` is empty"). At a place with `‖t‖ < ‖D‖ < 1` the leading form of `h^{3j} Ψⱼ` is
 `D^{2j} Hⱼ(h; 0, 0, 0; B, C; 1)`: the top `δ`-coefficient of `Hⱼ` (`Hⱼ` is homogeneous of degree
 `2j` in `α, β, γ, δ`). Modulo `7` this is the two-variable literal `sHⱼ` of `Con24Lit2.lean` at

@@ -3,7 +3,7 @@ import NahmDR.Con24RDefs
 /-!
 # The chart `R1`: the census, evaluated
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.6(iii).
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.6(iii).
 The census `r1OK` of `Con24RDefs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

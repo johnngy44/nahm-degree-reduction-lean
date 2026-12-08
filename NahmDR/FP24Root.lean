@@ -4,7 +4,7 @@ import NahmDR.FP24Red
 /-!
 # The five flat pairs: the roots of the supports, and the kernels
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.14
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.14
 ("every gcd is a product of distinct linear factors over `𝔽₇`") and Section 24.20 (the kernels),
 read in a domain of characteristic `7` (the residue ring of the unit disc).
 

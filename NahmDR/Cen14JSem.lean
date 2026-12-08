@@ -6,7 +6,7 @@ import NahmDR.Chart14b
 /-!
 # The jet census at the regular centres: semantics (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 At a point of the chart (`Chart14.wS`) whose coordinates `a, b, d, B, C` have residues
 `a₀, b₀, d₀, B₀, C₀` and whose centre `H` (an exact root of `q`) has residue `θ` in the residue
 ring `S`:

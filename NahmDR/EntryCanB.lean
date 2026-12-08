@@ -4,7 +4,7 @@ import NahmDR.TPoleDefs
 /-!
 # Entry (Section 19.2): arithmetic of a canonical datum
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2. The
 canonical matrix is `(1, -h; -h, τ)` with `h = M/N > 0` and `τ = n/d`. This file collects the
 elementary facts used to place a canonical datum in a row of Table 6.
 

@@ -6,7 +6,7 @@ import NahmDR.Thm221
 /-!
 # Canonical shift poles at the 39 simple residues (Sections 11.17–11.19)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.18 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.18 and
 11.19 ("Assembly at simple rows"): for the canonical matrix `(1, b; b, d)` with a simple residue
 (`CanU2.simpleC`), a rational shift pole, `λ₁ = r`, `λ₂ = … = λ₅ = 0` and the four letters local
 units at every embedding, `[K : ℚ] ≤ 4`.

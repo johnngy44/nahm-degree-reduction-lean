@@ -4,7 +4,7 @@ import NahmDR.Wt22
 /-!
 # Lemma 22.2 (deep nonsoft places): the weighted identities have no solution
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.3. Let
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.3. Let
 `L, T, W` and `E₂, E₃, E₄` be numbers of `ℂ₇` with
 
   `Cⱼ(L, T, W) + Eⱼ = 0`,  `j = 2, 3, 4`,

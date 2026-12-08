@@ -4,7 +4,7 @@ import NahmDR.Mix14DU
 /-!
 # The quartic point of the canonical five-point fibres: the argument (Section 11.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.4, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.4, the
 six-fibre refinement at the quartic point of the four canonical five-point fibres (`Q4Defs`).
 
 * `qhomG`: a homomorphism out of a quadratic algebra `R[θ]`, from `φ : R → S` and a root of

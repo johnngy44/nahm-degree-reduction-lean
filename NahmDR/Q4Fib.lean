@@ -7,7 +7,7 @@ import NahmDR.Q4C2
 /-!
 # The canonical five-point fibres (Section 11.4, Lemma 11.2(i))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the four bound-five
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the four bound-five
 fibres `(a, b, d, B, C; r) ≡ (1, 6, d₀, 4, C₀; 1)` of the canonical census (Lemma 11.2(i)),
 with `a = 1` exactly, integral shifts and scalar, and only the two canonical global units.
 The leaves of `Elim14.solve` at the fibre (`U1S.fibL`) are: the rational leaf `m = X - 1`, the

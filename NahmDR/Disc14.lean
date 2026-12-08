@@ -3,7 +3,7 @@ import NahmDR.Soft22
 /-!
 # The residue disc of an approximate centre (Section 14, the Nahm series at a centre)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 Let `A = (a b; b d)` have rational entries with common denominator `m` prime to `7`, `b` a unit,
 and let `(x₀, y₀)` be a base point with `x₀, 1 - x₀, y₀, 1 - y₀` units, `X = x₀/(1 - x₀)`,
 `Y = y₀/(1 - y₀)`, at which the Hessian determinant `D = (a + X)(d + Y) - b²` vanishes, `q(h)` is

@@ -3,7 +3,7 @@ import NahmDR.Wt22Defs
 /-!
 # Lemma 23.6: the conic form of the weighted identities (definitions)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.6,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.6,
 (23.14) and (23.15): in the seven-integral ring with only `h` inverted, after
 `Y = (b² + D)/h - d` and `β₂ = (bβ₁ - s)/h`,
 

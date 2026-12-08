@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # The determinant conic: polynomial algebra
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the case of a component of degree `(2, 2)`. This file depends only on Mathlib.
 
 In the coordinates `X = -a - b κ`, `Y = -d - b μ` the determinant is `D = b² (κ μ - 1)`. A

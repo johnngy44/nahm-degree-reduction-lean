@@ -4,7 +4,7 @@ import NahmDR.Cen22
 /-!
 # The leading census of Lemma 23.8: from the fibres to the places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 `leading_point23` is `Cen22.leading_point` for the matrix residues `M23` of Section 23.7: let
 `(a, b; b, d)` be integral in `ℂ₇` with residue in `M23`, let `X, Y` be a point with
 `X, 1 + X, Y, 1 + Y, D` units, and let the shifts have a pole, `‖B‖, ‖C‖ ≤ β`, `β ≥ 7`,

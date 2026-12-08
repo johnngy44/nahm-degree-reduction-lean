@@ -4,7 +4,7 @@ import NahmDR.Con24L2D12
 /-!
 # The conic contribution: counting
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 15.3 and 17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 15.3 and 17.
 The conic (`G1`) places of an integral-shift datum, `‖D‖ = ‖t‖` and `‖XY − 1‖ < ‖t‖`, number at
 most `bnd r̄` (`2` if `r̄ = 0`, else `4`):
 

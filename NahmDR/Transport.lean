@@ -3,7 +3,7 @@ import NahmDR.LamOne
 /-!
 # Transport of the coefficients under the legal moves (Proposition 19.1)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, version of
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, version of
 8 November 2026), Section 19.1. The paper proves the transport identities for `j ≤ 5` by expanding
 `Ψ_j` (up to about 1.1 million terms) and substituting. Here they are proved structurally, for all
 orders at once, where a structural reason exists:

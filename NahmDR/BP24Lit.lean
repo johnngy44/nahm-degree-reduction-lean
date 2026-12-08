@@ -3,7 +3,7 @@ import NahmDR.BP24Defs
 /-!
 # The boundary pairs: the first-order coefficients modulo `7`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18.
 For `z = 0` and `z = −1` (written `1`) and the equations `E₀, …, E₃`, the coefficients modulo
 `7` of `Q, εa, εb, εR` (the first-order part) and of `uτ` (the base), as Laurent polynomials in
 `X`: pairs `(e + 50, c)` (`tools/bp24/linx.py`, `kbar.py`). `BP24Data` checks that the

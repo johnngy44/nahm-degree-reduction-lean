@@ -3,7 +3,7 @@ import NahmDR.BP24Red
 /-!
 # The boundary pairs: the derivative of the census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18, the
 uniqueness of the lift (Lemma 24.7): "at each common root, a unit normal derivative and the
 squarefree wedge gcd give a nonzero two-equation Jacobian". This file is the algebra over a
 domain of characteristic `7` (the residue ring `k7` is one), with no analysis:

@@ -3,7 +3,7 @@ import NahmDR.TPoleRowP
 /-!
 # Rows `E1b.n.tpole` with a pole of `J`, `K_sh` or `R`: the signed form
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.26 to
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.26 to
 11.28 and 19.4. `TPoleRow.tpole_pole_finrank` uses the real point `0 < x < 1`, `y < 1` only to
 exclude two exact curves at the unit places of the inverse chart:
 

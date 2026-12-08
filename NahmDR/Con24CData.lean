@@ -3,7 +3,7 @@ import NahmDR.Con24CDefs
 /-!
 # The conic census: the check
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. The
 census `censusOK` of `Con24CDefs.lean` (`19551` residue data), evaluated by compiled code
 (`native_decide`).
 -/

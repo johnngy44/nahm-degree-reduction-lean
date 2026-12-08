@@ -5,7 +5,7 @@ import NahmDR.Ent24TwoData
 /-!
 # The isolated points of the entry table: two places at one residue point
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 The analytic half of the uniqueness of an isolated point over its residue.
 
 Let `(X, Y)` and `(X′, Y′)` be two places of one matrix `(tp, 1 + tq; 1 + tq, tg)` and one

@@ -3,7 +3,7 @@ import NahmDR.D24Nahm
 /-!
 # The determinant conic: polynomial data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the case of a component of degree `(2, 2)`.
 
 In the coordinates `X = -a - b κ`, `Y = -d - b μ` (`κ`, `μ` in the slots `35`, `36`) the

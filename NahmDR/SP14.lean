@@ -4,7 +4,7 @@ import NahmDR.Val14
 /-!
 # The single-point test: generic analytic layer (Section 14, Eisenstein centres)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 At an Eisenstein centre every solution `P` of the Nahm equations in the residue disc has a
 coordinate `s₁` with `‖s₁‖³ = 1/7` (`Disc14.disc_core`). Write `σ = ‖s₁‖`, so `7⁻ᵏ = σ³ᵏ`.
 

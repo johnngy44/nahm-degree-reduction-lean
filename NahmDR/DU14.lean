@@ -6,7 +6,7 @@ import NahmDR.Unit22
 /-!
 # The determinant-unit census: at most four determinant-unit places (Proposition 14.13)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13.
 
 * `RK_stage`: at a point of `ℂ₇` with integral coordinates, the residue of a divided form is the
   value of its specialisation at the residues of the digits and of `X, Y`.

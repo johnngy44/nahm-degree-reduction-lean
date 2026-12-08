@@ -5,7 +5,7 @@ import NahmDR.Naturality
 /-!
 # The total nonunit contribution: `n_N ≤ 2`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the lemma
 "The total nonunit contribution" (`v₇(h) > 0`, `τ ∈ ℤ₇`), which combines Theorem 11.14 with
 Lemma 11.11.
 

@@ -4,7 +4,7 @@ import NahmDR.Con24CBase
 /-!
 # The flat fibres: the first-order census over `k₇`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.14 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.14 and
 Proposition 15.16, the residue-field part. The census `flatOK` (`Flat24Defs.lean`) computes, from
 the two-variable literals, the polynomials `νⱼ`, `λⱼ⁽ⁱ⁾ ∈ 𝔽₇[h]` with dual numbers. This file
 relates them to the first-order coefficients of two line polynomials over `k₇`:

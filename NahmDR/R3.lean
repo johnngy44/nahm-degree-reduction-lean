@@ -4,7 +4,7 @@ import NahmDR.Thm248
 /-!
 # Rows `R3.int` and `R3.pole`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.29–11.47
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.29–11.47
 and 21: the canonical matrix `(1 −h; −h τ)` with `h ≡ τ ≡ 1` at `7`, `h ≠ 1`, `τ ≠ 1`, with only
 the two global units `X`, `y`; Table 6 gives the caps two.
 

@@ -3,7 +3,7 @@ import NahmDR.Thm221
 /-!
 # Entry (Section 19.2): the valuation table and the global units
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2. At a
 finite place of `K = ℚ(x, y)` put `u = v(x)`, `w = v(y)`. The rules `v(1 − z) = 0` for `v(z) > 0`,
 `v(1 − z) = v(z)` for `v(z) < 0` and `v(1 − z) ≥ 0` for `v(z) = 0`, applied to the Nahm equations
 `(1 − x)^m = x^α y^β`, `(1 − y)^m = x^β y^δ`, leave only the sign patterns of the table of

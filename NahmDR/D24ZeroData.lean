@@ -3,7 +3,7 @@ import NahmDR.D24ConicData
 /-!
 # The component of degree `(2, 2)`: data for the decoupled case `b = 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. In the coordinates `S = X + a`, `T = Y + d` (slots `35`, `36`) and at `b = 0`
 (`Univ.groupAt 31 0`: the terms without `b`):
 

@@ -3,7 +3,7 @@ import NahmDR.Cusp24Defs
 /-!
 # The second coefficient in powers of the determinant: the definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 15 (the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 15 (the
 exact polynomial structure). With the definitions of `Cusp24Defs.lean`,
 
   `h⁶ Ψ₂ = (5/16) q⁴ + D q² K̃₂₁ + D² K̃₂₂ + D³ K̃₂₃ + D⁴ K̃₂₄ + (terms of degree ≥ 5 in D)`,

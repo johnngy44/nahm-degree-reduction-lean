@@ -2,15 +2,15 @@ import NahmDR.D24Rk1Data
 import NahmDR.D24Poly
 
 /-!
-# Lemma 4.21: rank-one edge divisibility
+# Lemma 4.12: rank-one edge divisibility
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. For rational `A, β, ρ` let `N₁(A, β; Z)`, `N₂(A, β; Z)` be the rank-one numerators and
 `H = N₁ - ρ (A + Z)³ ∈ ℚ[Z]` (`N1p`, `N2p`, `Hp`: evaluations of the polynomials of `D24Rk1Data`).
 
 * `Hp_ne_zero`: `H ≠ 0`. Its `Z³` coefficient is `1/24 - ρ`; for `ρ = 1/24` its `Z²` coefficient
   is `(6t² - 6t + 1)/12` with `t = β + A/2`, which has no rational zero.
-* `edgediv` (**Lemma 4.21**): for `A > 0`, `H ∣ N₂` only if `A = 1`.
+* `edgediv` (**Lemma 4.12**): for `A > 0`, `H ∣ N₂` only if `A = 1`.
 
 Proof of `edgediv`. Write `N₂ = H L`; `L` has degree at most `2` (at most `3` for `ρ = 1/24`).
 The compiled identities of `D24Rk1Data` express `(A (A - 1))ᵏ P₄(A, β)` and `(A (A - 1))ᵏ P₅(A, β)`
@@ -298,7 +298,7 @@ theorem Hp_ne_zero (A β ρ : ℚ) : Hp A β ρ ≠ 0 := by
     rw [h, coeff_zero] at e
     exact hρ (by linarith)
 
-/-! ## Lemma 4.21 -/
+/-! ## Lemma 4.12 -/
 
 theorem eval_Lq3 (A β ρ : ℚ) {L : ℚ[X]} (hL : L.natDegree ≤ 2) :
     QPoly.eval (vR A β ρ (lfun L)) Lq3 = L := by
@@ -336,7 +336,7 @@ theorem eval_AAq (v : ℕ → ℚ) (k : ℕ) : QPoly.eval v (AAq k) = (v 20 * (v
   simp only [AAq, QPoly.eval_pow, QPoly.eval_mul, QPoly.eval_sub, QPoly.eval_var,
     QPoly.eval_const, map_one]
 
-/-- A certificate of Lemma 4.21, evaluated where the coefficients of `N₂ - H L` vanish. -/
+/-- A certificate of Lemma 4.12, evaluated where the coefficients of `N₂ - H L` vanish. -/
 theorem cert_zero {Ms : List String} {eqs : ℕ → QPoly} {k : ℕ} {P : String}
     (hc : certOK Ms eqs k P = true) {v : ℕ → ℚ} (he : ∀ j, QPoly.eval v (eqs j) = 0)
     (hA : v 20 * (v 20 - 1) ≠ 0) : QPoly.eval v (pq P) = 0 := by
@@ -361,7 +361,7 @@ theorem bez_zero {s t P4 P5 : String} {u : List ℤ} (hb : bezOK s t P4 P5 u = t
   simp only [QPoly.eval_add, QPoly.eval_mul, h4, h5, mul_zero, add_zero, eval_listPoly] at e
   exact e.symm
 
-/-- **Lemma 4.21 (rank-one edge divisibility).** For `A > 0`, `N₁ - ρ (A + Z)³ ∣ N₂` only if
+/-- **Lemma 4.12 (rank-one edge divisibility).** For `A > 0`, `N₁ - ρ (A + Z)³ ∣ N₂` only if
 `A = 1`. -/
 theorem edgediv {A β ρ : ℚ} (hA : 0 < A) (hdvd : Hp A β ρ ∣ N2p A β) : A = 1 := by
   by_contra hA1

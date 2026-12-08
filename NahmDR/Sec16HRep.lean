@@ -5,7 +5,7 @@ import NahmDR.DU14
 /-!
 # The half-shift families at a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.3.
 
 * `rep_HS`: `famHS r₀` at the point `wH` (`T = 1 + αX`, `α = 24 r₀ - 2`, `Ω = Y - (W - 1)/α`).

@@ -3,7 +3,7 @@ import NahmDR.Shift11
 /-!
 # Section 11.22, the second outer chart: identity (11.8)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.22.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.22.
 
 Put `Z = z/(h²v)`, so `U = h Z`, and `J = (B − 1/2)/h + 1/2`, so `B = 1/2 + h(J − 1/2)`, and
 

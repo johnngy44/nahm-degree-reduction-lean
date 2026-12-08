@@ -4,7 +4,7 @@ import NahmDR.M24IntData
 /-!
 # The first coefficient for integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.9, at a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.9, at a
 point `(z, w, t, ε, S, U, V, q)` of the unit polydisc of `ℂ₇`.
 
 * `rem_lt7`: a `7`-integral polynomial all of whose terms contain a small product or have a

@@ -6,7 +6,7 @@ import NahmDR.Con24LD4
 /-!
 # The conic census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. A conic
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. A conic
 place (`Pl`) of a datum in the chart `a = tα`, `b = 1 + tβ`, `d = tγ`, `D = tδ` is one with
 `‖D‖ = ‖t‖` and `‖XY − 1‖ < ‖t‖`; then `δ ≡ L(h) = α/h − 2β + γh` and the leading forms give
 `P̂ⱼ(h̄) = 0` (`j = 1, …, 4`) for the residue `h̄` of `h = tα + X`. Away from the `24` flat

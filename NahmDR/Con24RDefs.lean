@@ -4,7 +4,7 @@ import NahmDR.Con24L2Defs
 /-!
 # The chart `R1`: the census over `𝔽₄₉`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.6(iii)
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.6(iii)
 and Section 17: the non-cusp places with `v(σ) = k` (chart `R1`: `‖XY − 1‖ = ‖t‖`) are excluded.
 At such a place the residues `(h̄, δ̄)` satisfy `H̄₂ = H̄₃ = H̄₄ = 0`, the Frobenius condition
 `N(h̄) = γh̄⁸ − β(h̄⁷ + h̄) + α = 0` (Lemma 15.3), `h̄ ≠ 0, −1`, `δ̄ ≠ 0` and `h̄δ̄ ≠ hL(h̄)`

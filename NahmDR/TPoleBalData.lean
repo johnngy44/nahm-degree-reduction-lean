@@ -3,7 +3,7 @@ import NahmDR.TPoleCount
 /-!
 # The balanced case `A = E`: certificates and exponent bounds (Section 11.28)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.28 and the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.28 and the
 balanced Gauss inequalities of Section 11.24 (minimum margin `1/8`).
 
 In the balanced case `s + 2 v(K) = A`, with `A ≤ 0`, `A ≤ 2 v(J)` and `s = v₇(h) ≥ 2`, every

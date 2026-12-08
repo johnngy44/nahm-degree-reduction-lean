@@ -3,7 +3,7 @@ import NahmDR.Soft24Defs
 /-!
 # Theorem 24.1: weights of records
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.1. Give
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.1. Give
 `a, b - 1, d, D, Z, π` positive weights `K, M, S, P` (minus the logarithms of their sizes). The
 weight of a record `(n, l, i, t)` is `nK + lM + iS + tP`. The five vertices of `Pⱼ` are
 

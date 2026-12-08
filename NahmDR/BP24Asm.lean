@@ -4,7 +4,7 @@ import NahmDR.Asm22
 /-!
 # The boundary pairs: the whole-field norms
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.19: "The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.19: "The
 rational vector `p` has one common reduced projective direction for all those places. Thus the
 supports in Lemma 24.7 bound the entire decomposition of `K` at seven … Both `X` and `X + 1` are
 global units; consequently their rational norms belong to `{1, −1}`."

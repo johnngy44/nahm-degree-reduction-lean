@@ -3,7 +3,7 @@ import NahmDR.BP24Ent
 /-!
 # The boundary pairs: the entry table, and the theorem without the chart hypothesis
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.15–24.19.
 
 * `chart_pt` (Section 24.16, at a place): for the matrix `(a b; b t)` with `‖t‖ < 1`, a pole of

@@ -3,7 +3,7 @@ import NahmDR.M24Defs
 /-!
 # The certificate of Lemma 15.9: the definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.9. For
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.9. For
 integral shifts take `q = 1`, `U = B`, `V = C` in the chart of `M24Defs.lean`. The polynomial
 `M4 = N4/t²` is
 

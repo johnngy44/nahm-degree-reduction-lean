@@ -5,7 +5,7 @@ import NahmDR.Sec161L3
 /-!
 # Lemma 16.1 on the fourth exact locus
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.2. The representative `(0, 0, 0, 1, 1, 0)` of the fourth locus (`a = d = t`, `b = -t`,
 `B = C = 1`, `8 (t - 1) r = t`, curve `XY + X + Y = 0`): the residue point of every
 determinant-unit place lies on the curve (`on_curve0`), the chart is `famL4` with the kept

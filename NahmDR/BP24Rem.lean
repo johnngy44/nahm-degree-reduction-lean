@@ -4,7 +4,7 @@ import NahmDR.BP24Defs
 /-!
 # Truncated computations with an explicit remainder
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.17–24.18. The equations of the boundary pairs vanish to order `2j` in the small quantities,
 so a truncated computation cannot be bounded by the sizes of the terms it drops along the way:
 the dropped intermediate terms are large and only their final combinations cancel. Instead a

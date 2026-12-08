@@ -3,7 +3,7 @@ import NahmDR.UnivDefs
 /-!
 # The universal calculator through order five: definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 3 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 3 and
 Section 22.5. The rows `U0.spole` and `R1.pole` of Table 6 use the fifth coefficient `λ₅`.
 
 The universal calculator of `UnivDefs.lean` is run to order five, with every parameter kept as a

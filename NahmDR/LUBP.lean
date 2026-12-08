@@ -3,7 +3,7 @@ import NahmDR.BP24Fin
 /-!
 # Boundary pairs with local units (row `R3.pole`)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.38–11.39
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.38–11.39
 and 24.15–24.19. Row `R3.pole` reflects to a boundary pair of Section 24 with `a = 0` exactly,
 but it has only two global units, so the norm step of Section 24.19 (`bp_core`) is not
 available; the paper bounds the degree by two there (Section 11.39). This file proves that

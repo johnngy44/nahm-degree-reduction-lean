@@ -4,7 +4,7 @@ import NahmDR.QPolyEval
 /-!
 # Reduction modulo `7ᵏ` and truncated series (Section 14, the single-point test)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The single-point test needs the first coefficients of series along the Nahm curve modulo `49`
 (and products modulo `343`). They are computed by the census in `ZMod (7ᵏ)`; this file transports
 the computation to `O7`.

@@ -3,10 +3,10 @@ import NahmDR.D24Thin
 /-!
 # The bilinear case (bidegree (1,1)): the polynomial lemma over Q[kappa]
 
-The import line above stands for your compiled module of the previous task (D24Thin.lean with its
-prelude); in the project it becomes "import NahmDR.D24Thin". Do not copy lemmas of D24Thin into
-this file; use them (thin_simple_factor, thin_factor_dvd_Q, thin_cubic_trichotomy,
-thin_factor_degrees, thin_jet_first, thin_factor_evals, thin_product_root_sum, ...).
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
+Section 4, the common components of degree `(1, 1)`. This file uses the lemmas of `D24Thin`
+(thin_simple_factor, thin_factor_dvd_Q, thin_cubic_trichotomy, thin_factor_degrees,
+thin_jet_first, thin_factor_evals, thin_product_root_sum, ...).
 
 Notation as in D24Thin: Q = cub c0 c1 c2 c3, Q' = cub1, Q'' = cub2, beta = b.
 G has bidegree (1,1): g0 = kappa G0 + G1 has degree at most 2, g1 = G1.
@@ -30,6 +30,9 @@ of g0 that does not divide Q' divides p, and q^2 does not divide g0.
         n0(k) = 0, and h6 at k reads 0 = -(21/640) beta^3 k p(k)^4 Q''(k)^2.
     (d) k ≠ l and X - k does not divide g0: g0 = gamma (X - l)^2 and X - l does not divide Q',
         contradicting thin_simple_factor.
+
+The proofs were written and compiled by ChatGPT (Lean 4.24.0, Mathlib `f897ebcf`) from the
+statements.
 -/
 
 noncomputable section

@@ -5,7 +5,7 @@ import NahmDR.UCapFacts
 /-!
 # Lemma 22.3: the determinant-unit contribution is at most one
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 22.4-22.5:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 22.4-22.5:
 
 > Lemma 22.3. For a regular matrix with a shift pole and the first five coefficient conditions,
 > the total determinant-unit contribution to `[K : ℚ]` is at most one.

@@ -3,7 +3,7 @@ import NahmDR.D24ZeroData
 /-!
 # The decoupled case `b = 0` for a component of any degree: data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. In the coordinates `S = X + a`, `T = Y + d` and at `b = 0`:
 
 * `zeroFr11_ok`, `zeroFr21_ok`, `zeroFr12_ok`: the coefficients of `S T`, `S² T`, `S T²` of `f_r`

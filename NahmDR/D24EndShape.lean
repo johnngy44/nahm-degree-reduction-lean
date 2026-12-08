@@ -3,6 +3,9 @@ import NahmDR.D24Endpoint
 /-!
 # The endpoint family of the bilinear case: the pencil
 
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
+Section 4, the common components of degree `(1, 1)`.
+
 Mathlib-only statements about polynomials in Q[kappa][mu] (outer variable mu, inner variable
 kappa), with hom2 from NahmDR.D24Endpoint.
 
@@ -15,6 +18,9 @@ alpha + beta' = gamma b, beta = gamma b^2, and
 for u = b^2 - T (b kappa + 1), v = b^2 kappa. Here beta' is not 0 (otherwise c1 = 0, against the
 degree 1 in mu), so T = gamma b^3 / beta' works, and T is not 0. If T = b^2 then alpha = 0 and
 PG = gamma b kappa (b + mu) is a product of two nonunits, against irreducibility.
+
+The proofs were written and compiled by ChatGPT (Lean 4.24.0, Mathlib `f897ebcf`) from the
+statements.
 -/
 
 noncomputable section

@@ -3,7 +3,7 @@ import NahmDR.Frob24a
 /-!
 # The local Frobenius restriction, part 2: Lemma 24.3
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.5,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.5,
 Lemma 24.3: "Under the local Nahm hypotheses and `42 ∤ e`, suppose `v(σ) = k`. Write
 `H = x̄/ȳ` and `(α, β, γ) = (āₖ, b̄ₖ, d̄ₖ)`. Then `γH⁸ − β(H⁷ + H) + α = 0`."
 

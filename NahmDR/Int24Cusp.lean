@@ -4,7 +4,7 @@ import NahmDR.Int24Data
 /-!
 # The cusp equation at a deep place for integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.6.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.6.
 For the matrix `(tp, 1 + tq; 1 + tq, tg)` with `7`-integral `p, q, g, B, C`, `0 < ‖t‖ < 1`, a unit
 `X` and `Ψ₂ = 0`: at a deep place, `0 < ‖D‖ < ‖t‖`, the cubic `q = h³ Y₀(1 + Y₀) - b³ X(1 + X)`
 is smaller than `t` (`second_eq`), because

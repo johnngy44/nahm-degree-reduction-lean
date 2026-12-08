@@ -3,7 +3,7 @@ import NahmDR.Div14Data
 /-!
 # The divided form of `Ψ₃`: the chunks of the universal `Ψ₃`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The universal `Ψ₃` (`BP.psiLit 3`, 2197 terms) is substituted into the seven variables
 `a, b, d, B, C, X, Y` (`Div14.Lsub`) in seven chunks, which are checked in parallel
 (`Div14bC0`, …, `Div14bC6`). The chunk of a universal monomial is decided by its exponents of the

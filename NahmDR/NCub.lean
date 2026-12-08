@@ -4,7 +4,7 @@ import NahmDR.Mod9
 /-!
 # The two cubic fibres of row `E1b.n.int` (Lemma 12.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 12.1,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 12.1,
 Lemma 12.4 at the fibres `(1, 0, 3; 1, 3; 6)` and `(1, 0, 5; 1, 1; 6)`. The stripped elimination
 has the single leaf `(X² − X + 1, G)` (`NInt.cubA`, `NInt.cubB`), so a residue point has
 `X = 3` or `X = 5` (`roots161`) and `Y` a root of the cubic `G(X, Y)`. At `X = 3`, `X = 5` the

@@ -5,7 +5,7 @@ import NahmDR.D24Endpoint
 /-!
 # The component of degree `(2, 2)`: the endpoint family
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. In the family `a = 1`, `d = 1 + b²` with `b ∉ {0, 1, -1}` no irreducible polynomial of
 degree `2` in `X` and in `Y` divides both `f_r` and `Ψ₂` (`core22_endpoint`): the identities along
 the determinant conic (`conic_fr`, `conic_sigma2`) and the restriction of `f_r` to the pencil of

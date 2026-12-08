@@ -3,7 +3,7 @@ import NahmDR.Ent24RedData
 /-!
 # The entry table for a shift pole: the linear elimination, data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3,
 step 2 ("eliminate `δ`"). The reduced form `R′₂` is linear in `A₁ = a`, `A₂ = b − 1`, `A₃ = d`,
 `S = A₄`. With `U = τB` and
 

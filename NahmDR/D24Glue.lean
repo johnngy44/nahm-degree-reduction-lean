@@ -3,7 +3,7 @@ import NahmDR.D24Chart
 /-!
 # The chart: bijectivity, degrees, irreducibility, coprime coefficients
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the common components of low degree. The chart `chi a b d : ℚ[X, Y] → ℚ[κ][μ]` is the
 substitution `X = -a - b κ`, `Y = -d - b μ`; for `b ≠ 0` it is an isomorphism with inverse
 `κ = -(X + a) / b`, `μ = -(Y + d) / b`.

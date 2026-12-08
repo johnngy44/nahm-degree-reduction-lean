@@ -5,7 +5,7 @@ import NahmDR.D24BilEnd
 /-!
 # The endpoint family of the component of degree `(1, 1)`: the two resultants
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. With `Fⱼ = bʲ + K` and `T = b² + K` put
 
 `P₁ = 12 T² L² - 12 T F₃ L - 3 T F₄ + 5 F₃²`,

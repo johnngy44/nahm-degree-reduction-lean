@@ -7,7 +7,7 @@ import NahmDR.Norm22Fam
 /-!
 # The mixed chart at a place: the three computed families
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 The statements of `Mix23.lean` for the families `S₁`, `P₁`, `P₂` of `Mix23Defs.lean`, in the
 variables of the place: `θ = 1/B`, `v = θ C`, `ρ = θ² r` with `λ₁ = r`, and the chart
 coordinates

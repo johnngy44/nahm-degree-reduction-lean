@@ -4,7 +4,7 @@ import NahmDR.Cen22Defs
 /-!
 # The entry table for a shift pole: the pairs of directions, definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 The matrix is `(tp, 1 + tq; 1 + tq, tg)` and `(p, q, g) ≡ (α, β, γ)` modulo `7`, one of the
 `57` normalized directions; the shift has a pole, `τ = 1/C` and `τB ≡ u ∈ 𝔽₇`. A *pair* is
 `(α, β, γ; u)`: there are `57 · 7 = 399` of them (the eighth shift direction is the swap

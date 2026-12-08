@@ -4,7 +4,7 @@ import NahmDR.Per24
 /-!
 # The boundary pairs: no deep place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.6
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.6
 ("Deep-entry conclusion") and the first sentence of Section 24.16: "The deep-entry argument
 above excludes a deep place for the three boundary matrix directions."
 

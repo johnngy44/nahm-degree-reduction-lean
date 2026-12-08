@@ -3,7 +3,7 @@ import NahmDR.Soft24Defs
 /-!
 # Section 24.6: the polynomials `Pⱼ` at a deep point that is not soft
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.6:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.6:
 "For `v(Z) = 0`, the following support calculation gives the same conclusion. Set
 `m = v(D) = k + μ`, with `μ > 0`. The projected supports of `Pⱼ = (7^κ)^{j+1} b^{j+1} h^{3j} Ψⱼ`,
 `j = 2, 3`, lie above the segment `(2j, 0, j + 1) −− (2j, j + 1, 0)` in the weights `(k, μ, κ)`."

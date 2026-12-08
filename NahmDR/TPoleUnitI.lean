@@ -16,7 +16,7 @@ import NahmDR.TPoleGamC6
 /-!
 # The unit places of the τ-pole rows with integral `J, K_sh, R` (Section 11.24 (U), Theorem 11.16)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.24 to
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.24 to
 11.26. In the inverse chart of the canonical matrix `(1, -h; -h, τ)` with `v₇(h) > 0 > v₇(τ)`
 the matrix is `(1 + h² d, h d; h d, d)` with `d = 1/(τ - h²)` small, so its residue is
 `(1, 0, 0)`; the shifts are `J, K_sh` and the scalar is `R`, all `7`-integral here.

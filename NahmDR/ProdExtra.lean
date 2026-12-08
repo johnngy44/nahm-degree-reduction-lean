@@ -3,7 +3,7 @@ import NahmDR.FlatExtra
 /-!
 # Lemma `canx:up:lem:extra` for the product curve
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:up:lem:extra` (2), for the matrix `(1, -h; -h, τ)` with `h = M/N`, `τ = n/d`, `7 ∣ M`,
 `7 ∣ d - n`. The product curve `XY = 1` is `x + y = 1`.
 

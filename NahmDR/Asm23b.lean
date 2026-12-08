@@ -5,7 +5,7 @@ import NahmDR.Cap23
 /-!
 # Section 23.9: the count for `b ≢ 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 23.9 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 23.9 and
 Theorem 23.1 for the residue rows of `M23` with `b` a unit.
 
 A place with a small determinant is a fold (`q_A(h)` a unit: Lemma 23.6 gives `b̄Ū = h̄V̄`, so

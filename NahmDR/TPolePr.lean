@@ -3,7 +3,7 @@ import NahmDR.TPoleGauss
 /-!
 # Principal valuations of the τ-pole chart and the integral regime (Section 11.24)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. The
 three principal terms of the first-coefficient equation (11.4) on the disc `v(1-y) ≥ ρ = 7/24`
 carry the valuations
 

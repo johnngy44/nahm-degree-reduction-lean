@@ -4,7 +4,7 @@ import NahmDR.Shift11
 /-!
 # Lemma 11.11: at most two nonunit embeddings (the analytic core)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.15,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.15,
 Lemma 11.11 (`v₇(h) > 0`, `τ ∈ ℤ₇`).
 
 **Statement proved here (`nonunit_card_le_two`).** Let `h, τ ∈ ℤ₇` with `0 < ‖h‖ < 1`,

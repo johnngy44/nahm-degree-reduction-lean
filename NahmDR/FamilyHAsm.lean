@@ -5,7 +5,7 @@ import NahmDR.FamilyHPole
 /-!
 # Family H: the charts
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868). Matrix `(1, -1; -1, τ)`, `τ > 1`, rational shifts `B, C`, `λ₁ = r` rational,
 `λ₂ = λ₃ = 0`. By `FamilyOne.famH_finrank_le_six`, `[K : ℚ] ≤ 6`; this file excludes the degrees
 `5` and `6`, except on the two orbit classes, whose treatment (the analogue of Proposition 6.1)

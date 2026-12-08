@@ -3,7 +3,7 @@ import NahmDR.BP24Ent
 /-!
 # The entry table for a shift pole at the central matrix: the row `v(D) = 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3,
 step 3. At the matrix residue `A₀ = (0 1; 1 0)` (`‖a‖, ‖b − 1‖, ‖d‖ < 1`) with a pole of the
 rational shift `(B, C)`, a point with `X`, `1 + X`, `Y`, `1 + Y` units, `λ₁ = r ∈ ℚ` and
 `λ₂ = λ₃ = 0` has `‖D‖ < 1` (`unit_row`). There is no hypothesis on the direction of the matrix

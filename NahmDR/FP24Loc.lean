@@ -9,7 +9,7 @@ import NahmDR.FP24Data3
 /-!
 # The five flat pairs: the local approximation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.13–24.14. At a place of a flat pair (`Place`), each normalized equation
 
   `Eⱼ₋₁ = τ^{j+1} X^{3j} Ψⱼ / t^{2j}` (minus `R X³ δ³` for `j = 1`)

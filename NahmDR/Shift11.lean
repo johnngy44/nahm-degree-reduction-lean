@@ -3,7 +3,7 @@ import NahmDR.LamOne
 /-!
 # The first coefficient on the nonunit chart (Section 11.15, identity (11.6))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.15,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.15,
 proof of Lemma 11.11. On the canonical chart `A = (1, -h; -h, τ)` with the principal branch
 
   `1 + X = h v U`,  `Y = (1 - v)/v`,  `L = 1 + (τ - 1) v`,  `D₀ = U L - h`,  `D = h D₀`,

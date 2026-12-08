@@ -5,7 +5,7 @@ import NahmDR.Sec161L1
 /-!
 # Lemma 16.1 on the second exact locus
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.2. The three representatives `(0, 1, t₀, 2, C₀, r₀)` of the second locus (`a = 0`, `b = 1`,
 `d = t`, `B = 2`, `C = t - 1/2`, `24 t r = t + 12 (t - 1/2)²`, curve `XY = 1`), with
 `t₀ = 1, 2, 3`: the chart `famL2` with the kept parameter `d` and the five normal coordinates

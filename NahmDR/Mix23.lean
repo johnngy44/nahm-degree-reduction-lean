@@ -8,7 +8,7 @@ import NahmDR.Iface22
 /-!
 # The mixed chart of Section 23.8: from the checks to the places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 This file turns the checks of `Mix23Defs.lean` into statements at a place, for a family given by
 polynomials of the chart (`Norm22.FamData`), in the layout of `Mix23Defs.lean`: `u = x₃₁`,
 `Ω = x₃₂`, `e₁ = x₃₃`, `e₂ = x₃₄`, `θ = x₃₅`, `e₃ = x₂₉`. The point of the chart is the point

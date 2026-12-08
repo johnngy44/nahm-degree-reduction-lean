@@ -3,7 +3,7 @@ import NahmDR.Ent24PairDefs
 /-!
 # The isolated points of the entry table: `S₀` is a unit
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3. At
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3. At
 each of the `108` pairs with a point `(x₀, T₀, S₀)` (`Ent24PairDefs.pairOut`, outcome `2`), the
 residue `S₀` is not divisible by `7` (`sUnitChk_ok`, `native_decide`). So `S = (XY − 1)/D` is a
 unit at a place over the point, and the place is at equal depth: `‖XY − 1‖ = ‖D‖ = ‖t‖`.

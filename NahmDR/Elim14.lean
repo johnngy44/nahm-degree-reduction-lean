@@ -3,7 +3,7 @@ import NahmDR.BPoly
 /-!
 # Elimination of `Y` over `𝔽₇` with case splits (the determinant-unit census)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13.
 A fibre of the census is a system `F₁ = F₂ = F₃ = 0` in `𝔽₇[X, Y]` together with the units
 `X, 1 + X, Y, 1 + Y, D`. At a point `z = (x, y)` of a field `K` (with `φ : 𝔽₇ → K`) where the
 `Fᵢ` vanish and the units do not, `solve` produces a list of *leaves* `(m, G)` (`m ∈ 𝔽₇[X]`,

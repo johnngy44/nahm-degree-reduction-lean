@@ -11,7 +11,7 @@ import NahmDR.Thm221
 /-!
 # Regular residues, integral shifts, integral scalar (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14,
 Proposition 14.7 and Proposition 14.13. For a regular matrix residue, integral shifts `B, C`
 and an integral scalar `r = λ₁`, no embedding has a small determinant: at such an embedding
 `h = a + X` lies in the disc of a centre of the census (`Loc14.locate`), the disc gives

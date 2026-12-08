@@ -3,7 +3,7 @@ import NahmDR.D24Roots
 /-!
 # Components of degree `(2, 1)`, `(1, 2)`, `(w, 0)`: polynomial lemmas over `ℚ[κ]`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the common components of low degree. Notation: `Q = cub c0 c1 c2 c3`, `Q' = cub1`,
 `Q'' = cub2`, `β = b`; `g₀, g₁`, `ℓ₀, ℓ₁`, `m₀` are the conic coefficients `con0`, `con1` of the
 factors in `f_r = G L` and `σ₂ = G M`.
@@ -69,7 +69,7 @@ lemma prim_reflect_coprime {A B q : ℚ[X]} (h : IsCoprime A B)
   exact hqx (hq.associated_of_dvd irreducible_X (hq.prime.dvd_of_dvd_pow hh))
 
 /-- Primitivity, layout h = 1 (bidegree (2,1)): G = G0 + G1 mu with coprime coefficients,
-g0 = kappa G0 + G1, g1 = G1 (your (22), (23), (27)). -/
+g0 = kappa G0 + G1, g1 = G1. -/
 theorem prim_layout1 {G0 G1 : ℚ[X]} (h : IsCoprime G0 G1) :
     (∀ q : ℚ[X], Irreducible q → ¬ Associated q X → q ^ 2 ∣ X * G0 + G1 → ¬ q ∣ G1) ∧
       (X ^ 2 ∣ X * G0 + G1 → ¬ X ^ 2 ∣ G1) := by
@@ -155,7 +155,7 @@ lemma prim_layout2_coefficients {a0 a1 a2 b0 b1 b2 : ℚ}
     simp only [ha, hb, map_zero, zero_mul, add_zero]
 
 /-- Primitivity, layout h = 2 (bidegree (1,2)): P = G0 + G1 mu + G2 mu^2 with G_j = alpha_j kappa
-+ beta_j, G2 ≠ 0, and A = sum alpha_j mu^j coprime to B = sum beta_j mu^j (your (24)-(27)). -/
++ beta_j, G2 ≠ 0, and A = sum alpha_j mu^j coprime to B = sum beta_j mu^j. -/
 theorem prim_layout2 {P : ℚ[X][X]} (hP : P.natDegree ≤ 2) (hc : ∀ j, (P.coeff j).natDegree ≤ 1)
     (h2 : P.coeff 2 ≠ 0)
     (hcop : IsCoprime
@@ -673,7 +673,7 @@ lemma thin_repeated_contradiction
     exact capacity (X - C l) (irreducible_X_sub_C l) hqg hqQ1 hqg2
 
 /-- The thin case: the three product identities, the degree bounds and primitivity force a
-repeated rational root k of the cubic with p(k) = 0 (your Sections 7 and 8; k = 0 is included
+repeated rational root k of the cubic with p(k) = 0 (k = 0 is included
 because p(0) = Q(0)). Here hp0 and hJ0 encode that kappa divides p and J0 when it divides Q. -/
 theorem thin_master {g0 g1 l0 l1 m0 p e J0 U1 U2 : ℚ[X]} {c0 c1 c2 c3 β : ℚ}
     (hg0 : g0.natDegree ≤ 3) (hl0 : l0.natDegree ≤ 3)
@@ -764,8 +764,8 @@ private lemma axis_scalar_eq_zero_of_product {g p : ℚ[X]} (hg : Irreducible g)
 
 /-- The axis case (bidegrees (w,0)): g irreducible of degree at most 2 dividing the conic
 coefficients of f_r, sigma_2 and sigma_3, not dividing kappa or p. Then the cubic vanishes
-identically (your Section 3). sigma3 is the right side of your certificate (9), with arbitrary
-cofactors A3, B3. -/
+identically. In d3 the conic value of order 0 of sigma_3 is written modulo the cubic and its
+derivative, with arbitrary cofactors A3, B3. -/
 theorem axis_master {g p J0 V1 V2 V3 A3 B3 : ℚ[X]} {c0 c1 c2 c3 β : ℚ}
     (hg : Irreducible g) (hgd : g.natDegree ≤ 2) (hβ : β ≠ 0)
     (hgX : ¬ g ∣ X) (hgp : ¬ g ∣ p)

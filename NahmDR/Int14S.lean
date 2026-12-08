@@ -3,7 +3,7 @@ import NahmDR.Int14
 /-!
 # Proposition 14.7 at any census matrix (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14,
 Proposition 14.7. `Int14.no_small_int` for an arbitrary census matrix `M` (not only a regular
 residue): if the jet census holds at every centre of `M` (`hcen`) and the location census
 `Loc14.locOK M` holds, then for an integral scalar no embedding has a small determinant. The

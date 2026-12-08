@@ -3,7 +3,7 @@ import NahmDR.FamilyHQ
 /-!
 # Family H: `Q₂(X) = Q₃(X) = 0` at the Nahm point
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868). From the identities of `FamilyHQ.lean`,
 
   `(1 - X)^{3j} Ψⱼ(X, Y) = facⱼ · Qⱼ(X) + ((1 - X) Y - X) · Wⱼ(X, Y)`,

@@ -4,7 +4,7 @@ import NahmDR.Asm22
 /-!
 # Canonical shift poles: simple admissible roots (Section 11.17)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.17.
 For the canonical matrix `(1, b; b, d)` (`b = -h`, `d = τ`) the cubic of the determinant chart is
 
   `q(H) = d(d - 1)H³ - b²(b + 2d - 1)H² + b³(1 + b)H`   (`Cubic22.qcub 1 b d H`).

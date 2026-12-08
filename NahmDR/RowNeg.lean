@@ -3,7 +3,7 @@ import NahmDR.Recip
 /-!
 # Row `E1b.neg->n.pole`: `v₇(h) < 0`, after the reciprocity a shift pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 2.2 (i),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 2.2 (i),
 Table 6, row "reciprocity, then Section 11" with a shift pole: `[K : ℚ] ≤ 2`.
 
 The canonical datum has `h = M/N` with `7 ∤ M` and `N = 7ˢ N₀`, `s ≥ 1`, and `τ = n/d` with

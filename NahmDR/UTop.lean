@@ -4,7 +4,7 @@ import NahmDR.UPlace
 /-!
 # The residue equations at a determinant-unit place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section "The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section "The
 determinant-unit part", the residue census, in the case `v₇(h) > 0`, `τ ∈ ℤ₇`.
 
 **Top forms (`upoint_top`).** At a point with `X, Y, τ` integral and `‖h‖ < 1` and shifts of norm

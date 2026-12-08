@@ -3,7 +3,7 @@ import NahmDR.Chart2
 /-!
 # Theorem 11.14: nonunit points lie in the small disc
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.14.
 
 At a nonunit place put `h = M/N` with `M = 7ˢ M₀`, `s ≥ 1`, `7 ∤ M₀ N`. Let `v` be a point of
 the nonunit disc, `‖v‖ = 7^{-w}` with `w > 0`, carrying a solution `X` of the first coefficient

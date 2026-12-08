@@ -4,7 +4,7 @@ import NahmDR.Val14
 /-!
 # The jet census at one configuration: from the checks to statements (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 Generic in the residue ring `S` and the hom `ψ : S → Rk 1`. Given the residue relations
 (`Res14.Rg`) between the eighteen census values `J : JV S` and the jets `JC : Val14.Jets` at an
 exact centre `H`:

@@ -3,7 +3,7 @@ import NahmDR.Div14
 /-!
 # Rank-one edges: data and compiled checks (Lemmas 4.21 and 4.22)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. Polynomials in the slots `20, 21, 22, 23` (`A, β, ρ, Z`), `24` (a homogenizing variable
 `δ`), `25, …, 28` (`l₀, …, l₃`), `10, 11, 12` (`A', β', ρ'`) and `29` (`r`); the slots
 `30, …, 36` are `a, b, d, B, C, X, Y`, as in `Div14`. A term of a string is `i^e.i^e…:p/q`.
@@ -11,11 +11,11 @@ Section 4. Polynomials in the slots `20, 21, 22, 23` (`A, β, ρ, Z`), `24` (a h
 * `N2q`: the rank-one numerator `N₂(A, β; Z)`; `Hq = N₁(A, β; Z) - ρ (A + Z)³`; their
   homogenizations `N2hq = δ⁶ N₂(A'/δ, β'/δ; Z)` and `Hhq = δ⁴ N₁(A'/δ, β'/δ; Z) - ρ' (A' + δZ)³`
   (`homN2_ok`, `homH_ok`).
-* The edges of `f_r = R₁ - r D³` and `Ψ₂` (the edge formulas before Lemma 4.21 and
-  Proposition 4.10): `[Y³] f_r = H(a, B, r - 1/24; X)`, `d f_r(X, 0) = Hhq(Δ, dB - bC, dr - C²/2,
+* The edges of `f_r = R₁ - r D³` and `Ψ₂` (the edge formulas before Lemma 4.12 and
+  Proposition 4.4): `[Y³] f_r = H(a, B, r - 1/24; X)`, `d f_r(X, 0) = Hhq(Δ, dB - bC, dr - C²/2,
   d; X)`, `[Y⁶] Ψ₂ = N₂(a, B; X)`, `Ψ₂(X, 0) = N2hq(Δ, dB - bC, d; X)`, and the same along `X = ∞`
   and `X = 0` with `(a, B, X)` and `(d, C, Y)` exchanged (`frEdges_ok`, `S2edges_ok`).
-* Lemma 4.21: with `L = l₀ + l₁ Z + l₂ Z²` (for `ρ = 1/24`, `L` of degree `3`), explicit
+* Lemma 4.12: with `L = l₀ + l₁ Z + l₂ Z²` (for `ρ = 1/24`, `L` of degree `3`), explicit
   combinations of the coefficients of `N₂ - H L` equal `(A (A - 1))ᵏ P₄` and `(A (A - 1))ᵏ P₅`
   (`certG4_ok`, …), and `s P₄ + t P₅ = U(A)` with an integer polynomial `U` of degree `20`
   (`bezG_ok`, `bezQ_ok`) whose homogenization has no nontrivial zero modulo `5` (`genU_mod5`, …).
@@ -310,7 +310,7 @@ theorem Hq_deg : maxExp 23 Hq ≤ 3 := by native_decide
 
 theorem N2q_deg : maxExp 23 N2q ≤ 5 := by native_decide
 
-/-- Lemma 4.21: the certificates. -/
+/-- Lemma 4.12: the certificates. -/
 theorem certG4_ok : certOK genM4 eqG 12 genP4 = true := by native_decide
 theorem certG5_ok : certOK genM5 eqG 11 genP5 = true := by native_decide
 theorem certQ4_ok : certOK quadM4 eqQ 8 quadP4 = true := by native_decide

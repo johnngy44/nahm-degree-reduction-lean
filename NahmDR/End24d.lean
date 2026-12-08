@@ -4,7 +4,7 @@ import NahmDR.M24Int
 /-!
 # The endpoint gap for integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.9. In the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.9. In the
 situation of `End24.Deep` with `7`-integral rational shifts `B, C` and a rational first
 coefficient `λ₁ = r`: if `0 < v(w) < 1/2` for `w = x/(1 - x) - z`, then `v(w) = 1/(12·7^h)`
 (`End24.depth`), the polynomial `M4` has the unique lowest packet `36 z³ (1 + z)² w²`

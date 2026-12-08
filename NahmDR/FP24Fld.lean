@@ -7,7 +7,7 @@ import NahmDR.BP24Fin
 /-!
 # The five flat pairs: at most one place outside the deep row
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 24.5 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 24.5 and
 Section 24.20, for a number field. The matrix is `(tp, 1 + tq; 1 + tq, tg)` with
 `‖t‖ = 7^{-(k+1)}` and `(p, q, g) ≡ (α, β, γ)` one of the five rank-one directions; the shift has
 a pole (`τ = 1/C` small) and `B/C ≡ c ≡ q/g` modulo `7` (the flat pair `z̄ = c`). Put

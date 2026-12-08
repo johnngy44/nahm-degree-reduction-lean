@@ -7,7 +7,7 @@ import NahmDR.Cen22Defs
 /-!
 # The determinant-unit census: the fibres (Proposition 14.13)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13.
 At a determinant-unit point with `Ψ₁ = rD³`, `Ψ₂ = Ψ₃ = 0` the divided forms give
 
   `F₁ = R - rD³`,  `F₂ = J₂ + rD²A_G + 36/5 r²D⁴`,

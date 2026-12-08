@@ -6,7 +6,7 @@ import NahmDR.Rep2Sem
 /-!
 # Row E1b.u.int: canonical integral shifts (Theorem 11.3(i))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.3(i):
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.3(i):
 for the canonical matrix `(1, b; b, d)` (`b = -h`, `d = τ`) with `b ≢ 0`, `(b, d) ≢ (-1, 1)` at
 `7`, integral shifts `B, C` and any rational scalar `r = λ₁`, with the four letters local units
 and `X`, `y` global units (Proposition 11.1), `[K : ℚ] ≤ 4`. The 41 residues split as follows

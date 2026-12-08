@@ -4,7 +4,7 @@ import NahmDR.D24ZeroGenData
 /-!
 # The endpoint family of the component of degree `(1, 1)`: data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. In the family `a = 1`, `d = 1 + b²` a common component of degree `(1, 1)` is a member
 `D = T X` of the pencil of `NahmDR.D24EndData` (`T` in the slot `28`, `r` in the slot `29`).
 

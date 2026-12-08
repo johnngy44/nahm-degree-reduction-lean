@@ -6,7 +6,7 @@ import NahmDR.Asm23c
 /-!
 # Row U1.bzero.int: the centre and the semantics of the census (Section 12)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 12.1 and the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 12.1 and the
 census of the zero-coupling residues.
 
 * `small_det_centre` (Lemma 12.1, location): for `b ≡ 0` and integral shifts, a place with a small

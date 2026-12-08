@@ -4,7 +4,7 @@ import NahmDR.Ent24PairData
 /-!
 # The entry table for a shift pole: the pairs of directions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3:
 the rows `0 < v(D) ≤ v(t)` of the entry table, for each pair of directions. The matrix is
 `(tp, 1 + tq; 1 + tq, tg)` with `(p, q, g) ≡ (α, β, γ)`, one of the `57` normalized directions
 (`dirs57`), and the shift has a pole with `τ = 1/C`, `τB ≡ u ∈ 𝔽₇`. Let `Ψ₂ = Ψ₃ = Ψ₄ = 0` at

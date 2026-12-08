@@ -3,7 +3,7 @@ import NahmDR.TCount
 /-!
 # The integral determinant boundary has length at most two: `n_T ≤ 2`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:close:lem:det` (`v₇(h) > 0`, `τ ∈ ℤ₇`): the total local degree of the places above `7` at
 which the four letters `x, 1 - x, y, 1 - y` are units and `D` is not is at most two.
 

@@ -3,7 +3,7 @@ import NahmDR.Asm22
 /-!
 # Theorem 22.1: regular matrices with a shift pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22:
 
 > Theorem 22.1 (Regular shift-pole bound). Assume `a, b, d ∈ ℤ₇`, `bE(A) ∈ ℤ₇ˣ`, and rational
 > linear shifts `B, C` satisfy `k = -min{v₇(B), v₇(C)} > 0`. Suppose `λ₁ = r ∈ ℚ`,

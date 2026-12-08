@@ -6,7 +6,7 @@ import NahmDR.ReflectJ
 /-!
 # Lemma 23.8: two places of a curve fibre
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 For each of the three families of curve fibres of the leading census (sum, product, dual sum)
 and any two determinant-unit places with the same rational datum, the residues of `X` and `Y`
 agree, unless the first place lies exactly on the curve of an exact finite family:

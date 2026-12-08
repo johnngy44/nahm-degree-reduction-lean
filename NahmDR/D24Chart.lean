@@ -4,7 +4,7 @@ import NahmDR.D24ConicData
 /-!
 # The determinant conic: the chart
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, the case of a component of degree `(2, 2)`.
 
 The chart `chi a b d : ℚ[X, Y] → ℚ[κ][μ]`, `X ↦ -a - b κ`, `Y ↦ -d - b μ`, the bridge to the

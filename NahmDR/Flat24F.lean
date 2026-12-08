@@ -3,7 +3,7 @@ import NahmDR.Flat24P
 /-!
 # The flat fibres: the first-order system at a conic place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.14 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.14 and
 Proposition 15.16. Fix a flat fibre (family `f`, residue `c̄`), its exact locus `p*`
 (`aS, bS, lBs, lCs, lR`, with the `t` and, for families `1, 3`, the `C` of the datum) and a
 datum `p = p* + w η` (`w ≠ 0` small, `η` integral with residues `e ≠ 0`). At a conic place with

@@ -4,7 +4,7 @@ import NahmDR.Uch24Lit
 /-!
 # The determinant-unit chart of the integral zero-cubic rows: the definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 17 and 20.2.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 17 and 20.2.
 For the matrix `(a, b; b, d)` with `a`, `β = b − 1`, `d` small and a unit `h = a + X`, the
 determinant `D = hessDet` may be a unit. Splitting `h^{3j} Ψⱼ = chartN j` by the degree `m` in
 `D, U, V` (`Cusp24Defs.grpD`), the part of degree `m` is `D^m q^{e_m} K̃ⱼₘ` with

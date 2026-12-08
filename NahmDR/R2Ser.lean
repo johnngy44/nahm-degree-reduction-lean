@@ -5,7 +5,7 @@ import NahmDR.Coefficients
 /-!
 # Row R2 (Section 23): the cyclotomic branch series
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23
 (Lemma 23.3 and Theorem 23.4), in the coordinate `u = x/ξ - 1` of Lemma 23.3.
 
 Let `ω ∈ ℤ₇` with `ω² + ω + 1 = 0` and `ξ = ω/(1 + ω)`, a sixth root of unity with

@@ -3,7 +3,7 @@ import NahmDR.BP24Lit
 /-!
 # The boundary pairs: the checks of the computations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.17–24.18. One compiled run (`native_decide`, about eighty minutes; `BP24Probe` has the
 timings) checks:
 

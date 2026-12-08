@@ -50,7 +50,7 @@ import NahmDR.FP24Lin
 /-!
 # The five flat pairs: the points of a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.13–24.14. This is `BP24Pt.lean` for the family `ℓ = τB = u + z` (`z = 1, …, 5`): a place of a
 flat pair has `X` and `X − ℓ` units (the second because the point is not soft), `t, u, τ` of
 size at most `μ < 1`, and `Q, εa, εb, εR` and `τ` of size at most `s ≤ μ`. Its three points are

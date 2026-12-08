@@ -3,7 +3,7 @@ import NahmDR.D24Cases
 /-!
 # Lemma 4.23 for `j = 3`: the cofactors, and one compiled check
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, Lemma 4.23 for `j = 3`:
 
   `Ψ₃ = c₃₃ R₁³ + c₃₂ R₁² D + c₃₁ R₁ D² + c₃₀ D³`,   `c₃₃ = 2652/25`,

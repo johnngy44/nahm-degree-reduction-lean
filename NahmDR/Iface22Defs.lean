@@ -3,7 +3,7 @@ import NahmDR.Deep22Defs
 /-!
 # The shallow and interface places: the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2,
 "Shallow and interface places". At a nonsoft place with `0 < v(D) ≤ k` the weighted identities
 `Cⱼ(L, T, W) + Eⱼ` are read through their leading terms: `L³T` in `C₂` and `L⁴W` in `C₃` for
 `v(D) < k` (where `‖L‖ > 1`), and `L²/2` in `C₁` on the interface `v(D) = k` (where `‖L‖ = 1`).

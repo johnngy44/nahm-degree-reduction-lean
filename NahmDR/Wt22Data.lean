@@ -3,7 +3,7 @@ import NahmDR.Wt22Defs
 /-!
 # The weighted forms of Section 22.2: the computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.2. One
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.2. One
 run of compiled code (`native_decide`) computes, for `j = 1, 2, 3, 4`, the universal `Ψⱼ`, its
 chart `h^{3j} Ψⱼ(U/D, V/D)` at a determinant-nonunit place, the normal forms of the chart and of
 `Cⱼ(L, T, W)`, and checks that their difference `Eⱼ` is `7`-integral with only terms of weight at

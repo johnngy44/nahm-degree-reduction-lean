@@ -4,7 +4,7 @@ import NahmDR.Eis14N
 /-!
 # Regular residues, integral shifts, a scalar pole (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14,
 Proposition 14.8 and the end of the proof of row `U0.int`. For a regular matrix residue, integral
 shifts `B, C` and a scalar `r = λ₁` with a pole at `7`, the determinant is small at every
 embedding (`‖r D³‖ = ‖Ψ₁‖ ≤ 1`), so `h = a + X` lies in the disc of a centre of the census

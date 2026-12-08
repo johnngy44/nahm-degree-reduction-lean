@@ -4,7 +4,7 @@ import NahmDR.EntryExc
 /-!
 # Entry (Section 19.3): uniform normalization
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.3. A
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.3. A
 positive definite matrix with four global units is made `7`-integral in one step:
 
 * if `a, b, d` are `7`-integral, nothing is done;

@@ -4,7 +4,7 @@ import NahmDR.FP24Defs
 /-!
 # The five flat pairs: the value of the exact base computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.13. On
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.13. On
 the base family `a = tℓ²`, `b = 1 + tℓ`, `d = t`, `Y = 1/X`, `τB = ℓ`, `τC = 1`, with
 `ℓ = u + z` (`z = 1, …, 5`), the computation `basePF z j` of `FP24Defs.lean` is exact:
 

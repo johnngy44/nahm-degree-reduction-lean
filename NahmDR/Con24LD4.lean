@@ -3,7 +3,7 @@ import NahmDR.Con24L2Defs
 /-!
 # The conic census: the literals of `P₄` and of `H₄`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 15 and 17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 15 and 17.
 The check `chkB 4` of `Con24L2Defs.lean` (the literals `sP4` of `Con24LDefs.chkWith` and `sH4`
 of `Con24L2Defs.chk2With`, with one computation of `H₄`), evaluated by compiled code
 (`native_decide`). This is the longest check: it computes the leading form `H₄` from `Ψ₄`.

@@ -4,7 +4,7 @@ import NahmDR.Deep22
 /-!
 # The certificate of Section 24.9
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.9, at a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.9, at a
 point `(z, w, t, ε, S, U, V, q)` of the unit polydisc of `ℂ₇`. The matrix is
 `a = t(z² + ε)`, `b = 1 + tz`, `d = t`; `X = z + w`, `XY = 1 + tS`, `U = qB`, `V = qC`, and
 `Q = w² + (1 + tX)ε + (X + t(z² + ε))S` is `XD/t`.

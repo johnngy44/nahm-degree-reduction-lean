@@ -3,7 +3,7 @@ import NahmDR.DUZDefs
 /-!
 # The eight fibres with a quadratic unit point (Section 11.24, the norm of `X`)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. At the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. At the
 inverse residue `(1, 0, 0)` the eight fibres `J̄ ∈ {3, 4}`, `K̄ ∈ {0, 1}`, `R̄ ∈ {2, 4}`
 (`TPoleCen.normFib`) are not curve fibres, and the elimination `Elim14.solve` on the stripped
 equations leaves one leaf, with two points: the coordinate `X` is a root of `X² + 5X + 3`

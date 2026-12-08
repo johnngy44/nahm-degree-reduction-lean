@@ -3,7 +3,7 @@ import NahmDR.R2Tay
 /-!
 # Row R2: Theorem 23.4, the local norm–depth comparison
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 23.4, in a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 23.4, in a
 pointwise form, in the coordinate `u = x/ξ - 1`.
 
 Let `(a, b; b, d)` be a matrix of the normalized residue class (`MatData`, with

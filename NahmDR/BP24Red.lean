@@ -3,7 +3,7 @@ import NahmDR.BP24Census
 /-!
 # The boundary pairs: the census at a residue
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18. The
 census of `BP24Census.lean` is a computation with lists of coefficients modulo `7`. Here such a
 list is evaluated in any domain of characteristic `7` (`fev`; the residue ring `k7` is one), the
 list operations are shown to be the ring operations, and the census becomes a statement about

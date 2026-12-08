@@ -3,7 +3,7 @@ import NahmDR.Con24L2Defs
 /-!
 # The conic census: the literals of `P₃` and of `H₃`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 15 and 17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 15 and 17.
 The check `chkB 3` of `Con24L2Defs.lean` (the literals `sP3` of `Con24LDefs.chkWith` and `sH3`
 of `Con24L2Defs.chk2With`, with one computation of `H₃`), evaluated by compiled code
 (`native_decide`).

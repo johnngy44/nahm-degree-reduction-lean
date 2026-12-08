@@ -5,7 +5,7 @@ import NahmDR.Pos24Thm
 /-!
 # Theorem 24.8 and row `R1.int` with local units (rows `R3`)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.29–11.47.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.29–11.47.
 Under the reflection `J` the rows `R3` become the zero-cubic chart of Section 24 with `a = 0`
 exactly, but with only two global units. The proofs of Section 24 and of row `R1.int` use the
 four global units only through the local units at every embedding and the integrality of `x`,

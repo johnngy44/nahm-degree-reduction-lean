@@ -4,7 +4,7 @@ import NahmDR.Con24L2Defs
 /-!
 # The flat fibres: the first-order census
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 15.3
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 15.3
 (Proposition 15.13, Lemma 15.14, Proposition 15.16). The `24` flat fibres of the conic census are,
 after the exchange `x ↔ y` and the normalisation `γ = 1` (`t := d`), the residues of four exact loci
 `p*` (`Γ` the curve `XY = 1`):

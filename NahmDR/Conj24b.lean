@@ -3,7 +3,7 @@ import NahmDR.Conj24
 /-!
 # A second embedding with the same norms
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 `Conj24.two_conj_val` gives, for `w ∈ K` of valuation `1/7` at an embedding `σ₀ : K → ℚ̄₇`, a
 second embedding `σ₁` with `σ₁ w ≠ σ₀ w` and `‖σ₁ w‖ = ‖σ₀ w‖`. For the isolated points the
 second embedding has to be at a place of the same kind: every norm condition at `σ₀` must hold

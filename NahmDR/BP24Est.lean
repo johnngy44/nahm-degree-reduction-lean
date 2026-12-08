@@ -4,7 +4,7 @@ import NahmDR.BP24Data2
 /-!
 # The boundary pairs: the estimates
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18,
 step (M4). The bounds that turn the exact representations of `BP24Val`, `BP24Base` and
 `BP24Lin` into the local approximation.
 

@@ -5,7 +5,7 @@ import NahmDR.D24ZeroAll
 /-!
 # The decoupled case `b = 0` for a component of any degree
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. For `b = 0` and `a, d ≠ 1` no irreducible polynomial of degree at most `2` in `X` and
 in `Y` divides both `f_r` and `σ₂` (`zero_all`). In the coordinates `S = X + a`, `T = Y + d` the
 polynomial `f_r` is `c_d S³ + c_a T³` up to terms of order at least `4`, and `σ₂` is a nonzero

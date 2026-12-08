@@ -3,7 +3,7 @@ import NahmDR.Thm221
 /-!
 # Residues of integral elements are periodic under the Frobenius map
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.5,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.5,
 Lemma 24.3. The paper expands around a lift of the residue `x̄` in the maximal unramified
 subfield. The formal proof (`Frob24b.frob_restriction`) uses the base point `x^{7^f}` instead,
 where `f ≥ 1` is a period of `x̄` under `u ↦ u⁷`. This file provides the period:

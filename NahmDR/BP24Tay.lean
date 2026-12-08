@@ -4,7 +4,7 @@ import NahmDR.BP24Der
 /-!
 # The boundary pairs: the Taylor expansion of the reduced rows
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18, the
 uniqueness of the lift (Lemma 24.7): "Hensel lifting gives at most one point over the unramified
 extension of the residue degree". This file prepares the analytic half of that step.
 

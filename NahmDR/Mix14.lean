@@ -8,7 +8,7 @@ import NahmDR.Mix14F3
 /-!
 # The mixed repeated-centre fibres (Proposition 14.15)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.9,
 Proposition 14.15. On the repeated-root residue `(a, b, d) ≡ (4, 6, 4)` with the shift residues
 `(B, C) ≡ (1, 1), (2, 2), (6, 6)` (the entries `mixEnts`), four places at the rational centre
 (with `Ψ₁ = rD³`, `r` integral, and `Ψ₂ = 0`) and one determinant-unit place over the quadratic

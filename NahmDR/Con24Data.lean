@@ -6,7 +6,7 @@ import NahmDR.Con24D4
 /-!
 # The conic chart of the integral zero-cubic rows: the checks
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. The
 four checks `conOne j` (files `Con24D1` … `Con24D4`, which can be built in parallel) and the
 integrality of `eP`.
 -/

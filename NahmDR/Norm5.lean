@@ -3,7 +3,7 @@ import NahmDR.Norm5Data
 /-!
 # The norm test of the whole-field assembly
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.6.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.6.
 Algebra over a domain `F` that receives `𝔽₇` (the residue ring of the unit disc of `ℂ₇`).
 
 * `vieta`, `four_roots`: a cubic `c₃z³ + c₂z² + c₁z + c₀` with three distinct roots has the

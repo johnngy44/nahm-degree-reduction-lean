@@ -5,7 +5,7 @@ import NahmDR.BP24Deep
 /-!
 # The boundary pairs: the entry table at a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.16:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.16:
 "Every place enters the controlled chart". The matrix is `a = tp`, `b = 1 + tq`, `d = t` with
 `‖t‖ < 1`, the shifts have a pole (`τ = 1/C` small), and the boundary pair `z = 0` (resp.
 `z = −1`, written `z = 1`) means `p ≡ z`, `q ≡ −z`, `τB ≡ −z` modulo the open unit disc. `X`,

@@ -7,7 +7,7 @@ import NahmDR.Asm24
 /-!
 # Integral shifts with `‖tr‖ ≤ 1`: the local count
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. Let
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. Let
 `(x, y)` run over the images in `ℂ₇` of a solution under the embeddings of `K` (`NPt`: units
 `x, 1 − x, y, 1 − y`, the Nahm equations, the denominators of valuations, a Frobenius period,
 `D ≠ 0`, `‖D‖ ≥ ‖t‖` and `λ₁ = r`, `λ₂ = λ₃ = λ₄ = 0`). Every such point is a

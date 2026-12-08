@@ -3,7 +3,7 @@ import NahmDR.BP24Loc
 /-!
 # The boundary pairs: the decomposition for a family of places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18. The
 proof of the local approximation (`Place.local_approx`) writes the error of the first-order
 approximation at a place as the error at its base point plus differences of three remainders
 between the place and its base point. Here the same identity is proved for a family of places

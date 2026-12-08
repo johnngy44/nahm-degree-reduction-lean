@@ -4,7 +4,7 @@ import NahmDR.Mod14
 /-!
 # The rationality test at a point: the contradiction from computed data (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 Setting of `Sem14`: `t` a point of the disc with `‖t‖³ = 1/7`, `σ = ‖t‖`, series `R, D, G` over
 `O7` (the block `Ψ₁`, the Hessian, the series of `Disc14`) with hats `R̂, D̂, Ĝ` agreeing modulo
 `49` below the degrees `6, 5, 6`, `7 ∣ R̂₀, R̂₁, R̂₂`, `7 ∣ D̂₀, D̂₁`, `‖D̂₂‖ = 1`.

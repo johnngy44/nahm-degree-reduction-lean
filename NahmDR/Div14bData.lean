@@ -10,7 +10,7 @@ import NahmDR.Div14bStr
 /-!
 # The divided form of `Ψ₃`: the identity
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The valuation analysis at a centre uses `Ψ₃` in the divided form
 
   `Ψ₃ = 2652/25 Ψ₁³ + D Ψ₁² U_G + D² Ψ₁ V_G + D³ J₃`,   `U_G = 138/5 A_G`,

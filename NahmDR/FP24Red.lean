@@ -4,7 +4,7 @@ import NahmDR.FP24Census
 /-!
 # The five flat pairs: the census at a residue
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14. The census of `FP24Census.lean` (`censusChkF_ok`), read in a domain of characteristic `7`
 (the residue ring of the unit disc), as in `BP24Red.lean` for the boundary pairs.
 

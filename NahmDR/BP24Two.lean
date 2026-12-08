@@ -4,7 +4,7 @@ import NahmDR.BP24Four
 /-!
 # The boundary pairs: two places
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18, the
 uniqueness of the lift (Lemma 24.7). Two places `(X, Q)` and `(X', Q')` with the same
 `t, u, τ, εa, εb, εR` are compared: if `‖X' − X‖ ≤ r̂` and `‖Q' − Q‖ ≤ s r̂`, then the errors of
 the first-order approximation at the two places differ by at most `μ (s r̂)` (`two_point`).

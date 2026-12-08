@@ -4,7 +4,7 @@ import NahmDR.Chart1
 /-!
 # Section 11.22: the second outer chart `α > 2s` is empty
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.22.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.22.
 
 Setting: `‖h‖ = 7^{-s}` with `s ≥ 1`, `‖v‖ = 7^{-w}`, `‖h v U‖ = ‖z‖ = 7^{-u}`, `u − w > 2s`, and
 `u − 2w`, `u − w`, `u`, `u + w`, `w` not integers (Section 11.20, second case of

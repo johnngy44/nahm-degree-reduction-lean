@@ -4,7 +4,7 @@ import NahmDR.Brg14a
 /-!
 # The census at quadratic centres: from the computed checks to statements (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 `Cen14Q.checkQ` computes in `QT = T[θ]`, `θ² = -h₀ - h₁θ`. For a root `θO ∈ O7` of
 `h = x² + h₁x + h₀` (either root) this file turns its checks into statements about series over
 `O7`:

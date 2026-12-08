@@ -8,7 +8,7 @@ import NahmDR.R3
 /-!
 # Row E1b.u.tpole: a pole of `τ` with `v₇(h) = 0` (Section 11.23)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.23: for the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.23: for the
 canonical matrix `(1, -h; -h, τ)` (`b = -h`, `d = τ`) with `h` a seven-unit and a pole of `τ`, the
 inverse matrix `A⁻¹ = (τ, h; h, 1)/(τ - h²)` is integral with residue `diag(1, 0)`. The four
 letters are local units (Proposition 11.1), so the move `I` (`InvI`, `CanT.nahm_I`) gives a datum

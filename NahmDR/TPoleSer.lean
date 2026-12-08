@@ -3,7 +3,7 @@ import NahmDR.TPolePr
 /-!
 # The branch series `U(c·t)` over `ℂ₇` and its powers (Section 11.24, Strassmann setup)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24. To
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24. To
 count the nonunit places by Strassmann we expand the first-coefficient equation (11.4) along the
 rescaled disc `v = c·t`, `‖c‖ = 7^{-7/24}`. The only non-constant factor is the principal branch
 `U(c·t)`, here `USerC` over `ℂ₇`. The power-series coefficients of every power `USerC^u` have norm

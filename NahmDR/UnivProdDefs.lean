@@ -3,7 +3,7 @@ import NahmDR.UnivDefs
 /-!
 # The product chart: definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition
 `canx:up:prop:unitpart`, the curve class `(τ, C/B, r/B²) ≡ (1, -1, 4)` of the product curve
 `XY = 1`.
 

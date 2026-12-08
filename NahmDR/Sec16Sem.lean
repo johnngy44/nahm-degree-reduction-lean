@@ -7,7 +7,7 @@ import NahmDR.Wt22
 /-!
 # Theorem 16.3: from a place to the census of an exact locus
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.2 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.2 and
 16.5. This file turns the computations of `Sec16Defs.lean` into statements at a place, for a
 family `F : Fam16` in the chart of `Norm22Defs.lean`. It follows `Norm22.lean`, with the
 universal polynomial `BP.psiLit j` of `Ψⱼ` and integral shifts `(B, C)` in place of the

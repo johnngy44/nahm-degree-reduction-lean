@@ -4,7 +4,7 @@ import NahmDR.UProd
 /-!
 # The canonical reciprocity for the coefficients `λ₁, …, λ₄`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section
 `canx:reciprocity` and equation `deg:eq:entry-reciprocal`. For a field `F` of characteristic `0`,
 the canonical datum `(1, -h; -h, τ)` with shifts `B, C` at the point `X = x/(1 - x)`,
 `Y = y/(1 - y)` and the transformed datum

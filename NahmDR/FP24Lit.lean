@@ -3,7 +3,7 @@ import NahmDR.BP24Defs
 /-!
 # The five flat pairs: the first-order coefficients modulo `7`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections
 24.13–24.14. For `z̄ = c = 1, …, 5` and the equations `E₀, …, E₃`, the coefficients modulo `7`
 of `Q, εa, εb, εR` (the first-order part) and of `τ` (the base), as polynomials in `X`: pairs
 `(e + 50, coefficient)` (`tools/fp24/fpl.py`, `fpk.py`, `mklit.py`). `FP24Data0`–`FP24Data3`

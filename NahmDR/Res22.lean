@@ -12,8 +12,8 @@ a prime ideal of it, and `k7 = O7 / mO` is a domain of characteristic `7`. The r
 * `res_ne_zero`: `res x ≠ 0 ↔ ‖x‖ = 1`;
 * `φ7 : 𝔽₇ → k7`, injective, with `res n = φ7 n` for natural numbers `n`.
 
-This is used in the whole-field assembly of Section 22.6 of "Classification of symmetric
-rank-two modular Nahm sums" (arXiv:2611.12868), where the residues of `h = a + X` at the places
+This is used in the whole-field assembly of Section 22.6 of "A complete classification of
+modular Nahm sums of rank two" (arXiv:2611.12868), where the residues of `h = a + X` at the places
 over `7` are roots of a cubic over the residue field.
 -/
 

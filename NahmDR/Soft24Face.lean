@@ -4,7 +4,7 @@ import NahmDR.Soft24Approx
 /-!
 # Theorem 24.1: the faces
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.1 and
 24.2. Every boundary record of `Pⱼ` has a coefficient `c Fⁿ h^α (1 + h)^β V^γ` (`bdFull`). Its
 full exponent `(n, l, i, t, α, β, γ)` in `F, D, Z, π, h, 1 + h, V` is a vector `E7 r : V7`.
 

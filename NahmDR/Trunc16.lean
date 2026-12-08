@@ -3,7 +3,7 @@ import NahmDR.Trunc16Defs
 /-!
 # The first-order chain with `T W = 1` cancelled
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16. The
 semantics of `Trunc16Defs.lean`.
 
 * `eval_cancel01`: where `T W = 1` (the variables `0` and `1`), `cancel01` changes no value.

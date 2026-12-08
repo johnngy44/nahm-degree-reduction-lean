@@ -4,7 +4,7 @@ import NahmDR.Graph7
 /-!
 # The 76 uncovered simple residues: centres and census (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14 and
 Appendix B.2. `mats76` lists the 76 uncovered residues of the simple-root stratum (`Graph7`)
 with their admissible centres: the monic factors of `q̄` prime to the coordinate factor
 `h(h - a)(h - a + 1)(b² - dh)(b² + (1 - d)h)`. All of them are rational (60 centres; 16 residues

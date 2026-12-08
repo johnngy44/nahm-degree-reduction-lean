@@ -3,7 +3,7 @@ import NahmDR.Ent24MidData
 /-!
 # The entry table for a shift pole: the soft factor of the leading equations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3.
 
 Modulo `7` and for all directions at once, every quotient `Rⱼ` of `Ent24MidData.lean` is
 divisible by `(X − τB)²`:

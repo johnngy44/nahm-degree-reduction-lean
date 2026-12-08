@@ -5,7 +5,7 @@ import NahmDR.U1S
 /-!
 # Row U1.simple.int (Section 14): a scalar pole, and the row
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14,
 Proposition 14.8 at the 76 uncovered simple residues. For a scalar pole every embedding has a
 small determinant and lies in the disc of a centre of `mats76` (`Pole14.pole_place'`); the
 coverage census `mats76_cov` leaves one open centre at each configuration, rational and (by

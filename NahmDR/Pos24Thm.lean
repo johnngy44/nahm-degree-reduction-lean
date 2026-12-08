@@ -4,7 +4,7 @@ import NahmDR.Int24Thm
 /-!
 # Integral shifts: the row `R1.int`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17 and
 Theorem 15.12. Let `K = ℚ(x, y)` be a number field of degree at most `41`, where `(x, y)` is a
 solution of the Nahm equations of the matrix `(tp, 1 + tq; 1 + tq, tg)` with `X, 1 + X, Y, 1 + Y`
 global units, `D ≠ 0`, `λ₁ = r ∈ ℚ`, `λ₂ = λ₃ = λ₄ = 0` and a real embedding; `t, p, q, g, B, C`

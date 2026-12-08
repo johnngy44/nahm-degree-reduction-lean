@@ -3,7 +3,7 @@ import NahmDR.BP24Data2
 /-!
 # The boundary pairs: the exponent ranges
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.18. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.18. The
 coefficients modulo `7` of `BP24Data` (`laur7`) cover the exponents `−50, …, 49` of `X`. A third
 compiled run (`native_decide`, about twenty minutes, like `BP24Data`) checks that every term of the
 first-order part `linE` and of the base coefficient `K̄` has its exponent in that window, so that

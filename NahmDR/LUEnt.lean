@@ -3,7 +3,7 @@ import NahmDR.Int24Rank
 /-!
 # The deep rows with local units (rows `R3`)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.30–11.37
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.30–11.37
 and 24.6. The rows `R3` reflect to the zero-cubic chart of Section 24 but have only two global
 units. The proofs of Section 24 use the four global units only for the local units
 `‖σ X‖ = ‖σ (1 + X)‖ = ‖σ Y‖ = ‖σ (1 + Y)‖ = 1` at every embedding `σ` into `ℚ̄₇` and for the

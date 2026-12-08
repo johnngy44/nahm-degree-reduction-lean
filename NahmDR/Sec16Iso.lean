@@ -3,7 +3,7 @@ import NahmDR.DU14
 /-!
 # Section 16: the isolated points off the curve
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16. At a
 curve fibre the residue equations `F₁, F₂, F₃` of the determinant-unit census
 (`DU14Defs.lean`) share the factor `G` (the curve). Off the curve (`G ≠ 0`) a residue point is
 a common zero of the three quotients `Qₖ = Fₖ / G`, and the elimination of `Elim14.lean`

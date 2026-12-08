@@ -3,7 +3,7 @@ import NahmDR.Flat24F
 /-!
 # The flat fibres: a datum on the exact locus
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 15.17, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 15.17, the
 local part. At a conic place over the exact locus `p*` itself (`τ = 0`) the point lies on the
 curve `Γ = 0`: `δ = g(h)` (`flat_exact`), so `XY = 1` for `X = h − tα*` and
 `Y = ((1 + tβ*)² + tδ)/h − t` (`exact_XY`). Indeed `Fⱼ(h, δ; p*) = u (aⱼ + u rⱼ)` with

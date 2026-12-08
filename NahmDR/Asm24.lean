@@ -5,7 +5,7 @@ import NahmDR.Conic24
 /-!
 # Section 24: the bound four in the chart of one pair of directions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 24.8, for
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 24.8, for
 one matrix direction and one integral shift direction. The matrix is
 `(tp, 1 + tq; 1 + tq, tg)` with `‖t‖ = 7^{-(k+1)}` and `(p, q, g) ≡ (α, β, γ)`, one of the `57`
 normalized directions; the shift has a pole of `C` and `B/C ≡ u ∈ 𝔽₇`.

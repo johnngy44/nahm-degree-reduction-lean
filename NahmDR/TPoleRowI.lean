@@ -7,7 +7,7 @@ import NahmDR.SemTr14
 /-!
 # Row `E1b.n.tpole` with integral `J`, `K_sh`, `R` (Sections 11.24 to 11.26, Theorem 11.16)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 11.24 to
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 11.24 to
 11.26. The canonical matrix is `(1, -h; -h, τ)` with `v₇(h) = s > 0` and a pole of `τ = n/d`
 (`d = 7ᵀ d₁`, `T ≥ 1`, `n` prime to `7`); the inverse shifts `J, K_sh` and the inverse scalar
 `R` are `7`-integral.

@@ -5,7 +5,7 @@ import NahmDR.SemTr14
 /-!
 # The single-point tests at a quadratic census entry (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 `tq_ent`: if `Cen14Q.checkQ E` holds, then at an Eisenstein centre of the entry built from a root
 `θO` of `h` (either root: the census is the same), no solution in the residue disc has `Ψ₂ = 0`
 and `λ₁ = Ψ₁/D³` rational. At the digit vector of the parameters the census verdict is the `Ψ₂`

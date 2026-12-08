@@ -4,7 +4,7 @@ import NahmDR.UPlace
 /-!
 # The integral determinant boundary: the point estimate
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:close:lem:det` (`v₇(h) > 0`, `τ ∈ ℤ₇`), first half.
 
 At a point of `ℂ₇` where `H = 1 + X` is a unit, `τ` and `τ - 1` are units, `‖h‖ < 1` and

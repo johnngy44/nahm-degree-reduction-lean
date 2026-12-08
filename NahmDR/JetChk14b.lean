@@ -5,7 +5,7 @@ import NahmDR.Div14bStr
 /-!
 # The jet census data: the checks for `J₃` (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The split data of `Cen14JStr` represent the chart jets `k₂₀, k₃₀, k₀₁, k₁₁` of `h⁶J₃`, the
 quotient `M₃ = (k₀₀ - q G₃)/7` and `G₃` (Lemma 14.3: `k₀₀ ≡ q G₃` modulo `7`), and
 `(k₁₀ - q' G₃ - q ∂G₃/∂H)/7` is integral (`chkJ3_ok`; the charts are computed once).

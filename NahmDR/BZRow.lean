@@ -11,7 +11,7 @@ import NahmDR.NInt
 /-!
 # Row U1.bzero.int (Section 12)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 12 (finite
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 12 (finite
 zero-coupling residue fibres): the matrix `(a b; b d)` has `b ≡ 0` modulo `7`, any residues
 `(a₀, d₀)` of `(a, d)`, the shifts `B, C` are `7`-integral, `X, 1 + X, Y, 1 + Y` are global
 units, `λ₁ = r` is rational and `λ₂ = … = λ₅ = 0`.

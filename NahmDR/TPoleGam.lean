@@ -5,7 +5,7 @@ import NahmDR.Sec161HS
 /-!
 # Theorem 11.16: the gamma fibres at a place
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.26. At
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.26. At
 the inverse residue `(1, 0, 0)` and a gamma fibre `(J̄, K̄, R̄) = (0, 4, R̄)`, `R̄ ≠ 3`, put
 `α = 2 - 24 r₀` (a unit) and `T = α (X + 1) - 1`. The residue point of a determinant-unit place
 lies on `T Y = X + 1` (`on_curveG`). In the rows `E1b.n.tpole` the inverse matrix has

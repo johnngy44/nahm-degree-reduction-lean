@@ -3,7 +3,7 @@ import NahmDR.BP24Data
 /-!
 # The entry table for a shift pole: the leading forms divided by the determinant form
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3,
 step 1: "retain only shift degree `j + 1` … and divide by `δ^{j+1}`. The division is exact."
 
 In the variables of `BP24Defs.lean` (`A₁ = a`, `A₂ = b − 1`, `A₃ = d`, `A₄ = XY − 1`, `X`,

@@ -4,7 +4,7 @@ import NahmDR.Sec16HRep
 /-!
 # Theorem 16.3: the finite checks at the representatives
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1–16.4.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1–16.4.
 The residue forms at the zero-matrix representatives are `c X² Y² G` modulo `7` for some `c ≠ 0`
 (`chk_onc_*`: `onCurveChk`, `onCurveH`), and the isolated off-curve points of the twelve
 first-locus and three second-locus representatives are at most `4 - k` (`chk_iso_*`: `isoChk`).

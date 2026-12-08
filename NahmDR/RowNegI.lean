@@ -5,7 +5,7 @@ import NahmDR.NInt
 /-!
 # Row `E1b.neg->n.int`: `v₇(h) < 0`, after the reciprocity integral `τ*` and integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.4 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.4 and
 Theorem 11.3 (ii). The canonical datum has `h = M/N` with `7 ∤ M`, `N = 7ˢ N₀`, `s ≥ 1`, and
 `τ = n/d`, `d = 7ᵗ d₀`. The reciprocity (`Recip.lean`, `RowNeg.lean`) sends it to
 

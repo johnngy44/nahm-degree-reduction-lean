@@ -4,7 +4,7 @@ import NahmDR.Ent24ElimData
 /-!
 # The entry table for a shift pole: the linear elimination
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3,
 step 2. Let `w` be an integral point with `X = w 6`, `1 + X` and `X − τB = w 6 − w 7` units, at
 which the determinant relation `S X + Λ ≡ X` and the reduced equations `R′₂, R′₃, R′₄ ≡ 0` hold
 (`mid_reduced`). With `a = A(X, τB)`, `β̃`, `Δ̃`, `Φ₃`, `Φ₄` the values at `w` of the forms of

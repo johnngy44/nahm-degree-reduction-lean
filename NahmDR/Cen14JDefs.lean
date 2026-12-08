@@ -4,7 +4,7 @@ import NahmDR.Cen14JStr
 /-!
 # The jet census at the regular centres (Section 14): definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 At every regular matrix residue `(a₀, b₀, d₀)` and every admissible monic factor `φ` of `q̄`
 (a centre, of degree `1`, `2` or `3`) the census computes, in the residue ring
 `S = 𝔽₇[θ]/(φ)` (`𝔽₇`, `QA n t`, `Cub c₀ c₁ c₂`), for every shift residue `(B, C)`:

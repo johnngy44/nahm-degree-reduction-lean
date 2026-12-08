@@ -3,7 +3,7 @@ import NahmDR.NahmPoint
 /-!
 # Row E1a.E1 of Table 6: row sums one
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, version of
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, version of
 8 November 2026), Section 19.2 (p. 114) and Table 6 (cap 1, no use of the degree-24 bound).
 
 On the E1 route with canonical `h = 1` the original matrix has `d = a`, `b = 1 - a`, so both row

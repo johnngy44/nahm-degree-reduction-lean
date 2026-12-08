@@ -4,7 +4,7 @@ import NahmDR.Bdry22Data
 /-!
 # Lemma 22.2 for `k = 1`: the fourth error term on the ramified boundary
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 22.3. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 22.3. At a
 deep nonsoft place on the ramified boundary `‖T‖² = ‖W‖`, where `W/T² ≡ 1`, the abstract
 statement `Deep22.deep_abs` needs `7 ‖E₄‖ < ‖T‖⁷ ‖L‖`. For `β ≥ 49` the weights of the terms of
 `E₄` give this (`Deep22.deep_chart49`). Here it is proved for every `β ≥ 7`:

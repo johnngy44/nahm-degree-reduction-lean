@@ -5,7 +5,7 @@ import NahmDR.BP24Fld
 /-!
 # Canonical shift poles: the determinant-unit bound (Proposition 11.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 11.4:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 11.4:
 for the canonical matrix `(1, b; b, d)` (`b = -h`, `d = τ`) with `b ≢ 0`, `(b, d) ≢ (-1, 1)`, a
 rational shift pole and `λ₁ = r`, `λ₂ = … = λ₅ = 0`, at most one embedding of `K = ℚ(x, y)` into
 `ℚ̄₇` has `x, 1 - x, y, 1 - y` and `D` units. The paper proves this by a census of the canonical

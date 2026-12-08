@@ -4,7 +4,7 @@ import NahmDR.Ncap
 /-!
 # The integral determinant boundary has length at most two: the local count
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:close:lem:det` (`v₇(h) > 0`, `τ ∈ ℤ₇`), second half: "the first Nahm equation has a unit
 derivative in the regular coordinate; after its elimination the second has a nonzero quadratic
 term proportional to `τ̄(τ̄ - 1)`; its local length is two."

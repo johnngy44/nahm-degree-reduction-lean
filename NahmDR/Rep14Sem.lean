@@ -15,7 +15,7 @@ import NahmDR.Thm163Move
 /-!
 # Row U1.repeated.int: the bound at a fibre of a representative (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Propositions 14.11,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Propositions 14.11,
 14.12 and 14.15. At a fibre of a representative `(a₀, b₀, d₀)` of the repeated-root stratum
 passing the census `Rep14.repOK`, the points `(x, y)` of the embeddings of a field `K` (the
 `PtFacts` of `Asm22`, distinct, with norms `±1` of `X, 1 + X, Y, 1 + Y`) number at most four.

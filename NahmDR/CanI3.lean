@@ -4,7 +4,7 @@ import NahmDR.CanU3
 /-!
 # Row E1b.u.int at the 22 covered canonical residues (Section 11)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Theorem 11.3(i) at
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Theorem 11.3(i) at
 the canonical residues `(1, b, d)` that reach a regular residue. One move suffices: the
 reflection `J` (18 residues) or `T₁` (4 residues, `(b, d) ≡ (2, 4), (3, 2), (4, 2), (5, 4)`)
 gives a regular residue with `a = 0`, integral shifts, a scalar integral exactly when `r` is,

@@ -3,7 +3,7 @@ import NahmDR.Div14Data
 /-!
 # The divided form of `Ψ₂` (Section 14, the single-point test)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The single-point test uses `Ψ₂` in the divided form
 
   `Ψ₂ = 36/5 Ψ₁² + D Ψ₁ A_G + D² J₂`,   `D = (a + X)(d + Y) - b²`,

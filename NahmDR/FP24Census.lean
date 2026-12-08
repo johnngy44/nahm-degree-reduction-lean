@@ -3,7 +3,7 @@ import NahmDR.FP24Chk
 /-!
 # The five flat pairs: the transverse census modulo `7`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13,
 24.14 and 24.20. For `z̄ = c = 1, …, 5` the reduced first-order equations are
 
   `n̄ᵢ(x) w + L̄ᵢ(x)(η) = 0`,   `L̄ᵢ(η) = ηa L̄ᵢa + ηb L̄ᵢb + ηR L̄ᵢR + ητ K̄ᵢ`   (`i = 0, …, 3`),

@@ -4,7 +4,7 @@ import NahmDR.Deep22
 /-!
 # The rank-one cusp of the zero-cubic rows: the classes
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 20 (row
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 20 (row
 `R1.int`). A class is `(H, B̄, C̄)`. At a point of the class write `η = h - H` with `‖η‖ ≤ ρ`,
 `ρ² = 1/7`, and let the other coordinates of the class be at most `ρ²` (`ClsPt`). A monomial
 of weight `n` is at most `ρⁿ` (`norm_evalMon_wt`), so one step `stepJ M` of the computation

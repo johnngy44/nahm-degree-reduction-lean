@@ -4,7 +4,7 @@ import NahmDR.Wt22
 /-!
 # The flat fibres: the exact loci
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 15.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 15.13.
 The check `locusOK` (`Flat24LDefs.lean`) says that the universal `Ψⱼ`, at the point of the locus
 of family `f` (matrix `(lA, lB; lB, t)`, shifts `(lBs, lCs)`), vanish identically on `XY = 1`
 (resp. `t Ψ₁ − R* D³` for `j = 1`). `locus` is the statement for the values `Psi`.

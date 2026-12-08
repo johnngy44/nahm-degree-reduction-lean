@@ -3,7 +3,7 @@ import NahmDR.Con24Defs
 /-!
 # The conic chart of the integral zero-cubic rows: the check for `j = 3`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. The
 Boolean check `conOne 3` of `Con24Defs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

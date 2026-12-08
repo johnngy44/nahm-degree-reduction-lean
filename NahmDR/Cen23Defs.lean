@@ -3,7 +3,7 @@ import NahmDR.Cen22Defs
 /-!
 # The leading census of Lemma 23.8 (row R2): the fibres and their derivations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 The leading equations at a determinant-unit place with a shift pole are those of Lemma 22.3
 (`Cen22Defs.lean`): `E₀ = Q_{1,2} - ρ D`, `Q_{2,3}`, `Q_{3,4}`. The matrix residues are now the
 147 residues `M23` of Section 23.7 (all `(a, 0, d)` and the listed pairs for `b ≠ 0`); none of

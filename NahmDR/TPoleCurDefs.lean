@@ -3,7 +3,7 @@ import NahmDR.Sec16Defs
 /-!
 # Theorem 11.16: the exact loci of the curve fibres `X + Y + 1 = 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.26. At
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.26. At
 the inverse residue `(1, 0, 0)` nine of the fifteen curve fibres `(J̄, K̄, R̄)` have the curve
 `X + Y + 1 = 0` and `R̄ = 3`: the line family `K̄ = J̄ + 4` (seven fibres) and the two isolated
 fibres `(3, 1)`, `(4, 0)`. At the exact matrix `diag(1, 0)` the four coefficient equations

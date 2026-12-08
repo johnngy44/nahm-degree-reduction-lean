@@ -6,7 +6,7 @@ import NahmDR.TPoleRowI
 /-!
 # Entry (Section 19.2): a canonical datum with `v₇(h) > 0`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2,
 rows `E1b.n.*` of Table 6. For the canonical matrix `(1, -h; -h, τ)` with `h = M/N`,
 `M = 7ˢ M₀`, `s ≥ 1`:
 

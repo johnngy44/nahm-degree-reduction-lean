@@ -4,7 +4,7 @@ import NahmDR.Sec16XPlace
 /-!
 # Lemma 16.1 at a place of a half-shift family
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 16.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 16.1 and
 16.3. The point `wH` of the chart: `wX` with the scaled `u` at `x₉` and `u` at `x₃₆`. At a place
 of a half-shift family all six normal coordinates are at most `‖uv‖` (`uv = 7`, or `49` at the
 second normal order), so the scale is `uv` and the scaled `u` is `1`.

@@ -5,7 +5,7 @@ import NahmDR.Unit22
 /-!
 # Section 23.9: cyclotomic removal and the norm table
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.9,
 "Cyclotomic removal and the norm argument".
 
 * `cyc_removal`: over a residue pair `(c₁, c₂)` with `cᵢ ∈ {2, 4}` the sixfold Nahm equations

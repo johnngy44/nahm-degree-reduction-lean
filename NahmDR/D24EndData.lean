@@ -3,7 +3,7 @@ import NahmDR.D24ConicData
 /-!
 # The component of degree `(2, 2)`: data for the endpoint family
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. In the family `a = 1`, `d = 1 + b²` the polynomial `f_r` is restricted to the pencil of
 conics `D = T X` through the two grid points of the determinant conic: with `u = b² - T (b κ + 1)`
 and `v = b² κ` (`T` in the slot `28`),

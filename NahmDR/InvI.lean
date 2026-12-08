@@ -5,7 +5,7 @@ import NahmDR.ReflectJ
 /-!
 # Transport of the coefficients under `I` (Proposition 19.1)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.1. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.1. The
 move `I : (A, β, r; x, y) ↦ (A⁻¹, A⁻¹β, ½ βᵗA⁻¹β + 1/12 - r; 1 - x, 1 - y)` acts on the datum
 `(a, b, d, B, C, X, Y)` (with `Δ = ad - b²`, `X = x/(1 - x)`, so `1 - x` gives `1/X`) as
 

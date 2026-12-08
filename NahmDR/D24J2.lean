@@ -3,7 +3,7 @@ import NahmDR.D24Poly
 /-!
 # Theorem 4.1: the case `j = 2`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, proof of Theorem 4.1, in the case where the component `G` of `f_r = R₁ - r D³` through
 the Nahm point `P = (x/(1 - x), y/(1 - y))` does not divide `Ψ₂`.
 

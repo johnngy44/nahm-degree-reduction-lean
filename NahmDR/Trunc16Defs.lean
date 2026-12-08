@@ -3,7 +3,7 @@ import NahmDR.Trunc22
 /-!
 # The first-order chain with `T W = 1` cancelled: the computation
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 16. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 16. The
 charts of Section 16 carry `T` (the variable `0`) and `W = 1/T` (the variable `1`) during the
 substitutions of `Trunc22.substAllJ`. Without cancelling `T W = 1` the intermediate polynomials
 grow to several hundred thousand terms, and the chain of `Trunc22` keeps all intermediate pairs

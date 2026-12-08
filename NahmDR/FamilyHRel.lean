@@ -4,7 +4,7 @@ import NahmDR.FPoly
 /-!
 # Family H: the Nahm relation and the reduction of the minimal polynomial
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868). Family H is `A = (1, -1; -1, τ)` with `τ > 1`. The first Nahm equation gives
 `y = x/(1 - x)`; the second then reads `(1 - y)/(1 + y) = y^{τ - 1}`, so with `τ - 1 = m/n`
 

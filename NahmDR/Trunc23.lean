@@ -3,7 +3,7 @@ import NahmDR.Trunc23Defs
 /-!
 # Substitution to first order with two further small parameters
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8: the
 mixed chart. As in `Trunc22.lean`, a polynomial is carried as a pair (order `0`, order `1`) in the
 variables of a list `L` (the normal coordinates and the transverse coordinate). Two further
 variables `θ` (index `it`) and `u` (index `iu`) are small but not of first order: the expansion

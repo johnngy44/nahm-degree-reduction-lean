@@ -3,7 +3,7 @@ import NahmDR.Ent24PairDefs
 /-!
 # The isolated points of the entry table: divided differences and the Jacobian test
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3: "the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3: "the
 excluded nonflat points have unique unramified lifts by their Jacobian test". Here are the
 finite data for the uniqueness of the point over its residue.
 

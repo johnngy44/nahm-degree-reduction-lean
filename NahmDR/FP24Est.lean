@@ -4,7 +4,7 @@ import NahmDR.FP24Defs
 /-!
 # The five flat pairs: the first-order part of the base
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.13.
 Every term of the base of a flat pair contains `t^{2j} τ` (`baseOKF`). So the base is
 `t^{2j} τ K̄` up to `‖t‖^{2j} ‖τ‖ ν`, where `K̄` is the coefficient of `t^{2j} τ` at `u = 0`
 (`kbarF`) and `ν` bounds `t, u, τ` (`norm_base_subF`): any other term has one more factor

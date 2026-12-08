@@ -34,7 +34,7 @@ import NahmDR.FP24Two
 /-!
 # The five flat pairs: uniqueness of the lift
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.13 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.13 and
 24.14 (as Lemma 24.7 for the boundary pairs, `BP24Uniq.lean`): "At each common root, a unit
 normal derivative and the squarefree wedge gcd give a nonzero two-equation Jacobian in `(h, w)`.
 Hensel lifting gives at most one point over the unramified extension of the residue degree."

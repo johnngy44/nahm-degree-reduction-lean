@@ -3,7 +3,7 @@ import NahmDR.Ncap
 /-!
 # The canonical units at the places above seven
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the proposition
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the proposition
 "The canonical units follow from the equations", read at the embeddings `K → ℂ₇`.
 
 Write `h = M/N` and `τ = n/d` with `M, N, d > 0`. The signed canonical equations

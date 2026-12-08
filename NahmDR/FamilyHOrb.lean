@@ -6,7 +6,7 @@ import NahmDR.Val7
 /-!
 # Family H: the orbit classes (the analogue of Proposition 6.1)
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868). On the two orbit classes of the shift-pole chart the reductions modulo seven
 do not decide, and `μ̄ = φ̄ ψ̄²` (`orbTarget`). This file proves `OrbFalse`: the first-order
 expansion at the base point `(τ₀, b₀, 0)` is contradictory.

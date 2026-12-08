@@ -3,7 +3,7 @@ import NahmDR.Con24UDefs
 /-!
 # The conic chart: the check of the exact first two equations
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. The
 check `uChk` of `Con24UDefs.lean`, evaluated by compiled code (`native_decide`).
 -/
 

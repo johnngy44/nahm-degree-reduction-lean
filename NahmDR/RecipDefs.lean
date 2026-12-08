@@ -3,7 +3,7 @@ import NahmDR.UnivProdDefs
 /-!
 # The canonical reciprocity: definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section
 `canx:reciprocity` and equation `deg:eq:entry-reciprocal`: the word `T₁, T₂, I, S` sends the
 canonical datum `(1, -h; -h, τ)`, shifts `(B, C)`, point `(X, y)` to
 

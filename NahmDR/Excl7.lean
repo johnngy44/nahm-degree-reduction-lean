@@ -3,7 +3,7 @@ import NahmDR.Units7
 /-!
 # No nonunit place when `B` carries the largest pole
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the nonunit half of
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the nonunit half of
 the lemmas "If a `T` place exists, neither an `N` place nor a `U` place exists" and "An `N` place
 and a `U` place cannot coexist" (`v₇(h) > 0`, `τ ∈ ℤ₇`).
 

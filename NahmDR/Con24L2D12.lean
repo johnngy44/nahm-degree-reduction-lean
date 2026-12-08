@@ -3,7 +3,7 @@ import NahmDR.Con24L2Defs
 /-!
 # The two-variable literals of `H₁ − ρh³δ³` and `H₂`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 15 and 17.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 15 and 17.
 The checks `chk2With 1`, `chk2With 2` of `Con24L2Defs.lean` (with `Hⱼ = hPs j`, `chartN j`
 computed once), evaluated by compiled code (`native_decide`).
 -/

@@ -3,7 +3,7 @@ import NahmDR.UData
 /-!
 # `Ψ₁, Ψ₂, Ψ₃` at an integral determinant boundary place: the data
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), the subsection "The
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), the subsection "The
 integral matrix determinant boundary has length at most two" (`v₇(h) > 0`, `τ ∈ ℤ₇`).
 
 At a place where the four letters are units but `D` is not, the paper writes everything in

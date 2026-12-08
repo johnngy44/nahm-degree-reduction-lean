@@ -4,7 +4,7 @@ import NahmDR.Graph7
 /-!
 # Row U1.repeated.int: the finite checks (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14 and
 Appendix B.2: the 22 uncovered residues of the repeated-root stratum are those of `rep22`, the
 words of moves take their fibres to fibres of the two representatives (`transOK22`), and at each
 of them the centre has cap at most five with five centre places excluded by the norms

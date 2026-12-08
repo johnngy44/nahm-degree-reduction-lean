@@ -3,7 +3,7 @@ import NahmDR.Rep14Defs
 /-!
 # Row U1.repeated.int: the census at the representative `(1, 3, 5)` (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Propositions 14.11
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Propositions 14.11
 and 14.12 at the representative `(1, 3, 5)` (root of multiplicity two, local length four): all
 `343` fibres pass `Rep14.leavesOK` on the leaves of `Elim14.solve` or of `DU14.refine4`.
 -/

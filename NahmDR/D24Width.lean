@@ -3,9 +3,9 @@ import NahmDR.D24J3
 import NahmDR.D24Decoupled
 
 /-!
-# The width lemma (Lemma 4.22) and the case `j = 3` of Theorem 4.1
+# The width lemma (Lemma 4.13) and the case `j = 3` of Theorem 4.1
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4.
 
 * `toJ0, toJ1 : ℚ[X, Y] → ℚ[Z][T]` send `X`, resp. `Y`, to `T` and the other variable to `Z`;
@@ -18,10 +18,10 @@ Section 4.
   `d f_r(X, 0) = d⁴ (N₁(A_b, β_b; X) - ρ_b (A_b + X)³)`, `[Y⁶] Ψ₂ = N₂(a, B; X)`,
   `Ψ₂(X, 0) = d⁶ N₂(A_b, β_b; X)`, with `A_b = Δ/d`, `β_b = (dB - bC)/d`, `ρ_b = r - C²/(2d)`.
 * `core_edges`: if `G ∣ f`, `G ∣ Ψ` and `G` has the full degree `3` of `f` in one variable, the
-  bottom and top edges of `f` divide those of `Ψ` (proof of Lemma 4.22).
-* `widthJ2` (**Lemma 4.22** in the form `WidthJ2`): a component `G` of `f_r` through the point
+  bottom and top edges of `f` divide those of `Ψ` (proof of Lemma 4.13).
+* `widthJ2` (**Lemma 4.13** in the form `WidthJ2`): a component `G` of `f_r` through the point
   dividing `Ψ₂` has degree at most `2` in `X` and in `Y`, unless `b = 0` and `a = 1` or `d = 1`.
-  If the degree in `X` is `3`, Lemma 4.21 (`edgediv`) applied to the top and bottom edges gives
+  If the degree in `X` is `3`, Lemma 4.12 (`edgediv`) applied to the top and bottom edges gives
   `a = 1` and `A_b = 1`, so `b = 0`; the case of `Y` is the same with `toJ0`.
 * `caseJ3`: the case `j = 3` of Theorem 4.1 (`CaseJ3`).
 -/
@@ -360,7 +360,7 @@ end Edges
 
 /-! ## Edges of a divisor of full degree -/
 
-/-- **Edges of a common divisor of full degree** (proof of Lemma 4.22). If `G ∣ f`, `G ∣ Ψ` and
+/-- **Edges of a common divisor of full degree** (proof of Lemma 4.13). If `G ∣ f`, `G ∣ Ψ` and
 `G` has the degree `3 ≥ deg f` in the variable `i`, then, for `φ` sending the other variable to
 `T`, the bottom and top edges of `f` divide those of `Ψ` (`T`-degrees `3` and `6`). -/
 theorem core_edges (φ : MvPolynomial (Fin 2) ℚ →ₐ[ℚ] Polynomial (Polynomial ℚ)) (i : Fin 2)
@@ -453,7 +453,7 @@ theorem core_edges (φ : MvPolynomial (Fin 2) ℚ →ₐ[ℚ] Polynomial (Polyno
       rw [← hlΨ, hΨm, Polynomial.leadingCoeff_mul]
       exact hHG.mul_right _
 
-/-! ## Lemma 4.22 -/
+/-! ## Lemma 4.13 -/
 
 /-- Degree `3` in `X` is impossible unless `b = 0` and `a = 1`. -/
 theorem width_X {a b d B Cq r : ℚ} (ha : 0 < a) (hΔ : 0 < a * d - b ^ 2)
@@ -490,7 +490,7 @@ theorem width_Y {a b d B Cq r : ℚ} (ha : 0 < a) (hΔ : 0 < a * d - b ^ 2)
   rw [div_eq_one_iff_eq ha.ne', hD1] at hAl
   exact hnd ⟨(pow_eq_zero_iff two_ne_zero).mp (by linarith), hD1⟩
 
-/-- **Lemma 4.22 (width).** -/
+/-- **Lemma 4.13 (width).** -/
 theorem widthJ2 : WidthJ2 := by
   intro a b d B Cq r x y G hyp hnd hGΨ
   obtain ⟨ha, hΔ, hne, -, -, -, -, -, -, -, -, -, hGf, -⟩ := hyp

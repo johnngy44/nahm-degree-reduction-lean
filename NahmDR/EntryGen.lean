@@ -11,7 +11,7 @@ import NahmDR.R2b
 /-!
 # Entry (Section 19.3): a `7`-integral matrix with four global units
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.3: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.3: the
 finite residue graph. A datum with a `7`-integral matrix and four global units
 `X, 1 + X, Y, 1 + Y` has a matrix residue `(a₀, b₀, d₀) ∈ 𝔽₇³`.
 

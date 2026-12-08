@@ -6,7 +6,7 @@ import NahmDR.Ent24Excl
 /-!
 # The entry table for a shift pole: the deep row
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.6
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.6
 ("Combining arithmetic with the cusp equation" and "Deep-entry conclusion").
 
 The matrix is `(tp, 1 + tq; 1 + tq, tg)` with `‖t‖ = 7^{-(k+1)}` and

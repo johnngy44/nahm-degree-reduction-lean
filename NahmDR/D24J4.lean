@@ -4,7 +4,7 @@ import NahmDR.D24Width
 /-!
 # Theorem 4.1: the count for `j = 4`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, proof of Theorem 4.1, the case where the component `G` of `f_r` through the Nahm point
 divides `Ψ₂` and `Ψ₃` but not `Ψ₄`.
 
@@ -396,8 +396,8 @@ theorem caseJ4_of (hS : Sixfold22) : CaseJ4 := by
   · exact hS a b d B C r x y G hyp hdec g2 g3 g4 (by omega) (by omega)
 
 /-- **Theorem 4.1** (`InitialBoundStatement`) from the sixfold case `Sixfold22` (Theorem 4.17 for
-components of degree `(2, 2)`) and the common components `CaseCommon` (Theorem 4.18 and
-Proposition 4.17). -/
+components of degree `(2, 2)`) and the common components `CaseCommon` (Theorem 4.19 and
+Proposition 4.18). -/
 theorem initial_bound_of (hS : Sixfold22) (hc : CaseCommon) : InitialBoundStatement :=
   initial_bound_of_cases caseJ3 (caseJ4_of hS) hc
 

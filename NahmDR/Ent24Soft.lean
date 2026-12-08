@@ -5,7 +5,7 @@ import NahmDR.Thm241
 /-!
 # The entry table for a shift pole: no soft point in the rows `0 < v(D) ≤ k`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 24.3:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 24.3:
 "The nonflat shallow support is soft and is excluded by Theorem 24.1."
 
 The matrix is `(tp, 1 + tq; 1 + tq, tg)` with `‖t‖ < 1`, `τ = 1/C` is small, `τB` is integral,

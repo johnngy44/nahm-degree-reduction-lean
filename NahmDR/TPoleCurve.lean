@@ -5,7 +5,7 @@ import NahmDR.TPoleCurOn
 /-!
 # Theorem 11.16: the curve fibres `X + Y + 1 = 0` at every depth
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.26. At
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.26. At
 the inverse residue `(1, 0, 0)` and the nine fibres `(J̄, K̄, 3)` of `TPoleCurOn.fibs9` the residue
 point of a determinant-unit place lies on `X + Y + 1 = 0` (`on_curveT`). Retract the parameters
 onto the exact locus (`TPoleCurDefs.lean`); the normal coordinates are

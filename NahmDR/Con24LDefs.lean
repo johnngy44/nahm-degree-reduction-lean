@@ -4,7 +4,7 @@ import NahmDR.Con24UDefs
 /-!
 # The conic census: the residue polynomials
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. At a
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. At a
 conic place, `δ ≡ L(h) = α/h − 2β + γh`, and the leading forms give the residue equations
 
   `P₁ = H₁(h, L(h)) − ρ h³ L(h)³ ≡ 0`,   `Pⱼ = Hⱼ(h, L(h)) ≡ 0` (`j = 2, 3, 4`)

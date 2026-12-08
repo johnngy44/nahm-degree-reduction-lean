@@ -3,7 +3,7 @@ import NahmDR.EntryNorm
 /-!
 # Entry (Section 19): every datum enters a row of Table 6
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19. Let
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19. Let
 `(a b; b d)` be a rational positive definite matrix with rational shifts, let `(x, y)` be a point
 of a number field `K = ℚ(x, y)` with a real embedding `ρ` such that `ρ(x), ρ(y) ∈ (0, 1)`, and
 assume the signed Nahm equations, `D ≠ 0`, `λ₁ ∈ ℚ`, `λ₂ = ⋯ = λ₅ = 0` (`Entry.EData`).

@@ -5,7 +5,7 @@ import NahmDR.R3
 /-!
 # Entry (Section 19.2): a canonical datum with `h` a `7`-adic unit
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2,
 rows `E1b.u.*` and `R3` of Table 6. For the canonical matrix `(1, -h; -h, τ)` with `h = M/N`,
 `7 ∤ M`, `7 ∤ N`, all four letters are units above `7` (`can_local_units`), and:
 

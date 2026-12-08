@@ -3,7 +3,7 @@ import NahmDR.Norm23Defs
 /-!
 # The normal census of Lemma 23.8: the product family
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8.
 The generic checks of the product family (as in `Norm22Prod.lean`) and the census of its 10 non-flat
 curve fibres of Lemma 23.8, 400 directions each, by `native_decide`.
 -/

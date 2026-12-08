@@ -3,7 +3,7 @@ import NahmDR.EntryCan
 /-!
 # Entry (Section 19.2): the five-locus split
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 19.2. A
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 19.2. A
 positive definite matrix `(a b; b d)` on one of the loci
 
   `E₂ : a = 1, b ≤ 0`,  `E₃ : d = 1, b ≤ 0`,  `E₄ : Δ = a, b > 0`,  `E₅ : Δ = d, b > 0`,

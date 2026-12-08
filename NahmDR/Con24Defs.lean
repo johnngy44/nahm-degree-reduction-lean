@@ -3,7 +3,7 @@ import NahmDR.Int24Defs
 /-!
 # The conic chart of the integral zero-cubic rows: the definitions
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 17. In the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 17. In the
 chart `a = tα`, `b = 1 + tβ`, `d = tγ`, `D = tδ` (`q = tS`), the leading form of `h^{3j} Ψⱼ` is
 
   `Hⱼ(h, δ) = Σ_{m ≤ 2j} δ^m S₁(h)^{e_m} K̃ⱼₘ^{lo}`,   `e_m = max(2j − 2m, 0)`,

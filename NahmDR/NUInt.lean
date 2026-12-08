@@ -3,7 +3,7 @@ import NahmDR.UPlace
 /-!
 # No nonunit place beside a unit place when the shifts are integral
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma
 `canx:tau:lem:NU` (`v₇(h) > 0`, `τ ∈ ℤ₇`), in the case where both shifts `B, C` are
 `7`-integral. (`UPlace.no_nonunit_of_unit_place` treats the case of a shift pole.)
 

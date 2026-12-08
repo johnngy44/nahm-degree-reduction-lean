@@ -7,7 +7,7 @@ import NahmDR.BPPsi
 /-!
 # Residues of jets at a centre, computed in a finite ring (Section 14)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 The jet census (`Cen14JDefs`) computes the residues modulo `7` of the chart jets at a centre in a
 finite ring `S`: `𝔽₇`, `𝔽₇[θ]/(θ² - tθ - n)` (`QuadraticAlgebra`) or `𝔽₇[θ]/(θ³ - c₂θ² - c₁θ - c₀)`
 (`Cub`). This file holds the computable part of the census and the bridge to `ℂ₇`.

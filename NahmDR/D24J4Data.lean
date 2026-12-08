@@ -3,7 +3,7 @@ import NahmDR.D24Cases
 /-!
 # Lemma 4.23 for `j = 4`: the cofactors, and one compiled check
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4, Lemma 4.23 for `j = 4`:
 
   `Ψ₄ = c₄₄ R₁⁴ + c₄₃ R₁³ D + c₄₂ R₁² D² + c₄₁ R₁ D³ + c₄₀ D⁴`,   `c₄₄ = 292896/125`,

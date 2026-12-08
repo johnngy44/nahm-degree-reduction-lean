@@ -3,7 +3,7 @@ import NahmDR.TPoleCurOn
 /-!
 # Theorem 11.16: the first equation at the six gamma fibres
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.26. At
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.26. At
 the inverse residue `(1, 0, 0)` and the fibres `(J̄, K̄, R̄) = (0, 4, R̄)`,
 
   `F₀ ≡ 5 · Y² (1 + X)² (ᾱ XY + (ᾱ - 1) Y - X - 1)` modulo `7`,   `ᾱ = 2 - 24 R̄`,

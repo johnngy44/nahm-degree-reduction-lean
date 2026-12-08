@@ -3,7 +3,7 @@ import NahmDR.DU14Defs
 /-!
 # The determinant-unit census: values of the fibre polynomials (Proposition 14.13)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Proposition 14.13.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Proposition 14.13.
 In a commutative ring `K` with `φ : 𝔽₇ → K`, at a point `(x, y)`:
 
 * `ev2_stage`: the value of `stage2 B₀ C₀ (stage1 a₀ b₀ d₀ L)` is the value `evT` of the compact

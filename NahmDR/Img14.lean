@@ -3,7 +3,7 @@ import NahmDR.Const14
 /-!
 # The curve series modulo `7ᵏ` (Section 14, the single-point test)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 14.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 14.
 Along the Nahm curve near an approximate centre, with `s = (x - x₀)/x₀`,
 
   `x(s) = x₀(1 + s)`,  `y(s) = y₀ C₁ (1 + κs)^{e₁}(1 + s)^{e₂}`,  `X = x/(1 - x)`,  `Y = y/(1 - y)`

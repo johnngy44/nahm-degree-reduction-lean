@@ -5,7 +5,7 @@ import NahmDR.UCapFacts
 /-!
 # The rank-one cusp of the zero-cubic rows: deep places with integral shifts
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 20.1 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 20.1 and
 Lemma 15.9 (row `R1.int`). In the situation of `End24.Deep` (a deep place over the rank-one
 cusp, `a = t(z² + ε)`, `b = 1 + tz`, `d = t`) with `ε ∈ 7ℤ₇`, `7`-integral rational shifts,
 `v(r) ≥ -v(t)`, `D ≠ 0`, `λ₁ = r` and `λ₃ = 0`, there is no place with `v(w) > 0`

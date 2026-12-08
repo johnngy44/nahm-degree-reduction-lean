@@ -5,7 +5,7 @@ import NahmDR.Res22
 /-!
 # Section 23.9: the local lengths at the critical points
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.9,
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.9,
 "Determinant support and local lengths": at a determinant point with `b` a unit and `h̄` a root
 of multiplicity `m` of `q_A`, the local length is `m + 2`.
 

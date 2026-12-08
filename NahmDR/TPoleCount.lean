@@ -3,7 +3,7 @@ import NahmDR.TPoleSer5
 /-!
 # The Strassmann count at the nonunit places of the τ-pole chart (Section 11.24, estimate (N))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.24, the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.24, the
 nonunit input (N), and the Gauss estimates following equation (11.4).
 
 On the disc `v(1 - y) ≥ ρ = 7/24` the first coefficient equation is `24·Fpole(v, U(v), …) = 0`, and

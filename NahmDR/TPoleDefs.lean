@@ -3,7 +3,7 @@ import NahmDR.Shift11
 /-!
 # The τ-pole first-coefficient equation: the universal polynomial `Fpole` (Section 11.24, (11.4))
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.12 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.12 and
 11.24. On the canonical chart `A = (1, -h; -h, τ)` with a pole of `τ`, the paper writes the two
 linear shifts and the scalar in the inverse variables `J, K_sh, R`:
 

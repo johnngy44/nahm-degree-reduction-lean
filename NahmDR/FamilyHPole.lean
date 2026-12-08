@@ -3,7 +3,7 @@ import NahmDR.QuintT
 /-!
 # Family H: a pole of the matrix parameter
 
-Row E1a.H of Table 6 (Section 7 of "Classification of symmetric rank-two modular Nahm sums",
+Row E1a.H of Table 6 (Section 7 of "A complete classification of modular Nahm sums of rank two",
 arXiv:2611.12868): the charts with `v₇(τ) < 0`. In the paper these are cells of the normal fan
 (Proposition 7.4), including the ray `(k, 0, k)` that needs a refinement to depth two. Here one
 algebraic argument covers all of them.

@@ -3,18 +3,23 @@ import NahmDR.D24Bil
 /-!
 # The bilinear case: the endpoint family
 
-Two independent statements, both needed for the endpoint family a = 1, d = 1 + b^2 of the
-bilinear case. The import line stands for your compiled module D24Bil of the previous task (in the
-project it becomes "import NahmDR.D24Bil"). Reuse the lemmas of D24Thin and D24Bil.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
+Section 4, the common components of degree `(1, 1)`. Two independent statements, both needed for
+the endpoint family a = 1, d = 1 + b^2 of the bilinear case. They use the lemmas of `D24Thin` and
+`D24Bil`.
 
 1. bil_shape: in the situation of bil_master, if the cubic is coprime to its derivative (so it is
    squarefree), then g0 is a nonzero constant multiple of p. This is the squarefree branch of the
    proof of bil_master (bil_squarefree_divides proves Associated g0 p internally); only h1, h2, h3
    are needed.
 
-2. F40_ne_zero: the polynomial F40 of formula (31) of your Section 8 has no rational root.
+2. F40_ne_zero: the polynomial F40 of degree 40, which the resultant argument of the endpoint
+   family (`D24EndArith`) shows to vanish at b^2, has no rational root.
    The leading coefficient is 1 modulo 11 and F40 has no root modulo 11, so: write u = m / n in
    lowest terms, clear denominators, reduce modulo 11.
+
+The proofs were written and compiled by ChatGPT (Lean 4.24.0, Mathlib `f897ebcf`) from the
+statements.
 -/
 
 noncomputable section

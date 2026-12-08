@@ -4,7 +4,7 @@ import NahmDR.Chart1
 /-!
 # The τ-pole error has strictly larger Gauss valuation than the principal (Section 11.24)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 11.12 and
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 11.12 and
 11.24, the Gauss estimate following equation (11.4).
 
 On the disc `v(1 - y) ≥ ρ = 7/24`, with `s = v₇(h) ≥ 1`, `T = -v₇(τ) ≥ 1` (a pole of `τ`),

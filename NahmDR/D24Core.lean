@@ -4,7 +4,7 @@ import NahmDR.D24Roots
 /-!
 # The component of degree `(2, 2)`: the generic case
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868, second version),
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868, second version),
 Section 4. Let `G` be irreducible of degree `2` in `X` and in `Y`, dividing `f_r` and `Ψ₂`, with
 `b ≠ 0` and `d ≠ 1`. Then `G` divides `σ₂` (`dvd_sigma2_of`), and the four identities along the
 determinant conic (`conic_fr`, `conic_sigma2`) together with the analysis of the roots of the cubic

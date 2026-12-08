@@ -5,7 +5,7 @@ import NahmDR.Flat24E
 /-!
 # The flat fibres: from conic places to the normalised chart
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 15.3.1. A
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 15.3.1. A
 conic place `Pl` (`a = tα`, `b = 1 + tβ`, `d = tγ`, `D = tδ`, `Ψ₁ = r̃ D³`, `Ψ₂ = Ψ₃ = Ψ₄ = 0`)
 with `γ` a unit is a zero of the four equations `Fⱼ` of the normalised chart `γ = 1`
 (`flat_eqs`), with

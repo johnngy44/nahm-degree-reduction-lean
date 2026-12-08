@@ -4,7 +4,7 @@ import NahmDR.M24
 /-!
 # The endpoint gap (Theorem 24.4)
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.7-24.9.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.7-24.9.
 In the situation of `NahmDR.End24.Deep` (the matrix `a = t(z² + ε)`, `b = 1 + tz`, `d = t` with
 `v(t) ≥ 1`, a solution `(x, y)` of the Nahm equations with unit letters, `σ = x + y - 1 ≠ 0`,
 `v(σ) > v(t)`), assume that the first coefficient `λ₁` is a rational number `r` for rational

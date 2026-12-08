@@ -5,7 +5,7 @@ import NahmDR.Transport
 /-!
 # Lemma 23.8: the determinant-unit contribution is at most one
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23.8:
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23.8:
 
 > Lemma 23.8 (Total determinant-unit bound). The sum of `[K_p : ℚ₇]` over all places with
 > `v(D) = 0` is at most one.

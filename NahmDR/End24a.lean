@@ -3,7 +3,7 @@ import NahmDR.Val7
 /-!
 # The endpoint gap, part 1: the unit `W`
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Sections 24.7-24.8.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Sections 24.7-24.8.
 The matrix is
 
   `a = t(z² + ε)`,  `b = 1 + tz`,  `d = t`,

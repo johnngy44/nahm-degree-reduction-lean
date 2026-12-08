@@ -6,7 +6,7 @@ import NahmDR.FoldX23
 /-!
 # Section 23.9: the assembly of the count
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Lemma 23.9.
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Lemma 23.9.
 
 `assemble` reduces the place count to the configuration count `Cyc23.config_le_four`. The
 places are the embeddings of the field (`ι`); a place with a small determinant is a fold place

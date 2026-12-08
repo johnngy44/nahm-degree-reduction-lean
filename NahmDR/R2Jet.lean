@@ -3,7 +3,7 @@ import NahmDR.R2Int
 /-!
 # Row R2: first-order jets of the cyclotomic coefficients
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 23: the
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 23: the
 Taylor data behind Lemmas 23.2 and 23.3, in the coordinate `u = x/ξ - 1`.
 
 Write `a = 1/2 + αₐ`, `b = b* + α_b`, `d = 1/2 + α_d`, with `b* = w + 1/2` and `w² + w + 1 = 0`, and

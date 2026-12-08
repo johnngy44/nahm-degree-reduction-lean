@@ -7,7 +7,7 @@ import NahmDR.BP24Est
 /-!
 # The rank-one cusp of the zero-cubic rows: the identities
 
-"Classification of symmetric rank-two modular Nahm sums" (arXiv:2611.12868), Section 20 (row
+"A complete classification of modular Nahm sums of rank two" (arXiv:2611.12868), Section 20 (row
 `R1.int`). The checks of `Cusp24Data.lean` are turned into identities. At a place with `D ≠ 0`
 write `h = a + X` and `q` for the cubic of the cusp. Then
 
