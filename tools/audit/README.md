@@ -16,5 +16,5 @@ removed first), run no Lean code and import nothing from the repository. Python 
 
 Commands used for the files in `docs/` (from the repository root):
 
-    python3 -I tools/audit/scan_constructs.py . NahmDR.StatementCheck docs/scan_constructs.md
-    python3 -I tools/audit/native_inventory.py . NahmDR.StatementCheck docs/native_decide.md /tmp/native_decide.json
+    python3 -I tools/audit/scan_constructs.py . NahmDR.InitialCheck docs/scan_constructs.md
+    python3 -I tools/audit/native_inventory.py . NahmDR.InitialCheck docs/native_decide.md /tmp/native_decide.json
