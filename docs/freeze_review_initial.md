@@ -1,8 +1,10 @@
 # Freeze review: the Lean statements of Theorems 4.1 and 2.1
 
 Paper: *A complete classification of modular Nahm sums of rank two*, arXiv:2611.12868, second
-version (source of 7 December 2026, 273 pages; the first version is titled *Classification of
-symmetric rank-two modular Nahm sums*). Theorems 2.1 and 2.2 are on p. 12, Section 3 on p. 12,
+version (source of 7 December 2026, 273 pages; the first arXiv version is titled *A complete
+symmetric rank-two modularity classification, obtained through a sharp uniform degree bound*, and
+the manuscript of 8 November 2026 was titled *Classification of symmetric rank-two modular Nahm
+sums*). Theorems 2.1 and 2.2 are on p. 12, Section 3 on p. 12,
 Lemma 3.1 on p. 13 and Theorem 4.1 on p. 14. The comparison was prepared with the source of
 6 December 2026; in the passages compared, the source of 7 December differs from it only in
 writing the shift vector **B** = (B, C) instead of β.

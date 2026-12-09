@@ -1,7 +1,8 @@
 # Proof map: Theorems 4.1 and 2.1 in Lean
 
 Paper: *A complete classification of modular Nahm sums of rank two*, arXiv:2611.12868 (the first
-version is titled *Classification of symmetric rank-two modular Nahm sums*). This file says
+arXiv version is titled *A complete symmetric rank-two modularity classification, obtained through a sharp uniform degree bound*;
+the manuscript of 8 November 2026 was titled *Classification of symmetric rank-two modular Nahm sums*). This file says
 where each step of the Lean proof of Theorem 4.1 (the degree bound 24) is, and how Theorem 2.1
 (the degree bound 4) follows. It is a map; the statements are in the files it names. The proof of
 Theorem 2.2 has its own map, [`proof_map.md`](proof_map.md).
