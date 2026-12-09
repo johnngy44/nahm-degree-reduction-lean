@@ -122,3 +122,10 @@ In the build of 7 December 2026 on the author's machine it printed their axioms:
 build; a build of the whole repository from scratch at this version has not been run yet. The
 four files above were not edited for the proofs; their fingerprints are the ones listed.
 [`proof_map_initial.md`](proof_map_initial.md) describes the proof of Theorem 4.1.
+
+## Addendum, 8 December 2026: build from scratch
+
+A fresh clone of the repository at commit `f826b9b` was built from scratch on the author's machine
+on 7 and 8 December 2026. The build ended with `Build completed successfully (8034 jobs)` and no
+error, and printed the same axioms for `initial_bound_holds` and `degree_four_holds`. That commit
+differs from the files built on 7 December only in comments.
